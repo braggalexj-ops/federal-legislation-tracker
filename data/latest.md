@@ -1,2581 +1,797 @@
 # Legislative data feed
 
-Generated: 2026-12-19T10:39:08Z
-Collection completed: 2026-12-19T10:44:54Z
-Lookback start: 2026-12-12T10:39:08Z
+Generated: 2026-12-19T23:23:49Z
+Collection completed: 2026-12-19T23:26:57Z
+Lookback start: 2026-12-12T23:23:49Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 2565
-- pending at start: 1934
-- bills attempted: 311
-- complete endpoint sets: 311
-- cached complete records: 676
-- identified with complete details: 987
-- titles available: 311
-- official summaries available: 225
-- latest actions available: 311
-- new discovery events: 2301
-- new introductions detected: 0
-- pending records: 1623
-- api requests: 1574
+- unique updated bills identified: 2594
+- pending at start: 1623
+- bills attempted: 95
+- complete endpoint sets: 95
+- cached complete records: 947
+- identified with complete details: 1042
+- titles available: 95
+- official summaries available: 43
+- latest actions available: 95
+- new discovery events: 279
+- new introductions detected: 26
+- pending records: 1603
+- api requests: 487
 
 ## Daily scope coverage
-- target records: 609
-- complete records: 609
+- target records: 682
+- complete records: 682
 - pending records: 0
-- cached records: 298
-- historical backfill pending: 1623
+- cached records: 587
+- historical backfill pending: 1603
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 987/2041 identified records with complete details; 2041 listing actions; 1099 pending.
+- Congress 119: 1042/2070 identified records with complete details; 2070 listing actions; 1079 pending.
 - Congress 118: 0/524 identified records with complete details; 524 listing actions; 524 pending.
 
 ## Source queries
-- Congress 119: 2041 records; complete=True
+- Congress 119: 2070 records; complete=True
 - Congress 118: 524 records; complete=True
 
 ## Newly detected events
 
-### 119/hjres/25 — Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Internal Revenue Service relating to "Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales".
-Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/25
-Policy area: Taxation
-Current action: Became Public Law No: 119-5.
+### 119/hr/1628 — 761st Tank Battalion Congressional Gold Medal Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1628
+Policy area: Finance and Financial Sector
+Current action: Passed Senate without amendment by Unanimous Consent.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-04-10): This joint resolution nullifies requirements for persons effectuating decentralized financial (DeFi) transactions to report certain information regarding digital asset sales to the Internal Revenue Service (IRS). Specifically, the joint resolution nullifies the requirements included in the rule titled Gross Proceeds Reporting by Brokers That Regularly Provide Services Effectuating Digital Asset Sales and issued by the IRS on December 30, 2024. Decentralized finance refers to the suite of financial activities and services that are facilitated by cryptocurrency and intended to be conducted without any sort of reliance on traditional financial t…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 5e014b264a03
-
-### 119/hr/1163 — Prove It Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/1163
-Policy area: Government Operations and Politics
-Current action: Placed on the Union Calendar, Calendar No. 552.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-05-04): Prove It Act This bill expands the requirements for federal agency rulemaking with respect to small businesses, organizations, and governmental jurisdictions. Specifically, when conducting an initial regulatory flexibility analysis, agencies must include, where feasible, any reasonably foreseeable indirect costs the proposed rule may impose on small entities. Further, if an agency certifies that an initial regulatory flexibility analysis is not required because the rule will not have a significant economic impact on a substantial number of small entities, the agency must provide such certification within 10 days to the Office of Advocacy of t…
-- 2026-12-15T14:51:45Z | summary_publication | administrative_summary_update | summary_publication | event 381ba90b8e2c
-
-### 119/hr/1276 — To remove restrictions from a parcel of land in Paducah, Kentucky.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/1276
-Policy area: Public Lands and Natural Resources
-Current action: Became Public Law No: 119-105.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-11): This act directs the Department of the Interior to remove all deed restrictions from approximately 3.62 acres located at 2956 Park Avenue, on the Paducah Memorial Army Reserve Center in Paducah, Kentucky. The restrictions include easements, exceptions, reservations, terms, conditions, and covenants described in the quitclaim deed that was executed on April 27, 2012. The deed conveyed land from Interior to the City of Paducah, Kentucky. The act conditions the removal of the restrictions upon (1) the city transferring the acres to the Oscar Cross Boys & Girls Club of Paducah, (2) the club offering the right of first refusal to Interior if it de…
-- 2026-12-18T16:39:17Z | summary_publication | administrative_summary_update | summary_publication | event 0c0216e2c4f4
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event cff90ca32e46
+CRS summary excerpt (action date 2025-02-26): 761st Tank Battalion Congressional Gold Medal Act This bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit. Following the award of the gold medal, the gold medal shall be given to the National Museum of African American History and Culture where it shall be available for display and research.
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 4de61c0f5036
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 80d91f763f0a
+- 2026-12-18 | action | recent_date | Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent. | event d36face2e764
 
 ### 119/hr/1829 — Apache County and Navajo County Conveyance Act of 2026
 Official record: https://www.congress.gov/bill/119th-congress/house-bill/1829
 Policy area: Public Lands and Natural Resources
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.
-Previous observed action: Unverified
+Current action: Passed Senate with an amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.
 CRS summary excerpt (action date 2025-03-04): Apache County and Navajo County Conveyance Act of 2025 This bill requires the Forest Service to convey certain lands within the Apache-Sitgreaves National Forest to Navajo County and Apache County, Arizona. The counties must use the land as cemeteries. As a condition of each conveyance, the counties must pay all associated costs, including the costs of surveys and environmental analyses.
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed Amendment Senate | event 2a48ea139c95
+- 2026-12-18 | action | recent_date | Passed Senate with an amendment by Unanimous Consent. | event 4bd733e851ca
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event 509a29d76def
+
+### 119/hr/1919 — Anti-CBDC Surveillance State Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1919
+Policy area: Finance and Financial Sector
+Current action: Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2025-03-06): Anti-CBDC Surveillance State Act This bill prohibits a Federal Reserve bank from offering products or services directly to an individual, maintaining an account on behalf of an individual, or issuing a central bank digital currency (i.e., a digital dollar). Further, the Board of Governors of the Federal Reserve System is prohibited from using a central bank digital currency to implement monetary policy or from testing, studying, creating, or implementing a central bank digital currency, with exceptions as provided by the bill.
+- 2026-12-18 | action | recent_date | Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | event 2a9ee96a8914
+
+### 119/hr/1964 — Las Cruces Bataan Memorial Clinic Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1964
+Policy area: Armed Forces and National Security
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-06): Las Cruces Bataan Memorial Clinic Act This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 61849df6e1a1
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event a0781d1a10b8
+
+### 119/hr/2071 — Save Our Shrimpers Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2071
+Policy area: Foreign Trade and International Finance
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-11): Save Our Shrimpers Act This bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms. The bill also requires an annual report on compliance by U.S. leadership of international financial institutions with policies to oppose financing for certain commodities or minerals. Specifically, the bill requires the Department of the Treasury to condition any provision of federal funds to an international financial institution on the requirement that the funds not be used to finance any activity related to shrimp farming,…
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 31b6a54f2446
+- 2026-12-18 | action | recent_date | Senate Committee on Foreign Relations discharged by Unanimous Consent. | event 6c189ab2e4aa
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event c4d2f654b1d5
+
+### 119/hr/2159 — Count the Crimes to Cut Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2159
+Policy area: Crime and Law Enforcement
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 370.
+CRS summary excerpt (action date 2025-03-14): Count the Crimes to Cut Act of 2025 This bill establishes public databases of federal criminal offenses. Specifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses. Additionally, the bill requires federal agencies to report on and create public databases of criminal regulatory offenses that they enforce.
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 497b8c9e2f25
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 9bcbf4429766
 
 ### 119/hr/2252 — North Dakota Trust Lands Completion Act of 2026
 Official record: https://www.congress.gov/bill/119th-congress/house-bill/2252
 Policy area: Public Lands and Natural Resources
-Current action: Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
-Previous observed action: Unverified
+Current action: Passed Senate with an amendment by Unanimous Consent.
+Previous observed action: Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.
 CRS summary excerpt (action date 2026-04-02): North Dakota Trust Lands Completion Act of 2026 This bill allows North Dakota to exchange certain state land grant parcels (e.g., lands granted to North Dakota by Congress when it became a state) located wholly or partially within an Indian reservation for certain federal land of substantially equivalent value. North Dakota manages oil, gas, and agriculture leases on state land grant parcels to generate revenue for education and other public benefits. However, tribal reservations were created on state land grant parcels and reduced the amount of land available for revenue generation. Specifically, the bill allows the North Dakota Board of Uni…
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed Amendment Senate | event 5894b3caa34b
+- 2026-12-18 | action | recent_date | Measure laid before Senate by unanimous consent. | event 10ac1ed12208
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event 13d852310adf
+- 2026-12-18 | action | recent_date | Passed Senate with an amendment by Unanimous Consent. | event 52e04394ccd9
+- 2026-12-18 | amendment_record | recent_date | SAMDT 7140 — In the nature of a substitute. | event 87a2cdd81b15
+- 2026-12-18 | action | recent_date | Senate Committee on Energy and Natural Resources discharged by Unanimous Consent. | event 9dd63c3b8689
 
-### 119/hr/227 — Clergy Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/227
-Policy area: Social Welfare
-Current action: Became Public Law No: 119-125.
+### 119/hr/2317 — Northern Nevada Economic Development and Conservation Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2317
+Policy area: Public Lands and Natural Resources
+Current action: Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent.
+Previous observed action: Message on House action received in Senate and at desk: House amendment to Senate amendment.
+CRS summary excerpt (action date 2026-12-04): Northern Nevada Economic Development and Conservation Act of 2026 This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada. Additionally, federal land in Utah must be conveyed upon request to the city of St. George or the Washington County Water Conservancy District. Specifically, the bill provides for the transfer of federal lands in Nevada to the State of Nevada, counties (Douglas, Clark, Pershing, Elko, Storey, and Washoe Counties), cities (Carson City, City of Elko, the City of Fernley, the City of Sparks, the City of Reno, and the City of North Las Vegas), the Washoe County School…
+- 2026-12-18 | action | recent_date | Resolving differences -- Senate actions: Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent. | event 0deecc4ef51b
+- 2026-12-18 | action | recent_date | Senate agreed to the House amendment to Senate amendment to H.R. 2317 by Unanimous Consent. | event dc45f40e9135
+
+### 119/hr/2488 — To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2488
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-10-20): Clergy Act This act establishes a two-year window for members of the clergy who have opted out of Social Security and Medicare taxes (and are thus ineligible for benefits under those programs) to opt back in. Under current law, certain ministers, members of religious orders, and Christian Science practitioners who object to participation in public insurance programs on religious or conscientious grounds may apply to the Internal Revenue Service (IRS) for an exemption from Social Security and Medicare taxes on ministerial earnings. Individuals who are approved for the exemption do not receive Social Security or Medicare benefits in retirement …
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 85c8369942cd
+CRS summary excerpt (action date 2025-03-31): This bill designates the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 19a9e068416e
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event c4feddf0e0f3
 
-### 119/hr/2347 — Bipartisan American Affordability and Jobs Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2347
+### 119/hr/3100 — CHILD Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3100
+Policy area: Crime and Law Enforcement
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-05): Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 or the CHILD Act of 2026 This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license. Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain covered individuals . A 2018 law narrowed the scope of covered individuals to tw…
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 226a16251fe7
+- 2026-12-18 | action | recent_date | Senate Committee on the Judiciary discharged by Unanimous Consent. | event 82290bc627fc
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event ea78474731c5
+
+### 119/hr/375 — Continued Rapid Ohia Death Response Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/375
 Policy area: Environmental Protection
-Current action: Became Public Law No: 119-155.
+Current action: Passed Senate without amendment by Unanimous Consent.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-11-20): Bipartisan American Affordability and Jobs Act of 2026 This bill modifies federal permitting processes to expedite a wide range of projects. It also excludes from federal income tax certain damages from lawsuits relating to sexual acts. The bill limits the scope of the National Environmental Policy Act, including by further limiting the types of federal actions that trigger environmental review, and exempting additional types of projects from environmental review. The bill also limits permit obligations under the Clean Water Act, including by narrowing the scope of review for water quality certifications, extending the term for permits issued…
-- Unknown date | amendment_record | undated_baseline | SAMDT 6944 —  | event 028c253e6fc5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6913 —  | event 0562e8a0bcd7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6946 —  | event 08d391c5f5a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6996 —  | event 0a7291650072
-- Unknown date | amendment_record | undated_baseline | SAMDT 6962 —  | event 0b2bac2b99ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6905 —  | event 0bad2b868863
-- Unknown date | amendment_record | undated_baseline | SAMDT 6949 —  | event 0efb298d5f57
-- Unknown date | amendment_record | undated_baseline | SAMDT 6863 —  | event 0f6f7a87206d
-- Unknown date | amendment_record | undated_baseline | SAMDT 7007 —  | event 10eb05eea4be
-- Unknown date | amendment_record | undated_baseline | SAMDT 6878 —  | event 121c1c2b15dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6867 —  | event 13a4f9d28893
-- Unknown date | amendment_record | undated_baseline | SAMDT 6928 —  | event 15e376c7f8cd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6980 —  | event 173e0bdbca37
-- Unknown date | amendment_record | undated_baseline | SAMDT 7026 —  | event 177e56b91f02
-- Unknown date | amendment_record | undated_baseline | SAMDT 6958 —  | event 177e6238720e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6898 —  | event 18c6578dfd44
-- Unknown date | amendment_record | undated_baseline | SAMDT 7014 —  | event 1915a73e7057
-- Unknown date | amendment_record | undated_baseline | SAMDT 6860 —  | event 1947e2b3928e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6906 —  | event 1ab2c8d3c001
-- Unknown date | amendment_record | undated_baseline | SAMDT 6927 —  | event 1c2afe94d241
-- Unknown date | amendment_record | undated_baseline | SAMDT 6993 —  | event 1c639e22439f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6870 —  | event 1d844918ccd5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6866 —  | event 1e6335a5e2e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6859 —  | event 2085efe9570a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6882 —  | event 20d554c0c851
-- Unknown date | amendment_record | undated_baseline | SAMDT 6919 —  | event 21eee3052d8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6854 —  | event 23f1b2e011ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 6977 —  | event 24f45d2858f1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6865 —  | event 26686f47ac4e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6972 —  | event 27991a6c9cff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6995 —  | event 2967d5aa5f86
-- Unknown date | amendment_record | undated_baseline | SAMDT 6894 —  | event 2aada69a7371
-- Unknown date | amendment_record | undated_baseline | SAMDT 6891 —  | event 2aba87b35973
-- Unknown date | amendment_record | undated_baseline | SAMDT 6948 —  | event 2d82b9c04cc2
-- Unknown date | amendment_record | undated_baseline | SAMDT 7000 —  | event 2e5b162d67f4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6920 —  | event 32746294f950
-- Unknown date | amendment_record | undated_baseline | SAMDT 6938 —  | event 336ad3b7ce57
-- Unknown date | amendment_record | undated_baseline | SAMDT 7027 —  | event 33e374848c8a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6960 —  | event 3494fcbc8067
-- Unknown date | amendment_record | undated_baseline | SAMDT 6976 —  | event 34c7130dcc7d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6893 —  | event 38712917e94f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6968 —  | event 39721fc7bb50
-- Unknown date | amendment_record | undated_baseline | SAMDT 6961 —  | event 3e3522dcf6ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6998 —  | event 3e3a4562353c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6855 —  | event 3f08f3e16242
-- Unknown date | amendment_record | undated_baseline | SAMDT 6952 —  | event 3f8e374aa59a
-- Unknown date | amendment_record | undated_baseline | SAMDT 7025 —  | event 4018f42eb846
-- Unknown date | amendment_record | undated_baseline | SAMDT 6909 —  | event 41e2d5f8141c
-- Unknown date | amendment_record | undated_baseline | SAMDT 7009 —  | event 455bbcaefd80
-- Unknown date | amendment_record | undated_baseline | SAMDT 6997 —  | event 463178c59473
-- Unknown date | amendment_record | undated_baseline | SAMDT 6979 —  | event 46573491fc72
-- Unknown date | amendment_record | undated_baseline | SAMDT 6876 —  | event 4788a7fddf41
-- Unknown date | amendment_record | undated_baseline | SAMDT 6915 —  | event 495b571374c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 7005 —  | event 4d503ec34a4f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6941 —  | event 4e829b2113ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6872 —  | event 504f7adb75a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6908 —  | event 508f48fe210d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6939 —  | event 50c64c307876
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 50f7a5d48c63
-- Unknown date | amendment_record | undated_baseline | SAMDT 6899 —  | event 52f35950ecdd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6970 —  | event 54d0a671593e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6853 —  | event 57290a1fd28f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6911 —  | event 58604b1bd3c7
-- Unknown date | amendment_record | undated_baseline | SAMDT 7003 —  | event 59b69a93a1ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6957 —  | event 5a9bce004ab7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6850 —  | event 5d9bc0d74be3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6971 —  | event 5da7a6f46db5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6940 —  | event 5e3ecfcd53e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6954 —  | event 5fff69ca00d8
-- Unknown date | amendment_record | undated_baseline | SAMDT 7008 —  | event 60147f7a6724
-- Unknown date | amendment_record | undated_baseline | SAMDT 6982 —  | event 627ff7220bda
-- Unknown date | amendment_record | undated_baseline | SAMDT 7011 —  | event 64dc680e26aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6851 —  | event 659d8e783a15
-- Unknown date | amendment_record | undated_baseline | SAMDT 6923 —  | event 65dbfc2cd536
-- Unknown date | amendment_record | undated_baseline | SAMDT 6936 —  | event 662769569fce
-- Unknown date | amendment_record | undated_baseline | SAMDT 6945 —  | event 6679fe709b65
-- Unknown date | amendment_record | undated_baseline | SAMDT 6950 —  | event 668745466cbd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6912 —  | event 6718700a7385
-- Unknown date | amendment_record | undated_baseline | SAMDT 6943 —  | event 68ac2be81cc7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6930 —  | event 6b235033adc2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6921 —  | event 6de0b0ac20e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6880 —  | event 6e8c5afae2a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6879 —  | event 6fb049495aa3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6947 —  | event 7000d7f36aba
-- Unknown date | amendment_record | undated_baseline | SAMDT 6924 —  | event 737221f405e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6917 —  | event 75173cb020f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6959 —  | event 751b225e0b14
-- Unknown date | amendment_record | undated_baseline | SAMDT 6992 —  | event 75932c3b334d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6901 —  | event 770039a0716a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6990 —  | event 79cbbfc2d752
-- Unknown date | amendment_record | undated_baseline | SAMDT 6963 —  | event 7be506711d4f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6991 —  | event 7c76d5ddb919
-- Unknown date | amendment_record | undated_baseline | SAMDT 7023 —  | event 7feac6a25579
-- Unknown date | amendment_record | undated_baseline | SAMDT 6864 —  | event 807141786f62
-- Unknown date | amendment_record | undated_baseline | SAMDT 7018 —  | event 81f2126953ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6852 —  | event 82188019801d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6984 —  | event 834194323d9d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6986 —  | event 854ae41d6ee4
-- Unknown date | amendment_record | undated_baseline | SAMDT 7001 —  | event 870eca4eb229
-- Unknown date | amendment_record | undated_baseline | SAMDT 7020 —  | event 888398a1b7b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 7004 —  | event 89517bf5b98b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6955 —  | event 8bea848e7bb0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6935 —  | event 8c3cc0950425
-- Unknown date | amendment_record | undated_baseline | SAMDT 6931 —  | event 8c5b9c36525c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6902 —  | event 8d618b9fb2fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 7002 —  | event 8dd091bce1a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6871 —  | event 8ead6cae3846
-- Unknown date | amendment_record | undated_baseline | SAMDT 6925 —  | event 9002f39308f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6987 —  | event 908d7fa2d1fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6937 —  | event 911ffbea6931
-- Unknown date | amendment_record | undated_baseline | SAMDT 6933 —  | event 925d1c0ef70f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6904 —  | event 932bdd9d8d0d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6994 —  | event 942e06a96fa7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6951 —  | event 94bc297b02a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 7012 —  | event 960e50832a4e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6907 —  | event 968a74693d28
-- Unknown date | amendment_record | undated_baseline | SAMDT 7024 —  | event 978db5c1343f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6900 —  | event 98f8be83ba9f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6875 —  | event 9c2d04d17aa4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6942 —  | event 9db48e6a8ec1
-- Unknown date | amendment_record | undated_baseline | SAMDT 7010 —  | event a1de23aaf540
-- Unknown date | amendment_record | undated_baseline | SAMDT 6975 —  | event a7035a52c0cd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6892 —  | event a7eda04cbb5c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6985 —  | event a87f2771f7f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 7015 —  | event a8c139841ff0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6929 —  | event ac1012b915a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6956 —  | event ac98872f64f6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6897 —  | event ad20027da3f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6856 —  | event adea6b9ea402
-- Unknown date | amendment_record | undated_baseline | SAMDT 6966 —  | event ae41e5fea46b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6983 —  | event b08eb92a2d77
-- Unknown date | amendment_record | undated_baseline | SAMDT 7017 —  | event b131e79fd1dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 7006 —  | event b1fda5ac609d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6914 —  | event b290a5d80388
-- Unknown date | amendment_record | undated_baseline | SAMDT 6862 —  | event b2f66250e26b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6989 —  | event b4e6644fe5ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 6999 —  | event b68f35037083
-- Unknown date | amendment_record | undated_baseline | SAMDT 6964 —  | event b901b34dc2c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6896 —  | event b97b2cd3ae60
-- Unknown date | amendment_record | undated_baseline | SAMDT 6973 —  | event ba54ff42f220
-- Unknown date | amendment_record | undated_baseline | SAMDT 6877 —  | event bdad6a3fde0b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6858 —  | event bf5b89e35cca
-- Unknown date | amendment_record | undated_baseline | SAMDT 6934 —  | event c174aace79db
-- Unknown date | amendment_record | undated_baseline | SAMDT 6861 —  | event c1eecc976493
-- Unknown date | amendment_record | undated_baseline | SAMDT 6969 —  | event c3213018e76b
-- Unknown date | amendment_record | undated_baseline | SAMDT 7022 —  | event c34fafefddec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6857 —  | event c45e556e2fff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6932 —  | event c4e9f46c63f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6978 —  | event c905505658f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6967 —  | event d1abb1bc4434
-- Unknown date | amendment_record | undated_baseline | SAMDT 7013 —  | event d1de5a555368
-- Unknown date | amendment_record | undated_baseline | SAMDT 6974 —  | event d239c113f375
-- Unknown date | amendment_record | undated_baseline | SAMDT 6874 —  | event d3f891b0b62d
-- Unknown date | amendment_record | undated_baseline | SAMDT 7030 —  | event d48bd97f2e77
-- Unknown date | amendment_record | undated_baseline | SAMDT 6926 —  | event d9099f1b0afb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6965 —  | event dc3213eaa599
-- Unknown date | amendment_record | undated_baseline | SAMDT 6895 —  | event dc3f7023d3a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6918 —  | event dd95094bbd06
-- Unknown date | amendment_record | undated_baseline | SAMDT 7016 —  | event ea7d08a1b77d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6849 —  | event eb7fda15b936
-- Unknown date | amendment_record | undated_baseline | SAMDT 6916 —  | event ed99a53fb4a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6868 —  | event ee04874282ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 6953 —  | event f22585e38603
-- Unknown date | amendment_record | undated_baseline | SAMDT 6922 —  | event f257a417abf1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6981 —  | event f47f9c4b255b
-- Unknown date | amendment_record | undated_baseline | SAMDT 7019 —  | event f64420afacd3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6869 —  | event f9120a33cbbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6910 —  | event fb87626ea173
-- Unknown date | amendment_record | undated_baseline | SAMDT 6988 —  | event fc9fa384a206
-- Unknown date | amendment_record | undated_baseline | SAMDT 6903 —  | event fe27eaf3e088
-- Unknown date | amendment_record | undated_baseline | SAMDT 6873 —  | event ff1073b14bfc
-
-### 119/hr/2388 — Lower Elwha Klallam Tribe Project Lands Restoration Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2388
-Policy area: Native Americans
-Current action: Became Public Law No: 119-128.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-10-20): Lower Elwha Klallam Tribe Project Lands Restoration Act This act takes approximately 1,082.63 acres of specified lands in Washington into trust for the benefit of the Lower Elwha Klallam Tribe. Land taken into trust shall be part of the tribe's reservation. Further, the act prohibits gaming on the land taken into trust.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 586c72889832
-- 2026-12-18T19:45:36Z | summary_publication | administrative_summary_update | summary_publication | event 7d14af5d4f33
-
-### 119/hr/2400 — Pit River Land Transfer Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2400
-Policy area: Native Americans
-Current action: Star Print ordered on report 119-147.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-10-01): Pit River Land Transfer Act of 2026 This bill takes approximately 557 acres of specified federal land in Shasta County, California, into trust for the benefit of the Pit River Tribe. The land, known as the Four Corners Property, is currently administered and managed by the Forest Service. Administrative jurisdiction over the land must be transferred to the Department of the Interior. Interior must then take the land into trust for the benefit of the Tribe. The land taken into trust shall be part of the Tribe's reservation. The bill also prohibits gaming on the land taken into trust.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 19999ebbd178
-
-### 119/hr/2478 — Financial Exploitation Prevention Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2478
-Policy area: Finance and Financial Sector
-Current action: Became Public Law No: 119-159.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-12-09): Financial Exploitation Prevention Act of 2025 This act establishes procedures for delaying the redemption of certain securities if an investment company or agent believes that an older individual or an individual with certain impairments has been financially exploited. Specifically, the act allows for the delay of the redemption of a security issued by an open-end investment management company and serviced by a transfer agent if the company or agent reasonably believes the redemption involves the financial exploitation of an individual (1) age 65 or older, or (2) age 18 or older who is unable to protect his or her own interests due to a menta…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 34c6758df3d6
-- 2026-12-15T21:32:06Z | summary_publication | administrative_summary_update | summary_publication | event 81fe3d5cad10
+CRS summary excerpt (action date 2025-01-13): Continued Rapid Ohia Death Response Act of 2025 This bill establishes requirements to research and control Rapid Ohia Death, which is the disease caused by the fungal pathogen known as Ceratocystis fimbriata that affects the tree of the species Metrosideros polymorpha . Specifically, the Department of the Interior must partner with the Department of Agriculture (USDA) and Hawaii to control and address Rapid Ohia Death. In addition, the U.S. Geological Survey and the Forest Service Institute of Pacific Islands Forestry must continue to research Rapid Ohia Death vectors and transmission. The U.S. Fish and Wildlife Service must continue to partn…
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 0ade9c9e50cd
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 73f26a4c19dc
+- 2026-12-18 | action | recent_date | Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous Consent. | event b698da5cc1ef
 
 ### 119/hr/3937 — Wabeno Economic Development Act
 Official record: https://www.congress.gov/bill/119th-congress/house-bill/3937
 Policy area: Public Lands and Natural Resources
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 494.
-Previous observed action: Unverified
+Current action: Passed Senate with an amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 494.
 CRS summary excerpt (action date 2025-06-11): Wabeno Economic Development Act This bill requires the Forest Service to convey approximately 14 acres of federal land, including the mineral rights, in the Chequamegon-Nicolet National Forest, Wisconsin, to Tony's Wabeno Redi-Mix, LLC, upon receiving an offer to buy the land for market value. The Forest Service must complete an appraisal to determine the market value of the land, and the offer must be received within 180 days after federal approval of such appraisal. Tony's Wabeno Redi-Mix, LLC, must pay an amount equal to the market value of the land and all associated costs as a condition of conveyance. Additionally, the Department of the …
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed Amendment Senate | event 11c2e46bcd1a
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event 4fa890f34177
+- 2026-12-18 | action | recent_date | Passed Senate with an amendment by Unanimous Consent. | event 62e74ce91057
+- 2026-12-18 | action | recent_date | Measure laid before Senate by unanimous consent. | event 638a78aae047
+- 2026-12-18 | amendment_record | recent_date | SAMDT 7141 — To provide for the disposition and use of certain proceeds. | event aa77a770ce02
 
-### 119/hr/5235 — Skills-Based Federal Contracting Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5235
+### 119/hr/4283 — To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the "Captain E. Royce Williams Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4283
 Policy area: Government Operations and Politics
-Current action: Became Public Law No: 119-160.
+Current action: Passed Senate without amendment by Unanimous Consent.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-09-09): Skills-Based Federal Contracting Act This bill prohibits federal contract bid solicitations for contractor personnel from including minimum educational requirements unless the contracting officer justifies the requirements. The prohibition applies to educational requirements that may be met through education alone, education or experience, or a combination of education and experience. The bill also requires the Office of Management and Budget to issue implementing guidance to federal agencies, including instructions for contracting officers that encourage using alternatives to education requirements.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 5b289ce9ebcc
+CRS summary excerpt (action date 2025-07-02): This bill designates the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the "Captain E. Royce Williams Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 59eb814f8f97
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event fd77ce0fa527
 
-### 119/hr/5334 — Lindsey O. Graham Sanctioning Russia and Iran Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5334
-Policy area: International Affairs
-Current action: Became Public Law No: 119-111.
+### 119/hr/4288 — To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the "Corporal Patrick D. Tillman VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4288
+Policy area: Armed Forces and National Security
+Current action: Passed Senate without amendment by Unanimous Consent.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-18): Lindsey O. Graham Sanctioning Russia and Iran Act of 2026 This act imposes a variety of sanctions, tariffs, and prohibitions related to Russia, extends an Iran-related sanctions law, and expands a tax deduction for teacher expenses to include early childhood educators. DIVISION A--LINDSEY O. GRAHAM SANCTIONING RUSSIA AND IRAN ACT OF 2026 TITLE I--SANCTIONS WITH RESPECT TO THE RUSSIAN FEDERATION Under the act, the President must impose visa- and property-blocking sanctions on specified persons (individuals and entities) such as the Russian president and certain Russian military commanders. The President must also increase the rate of duty up t…
-- Unknown date | amendment_record | undated_baseline | SAMDT 6720 —  | event 01fc5ebbda22
-- Unknown date | amendment_record | undated_baseline | SAMDT 6723 —  | event 04ec0b735b1a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6727 —  | event 3664384a0dd3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6730 —  | event 4dc624ceeff7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6722 —  | event 5464522d2692
-- Unknown date | amendment_record | undated_baseline | SAMDT 6713 —  | event 6ad9568eabff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6731 —  | event 6f2d6cd74e92
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 770f8947df41
-- Unknown date | amendment_record | undated_baseline | SAMDT 6728 —  | event 81de5e1a0a28
-- Unknown date | amendment_record | undated_baseline | SAMDT 6724 —  | event 911cabf027ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 6729 —  | event 97885705c3ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6719 —  | event 9a3c0a7241fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6717 —  | event 9d0a2c4322aa
-- 2026-12-18T18:53:43Z | summary_publication | administrative_summary_update | summary_publication | event 9f6266fabe94
-- Unknown date | amendment_record | undated_baseline | SAMDT 6721 —  | event a60478a596d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6716 —  | event a6649082c782
-- Unknown date | amendment_record | undated_baseline | SAMDT 6710 —  | event d6439e133b12
-- Unknown date | amendment_record | undated_baseline | SAMDT 6714 —  | event db8bb2492429
-- Unknown date | amendment_record | undated_baseline | SAMDT 6726 —  | event f7cc555ae95d
+CRS summary excerpt (action date 2025-07-02): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in San Jose, California, as the Corporal Patrick D. Tillman Department of Veterans Affairs Clinic or the Pat Tillman VA Clinic.
+- 2026-12-18 | action | recent_date | Senate Committee on Veterans' Affairs discharged by Unanimous Consent. | event 48ae844176d5
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 6883f061f3ed
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event be10cd92ba4b
 
-### 119/hr/5366 — Doug LaMalfa Federal Disaster Tax Relief Certainty Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5366
+### 119/hr/5645 — Pray Safe Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5645
+Policy area: Emergency Management
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+CRS summary excerpt (action date 2025-09-30): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. Pray Safe Act of 2025 This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report th…
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 1f258ca16b58
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event df2569013e1f
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event f5bec1492d71
+
+### 119/hr/6006 — To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the "Tuskegee Airmen Memorial Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6006
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-11-10): This bill designates the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the "Tuskegee Airmen Memorial Post Office".
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event 19a47f4ab86b
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 3493205160f7
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 998ef3b3cb4d
+
+### 119/hr/6099 — To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the "Wallie Howard Jr. Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6099
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-11-18): This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the "Wallie Howard Jr. Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 01371469f670
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 0defce160d4f
+
+### 119/hr/6644 — 21st Century ROAD to Housing Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6644
+Policy area: Housing and Community Development
+Current action: Became Public Law No: 119-101.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-11): 21st Century ROAD to Housing Act This act establishes and modifies various federal housing programs. TITLE I--OPPORTUNITIES FOR HOUSING (Sec. 101) This section requires the Department of Housing and Urban Development (HUD) to review the performance of organizations that receive grants to provide housing counseling services. Such review may take into account the performance of individual counselors. HUD may terminate assistance for such organizations that are not in compliance with the program's requirements. (Sec. 102) This section requires HUD to establish best practices and provide technical assistance to state and local entities to support…
+- Unknown date | amendment_record | undated_baseline | SAMDT 4391 —  | event 0484ab9878af
+- Unknown date | amendment_record | undated_baseline | SAMDT 4381 —  | event 05d0ab591e8c
+- Unknown date | amendment_record | undated_baseline | SAMDT 4335 —  | event 06e0c92f8329
+- Unknown date | amendment_record | undated_baseline | SAMDT 4343 —  | event 07c5d451f56b
+- Unknown date | amendment_record | undated_baseline | SAMDT 4356 —  | event 08536710d94d
+- Unknown date | amendment_record | undated_baseline | SAMDT 4309 —  | event 0abfc176fad1
+- Unknown date | amendment_record | undated_baseline | SAMDT 4316 —  | event 15c0608afa48
+- Unknown date | amendment_record | undated_baseline | SAMDT 4362 —  | event 17b94545c32c
+- Unknown date | amendment_record | undated_baseline | SAMDT 5839 —  | event 1bfb4b260595
+- Unknown date | amendment_record | undated_baseline | SAMDT 4342 —  | event 24c1a24c1895
+- Unknown date | amendment_record | undated_baseline | SAMDT 4331 —  | event 28060031ff46
+- Unknown date | amendment_record | undated_baseline | SAMDT 4373 —  | event 2820044691d8
+- Unknown date | amendment_record | undated_baseline | SAMDT 4304 —  | event 28a18c01d245
+- Unknown date | amendment_record | undated_baseline | SAMDT 4351 —  | event 2c28eaa3d6e5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4364 —  | event 2f57e512a695
+- Unknown date | amendment_record | undated_baseline | SAMDT 4372 —  | event 314c54217ba7
+- Unknown date | amendment_record | undated_baseline | SAMDT 4341 —  | event 31a6b38b1470
+- Unknown date | amendment_record | undated_baseline | SAMDT 4363 —  | event 37445917bdb5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4325 —  | event 38a1a70c64a1
+- Unknown date | amendment_record | undated_baseline | SAMDT 4385 —  | event 3973669d5dc7
+- Unknown date | amendment_record | undated_baseline | SAMDT 4359 —  | event 3a3eee835ab0
+- Unknown date | amendment_record | undated_baseline | SAMDT 4398 —  | event 4009cfe91bf0
+- Unknown date | amendment_record | undated_baseline | SAMDT 4365 —  | event 4096c455c92f
+- Unknown date | amendment_record | undated_baseline | SAMDT 4386 —  | event 438326fecdce
+- Unknown date | amendment_record | undated_baseline | SAMDT 4318 —  | event 460805027b9e
+- Unknown date | amendment_record | undated_baseline | SAMDT 4380 —  | event 47228edb4f65
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 49a109ceab8b
+- Unknown date | amendment_record | undated_baseline | SAMDT 4346 —  | event 4b130f84c26c
+- Unknown date | amendment_record | undated_baseline | SAMDT 4361 —  | event 4e11553560e4
+- Unknown date | amendment_record | undated_baseline | SAMDT 4320 —  | event 4f9a07f6a5bf
+- Unknown date | amendment_record | undated_baseline | SAMDT 4368 —  | event 500dcbb73ce8
+- Unknown date | amendment_record | undated_baseline | SAMDT 4366 —  | event 5213b176a116
+- Unknown date | amendment_record | undated_baseline | SAMDT 4371 —  | event 544c81ee811d
+- Unknown date | amendment_record | undated_baseline | SAMDT 5830 —  | event 577ad0d15d9c
+- Unknown date | amendment_record | undated_baseline | SAMDT 4388 —  | event 583f9429c082
+- Unknown date | amendment_record | undated_baseline | SAMDT 4394 —  | event 5865efdbef64
+- Unknown date | amendment_record | undated_baseline | SAMDT 4393 —  | event 5a99802da6d2
+- Unknown date | amendment_record | undated_baseline | SAMDT 4339 —  | event 5f597c865672
+- Unknown date | amendment_record | undated_baseline | SAMDT 4322 —  | event 614036861e1d
+- Unknown date | amendment_record | undated_baseline | SAMDT 4376 —  | event 634e41ace558
+- Unknown date | amendment_record | undated_baseline | SAMDT 4378 —  | event 6816620f8a32
+- Unknown date | amendment_record | undated_baseline | SAMDT 4347 —  | event 6907af7d7864
+- Unknown date | amendment_record | undated_baseline | SAMDT 4395 —  | event 6a18fd2b66c5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4396 —  | event 6c3d64061c16
+- Unknown date | amendment_record | undated_baseline | SAMDT 4340 —  | event 6d2ec1a7d0a1
+- Unknown date | amendment_record | undated_baseline | SAMDT 4348 —  | event 6f0eb67504a5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4382 —  | event 72310d072fa9
+- Unknown date | amendment_record | undated_baseline | SAMDT 4323 —  | event 739a862f6ad5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4352 —  | event 75335f08d746
+- Unknown date | amendment_record | undated_baseline | SAMDT 4390 —  | event 75e79119b619
+- Unknown date | amendment_record | undated_baseline | SAMDT 4357 —  | event 76240f36cdd9
+- Unknown date | amendment_record | undated_baseline | SAMDT 4333 —  | event 7d990701baa7
+- Unknown date | amendment_record | undated_baseline | SAMDT 4369 —  | event 8559da1da81d
+- Unknown date | amendment_record | undated_baseline | SAMDT 4303 —  | event 8825f10ca421
+- Unknown date | amendment_record | undated_baseline | SAMDT 4326 —  | event 884ff602b606
+- Unknown date | amendment_record | undated_baseline | SAMDT 4360 —  | event 8bb25f52b9b5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4370 —  | event 8d4ea6c230b2
+- Unknown date | amendment_record | undated_baseline | SAMDT 4319 —  | event 8e28865ebf87
+- Unknown date | amendment_record | undated_baseline | SAMDT 4337 —  | event 9a642542d555
+- Unknown date | amendment_record | undated_baseline | SAMDT 5831 —  | event 9c81a2078fae
+- Unknown date | amendment_record | undated_baseline | SAMDT 4338 —  | event 9dc6368f06cf
+- Unknown date | amendment_record | undated_baseline | SAMDT 4329 —  | event 9e3cde342632
+- Unknown date | amendment_record | undated_baseline | SAMDT 4336 —  | event 9f2f58fec865
+- Unknown date | amendment_record | undated_baseline | SAMDT 4344 —  | event a041d2eec65c
+- Unknown date | amendment_record | undated_baseline | SAMDT 4377 —  | event a35dca08d3e6
+- Unknown date | amendment_record | undated_baseline | SAMDT 4350 —  | event a3fbca3922fc
+- Unknown date | amendment_record | undated_baseline | SAMDT 4379 —  | event af45f556f560
+- Unknown date | amendment_record | undated_baseline | SAMDT 4334 —  | event b0d14691d7eb
+- Unknown date | amendment_record | undated_baseline | SAMDT 4324 —  | event b14ef0150351
+- Unknown date | amendment_record | undated_baseline | SAMDT 4392 —  | event b36306c28597
+- Unknown date | amendment_record | undated_baseline | SAMDT 4383 —  | event b3cf7de29224
+- Unknown date | amendment_record | undated_baseline | SAMDT 4374 —  | event b41170ec7a44
+- Unknown date | amendment_record | undated_baseline | SAMDT 4384 —  | event bb7e8d21a610
+- Unknown date | amendment_record | undated_baseline | SAMDT 4358 —  | event bf0c11b156e5
+- Unknown date | amendment_record | undated_baseline | SAMDT 4375 —  | event cf6d8c2b093e
+- Unknown date | amendment_record | undated_baseline | SAMDT 4387 —  | event cfa6fd868338
+- Unknown date | amendment_record | undated_baseline | SAMDT 4355 —  | event dc73a6afbe5f
+- Unknown date | amendment_record | undated_baseline | SAMDT 4345 —  | event dd0d07d9c0e6
+- Unknown date | amendment_record | undated_baseline | SAMDT 4317 —  | event dda72996751b
+- Unknown date | amendment_record | undated_baseline | SAMDT 4389 —  | event dedc092dd0ce
+- Unknown date | amendment_record | undated_baseline | SAMDT 4349 —  | event e090cc1fde75
+- Unknown date | amendment_record | undated_baseline | SAMDT 4305 —  | event e2ea272bd3e9
+- Unknown date | amendment_record | undated_baseline | SAMDT 4354 —  | event e644246eefc3
+- Unknown date | amendment_record | undated_baseline | SAMDT 5838 —  | event e67dcd83c9a8
+- Unknown date | amendment_record | undated_baseline | SAMDT 4367 —  | event e756798252d6
+- Unknown date | amendment_record | undated_baseline | SAMDT 4306 —  | event e9e9c4c47708
+- Unknown date | amendment_record | undated_baseline | SAMDT 4321 —  | event f100ef1fe196
+- Unknown date | amendment_record | undated_baseline | SAMDT 4328 —  | event f7327ff517c9
+- Unknown date | amendment_record | undated_baseline | SAMDT 4332 —  | event f73d3d4b8b2f
+- Unknown date | amendment_record | undated_baseline | SAMDT 4397 —  | event f76425066e27
+- Unknown date | amendment_record | undated_baseline | SAMDT 4327 —  | event f7d40e87a15f
+- Unknown date | amendment_record | undated_baseline | SAMDT 4330 —  | event fce6e4c75af8
+
+### 119/hr/6685 — To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6685
 Policy area: Taxation
-Current action: Became Public Law No: 119-108.
+Current action: Message on Senate action sent to the House.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-11): Doug LaMalfa Federal Disaster Tax Relief Certainty Act This act extends the federal tax deduction for qualified disaster-related personal casualty losses and the exclusion from gross income of qualified wildfire relief payments. Under current law, unreimbursed personal casualty losses arising in a qualified disaster area (qualified disaster-related personal casualty losses) are deductible (as an itemized tax deduction or as part of the standard tax deduction) if such losses exceed $500 per casualty. A qualified disaster area is an area with respect to which a major disaster has been declared during the period beginning in 2020 and ending 60 d…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 1a61109cae9a
+CRS summary excerpt (action date 2025-12-12): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements. Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an electio…
+- 2026-12-17 | action | historical_catchup | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event d9fdf4fd0e47
+
+### 119/hr/6703 — America the Beautiful Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6703
+Policy area: Health
+Current action: Message on Senate action sent to the House.
+Previous observed action: Senate agreed to the House amendments to Senate amendment to H.R. 6703 by Unanimous Consent.
+CRS summary excerpt (action date 2026-12-15): America the Beautiful Act This bill extends the National Parks and Public Land Legacy Restoration Fund, addresses entrance fees at national parks, increases the micro-purchase threshold, and provides for mineral leasing in Carlsbad, New Mexico, among other provisions. Specifically, bill reauthorizes through FY2028 and revises the National Parks and Public Land Legacy Restoration Fund, which supports maintenance and repair projects in national parks and on public lands. The bill requires each applicable agency (e.g., the National Park Service) to use at least a specified percentage of funds for deferred maintenance projects that are not relate…
+- 2026-12-18 | action | recent_date | Message on Senate action sent to the House. | event bdce6db8c546
+
+### 119/hr/6963 — To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the "Rodney C. Hamilton Sr. VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6963
+Policy area: Armed Forces and National Security
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-01-07): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the Rodney C. Hamilton Sr. VA Clinic.
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 213969ab7b2a
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 5da17a198b39
+- 2026-12-18 | action | recent_date | Senate Committee on Veterans' Affairs discharged by Unanimous Consent. | event 7a1f6ab21039
+
+### 119/hr/7273 — NASA Authorization Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7273
+Policy area: Science, Technology, Communications
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Received in the Senate.
+CRS summary excerpt (action date 2026-12-16): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. ( Low-Earth orbit encom…
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 3a26837124ad
+- 2026-12-17 | action | historical_catchup | Received in the Senate, read twice. | event 4fd9713a056c
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event af6200942921
+
+### 119/hr/7365 — To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the "Colonel Edward Shames Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7365
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-02-04): This bill designates the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the "Colonel Edward Shames Post Office Building".
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event 98c65d0c8007
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 9fb1748d12c1
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event b48560061f7c
+
+### 119/hr/8225 — To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8225
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-09): This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 52f8f87def57
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 57fdbf2f82ba
+
+### 119/hr/8326 — To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the "James A. Cotten Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8326
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-16): This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the "James A. Cotten Post Office".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 0898c7c37fd2
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 863a39c2a851
+
+### 119/hr/8419 — To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8419
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-21): This bill designates the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 41697de0c5c9
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 597547c08683
+
+### 119/hr/8481 — Kayleigh’s Law Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8481
+Policy area: Crime and Law Enforcement
+Current action: Passed Senate without amendment by Voice Vote.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-06): Kayleigh’s Law Act of 2026 This bill establishes a federal statutory framework to require federal courts to issue an order prohibiting contact with a victim (i.e., a no-contact order) in the case of a defendant who is convicted of certain violent crimes or sex crimes. Specifically, in the case of a defendant convicted of a felony offense that is a crime of violence or that involves a sexual act or sexual conduct, on a motion by the victim or federal government, the court must issue a no-contact order. Under the framework, the no-contact order must be imposed at sentencing and be in effect for the lifetime of the defendant unless it is termina…
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Voice Vote. | event c3b272d032a1
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Voice Vote. | event d9a9d28879c7
+- 2026-12-18 | action | recent_date | Senate Committee on the Judiciary discharged by Unanimous Consent. | event da11c1cb6801
+
+### 119/hr/8945 — To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S. Representative Colleen Hanabusa Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8945
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-20): This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S Representative Colleen Hanabusa Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event c72f76a79b0c
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event f967a0a175db
+
+### 119/hr/8999 — To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8999
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-21): This bill designates the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 2df58508ff06
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 96e2ac126fed
+
+### 119/hr/9026 — To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the "Detective Luis G. Alvarez Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9026
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-26): This bill designates the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the "Detective Luis G. Alvarez Post Office".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 18cda7e187b1
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event b0476190eba3
+
+### 119/hr/9570 — To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the "Francis C. Flaherty Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9570
+Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-02): This bill designates the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the "Francis C. Flaherty Post Office Building".
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event a37394d07ac0
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event abafa437e53a
 
 ### 119/s/1052 — A bill to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, and for other purposes.
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1052
 Policy area: Emergency Management
-Current action: Committee on Energy and Natural Resources. Hearings held.
-Previous observed action: Unverified
+Current action: Passed Senate with an amendment by Unanimous Consent.
+Previous observed action: Committee on Energy and Natural Resources. Hearings held.
 Official summary not available; consult text versions in JSON.
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event ef9f59e9a536
+- 2026-12-18 | action | recent_date | Passed Senate with an amendment by Unanimous Consent. | event 20d7deb2db2e
+- 2026-12-18 | action | recent_date | Measure laid before Senate by unanimous consent. | event 24dbecfcf385
+- 2026-12-18 | action | recent_date | Senate Committee on Energy and Natural Resources discharged by Unanimous Consent. | event 4abeef9261e0
+- 2026-12-18 | amendment_record | recent_date | SAMDT 7142 — To modify the authorization of appropriations. | event 7a5628319be6
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event c716c8a688fb
 
-### 119/s/1288 — Finger Lakes National Heritage Area Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1288
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Finger Lakes National Heritage Area Act This bill designates the Finger Lakes National Heritage Area in New York as a component of the National Heritage Area System. The area consists of Cayuga, Chemung, Cortland, Livingston, Monroe, Onondaga, Ontario, Schuyler, Seneca, Steuben, Tioga, Tompkins, Wayne, and Yates Counties. (The National Park Service administers National Heritage Areas, which Congress designates as places where natural, cultural, and historic resources come together to form a nationally important landscape.) The Finger Lakes Tourism Alliance is designated as the local coordinating entity for the area and must submit to the Nati…
-- 2026-12-18T14:54:17Z | summary_publication | administrative_summary_update | summary_publication | event d1414affd9f9
-
-### 119/s/162 — Recruiting Families Using Data Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/162
-Policy area: Families
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-12-02): Recruiting Families Using Data Act of 2025 This bill requires state plans for child welfare services to provide for the development and implementation of a family partnership plan to improve foster care placement stability, increase rates of kinship placements, and align the composition of foster and adoptive families with the needs of children in or entering foster care. The Children's Bureau of the Administration for Children and Families also must include in its annual report information from states about the number, demographics, and characteristics of foster and adoptive families as well as a summary of the challenges related to recruiti…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 2daabe81e2ed
+### 119/s/1784 — MAPS Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1784
+Policy area: Health
+Current action: Message on Senate action sent to the House.
+Previous observed action: Passed Senate with an amendment by Unanimous Consent.
+CRS summary excerpt (action date 2025-05-15): Mapping America’s Pharmaceutical Supply Act or the MAPS Act This bill requires the Food and Drug Administration (FDA) to continually update its essential medicines list and identify risks and vulnerabilities in the associated supply chains. In 2020, in response to an executive order, the FDA published a list of essential medicines deemed medically necessary to have available at all times. The bill requires the FDA to update and maintain this list to include drugs and ingredients (1) related to responding to public health threats and emergency incidents, (2) of greatest priority for providing health care and at high risk of shortage, (3) the s…
+- 2026-12-18 | action | recent_date | Message on Senate action sent to the House. | event 4fe7a1adc587
+- 2026-12-17 | action | historical_catchup | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event fb5f46c3f142
 
 ### 119/s/1787 — Dolores River National Conservation Area and Special Management Area Act
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1787
 Policy area: Public Lands and Natural Resources
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 480.
-Previous observed action: Unverified
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 480.
 CRS summary excerpt (action date 2025-05-15): Dolores River National Conservation Area and Special Management Area Act This bill establishes the Dolores River National Conservation Area and the Dolores River Special Management Area in Colorado to protect certain natural, recreational, scenic, cultural, historical, and other values of the areas. The conservation area must consist of approximately 52,872 acres of Bureau of Land Management land. The special management area must consist of approximately 15,452 acres of federal land in the San Juan National Forest. A management plan must be developed for each area. The bill directs the Department of the Interior to allow for the continued use…
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 36fcc67b7e7e
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event df3262a6b117
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event ff50c3174a30
 
-### 119/s/2 — Secure America Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2
-Policy area: Immigration
-Current action: Became Public Law No: 119-98.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-06-10): Secure America Act This act provides $70 billion in funding to the Department of Homeland Security (DHS), U.S. Customs and Border Protection (CBP), and U.S. Immigration and Customs Enforcement (ICE) through FY2029 for immigration enforcement, border security, and related activities. It is known as a reconciliation bill and includes legislation submitted by certain congressional committees pursuant to provisions in the FY2026 congressional budget resolution ( S. Con. Res. 33 ) that directed the committees to submit legislation to the House or Senate Budget Committee that will increase the deficit. (Reconciliation bills are considered by Congre…
-- Unknown date | amendment_record | undated_baseline | SAMDT 5720 —  | event 00d32c7debaf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5544 —  | event 02f69b1fa716
-- Unknown date | amendment_record | undated_baseline | SAMDT 5761 —  | event 0310616cb271
-- Unknown date | amendment_record | undated_baseline | SAMDT 5590 —  | event 036fbef9194d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5505 —  | event 03d42622a739
-- Unknown date | amendment_record | undated_baseline | SAMDT 5461 —  | event 040d84d20a23
-- Unknown date | amendment_record | undated_baseline | SAMDT 5733 —  | event 0460fa65dd64
-- Unknown date | amendment_record | undated_baseline | SAMDT 5693 —  | event 046593b14349
-- Unknown date | amendment_record | undated_baseline | SAMDT 5567 —  | event 04ac88a2a1a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5725 —  | event 0544f6e75534
-- Unknown date | amendment_record | undated_baseline | SAMDT 5486 —  | event 054c090aed30
-- Unknown date | amendment_record | undated_baseline | SAMDT 5665 —  | event 0588ecfb82da
-- Unknown date | amendment_record | undated_baseline | SAMDT 5695 —  | event 05c476bc3a09
-- Unknown date | amendment_record | undated_baseline | SAMDT 5532 —  | event 05f9ef662fc9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5668 —  | event 0627cd2231db
-- Unknown date | amendment_record | undated_baseline | SAMDT 5636 —  | event 07d2df040bb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5702 —  | event 09250b11774d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5600 —  | event 092ea6d959e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5774 —  | event 0a13be95e7d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5502 —  | event 0a356caec183
-- Unknown date | amendment_record | undated_baseline | SAMDT 5623 —  | event 0c0c4321acb9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5555 —  | event 0d1b55604da2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5709 —  | event 0e23b9e637da
-- Unknown date | amendment_record | undated_baseline | SAMDT 5490 —  | event 0e28f4399a79
-- Unknown date | amendment_record | undated_baseline | SAMDT 5615 —  | event 0efcf2ef0786
-- Unknown date | amendment_record | undated_baseline | SAMDT 5689 —  | event 104923f755ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 5495 —  | event 10dadf838870
-- Unknown date | amendment_record | undated_baseline | SAMDT 5450 —  | event 11e4674db69f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5583 —  | event 12242daffb35
-- Unknown date | amendment_record | undated_baseline | SAMDT 5617 —  | event 13ef71976bbe
-- Unknown date | amendment_record | undated_baseline | SAMDT 5603 —  | event 14a555fa45f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5781 —  | event 15b2feed9c31
-- Unknown date | amendment_record | undated_baseline | SAMDT 5726 —  | event 166ade6c9ca3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5785 —  | event 19028674243c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5614 —  | event 19093fc10b96
-- Unknown date | amendment_record | undated_baseline | SAMDT 5488 —  | event 1932957c3003
-- Unknown date | amendment_record | undated_baseline | SAMDT 5499 —  | event 19b61ba9d9fc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5498 —  | event 19ba61265939
-- Unknown date | amendment_record | undated_baseline | SAMDT 5758 —  | event 19e7f7dd10f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5802 —  | event 1be52a2a4fa0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5762 —  | event 1c64218bf9df
-- Unknown date | amendment_record | undated_baseline | SAMDT 5778 —  | event 1d3577785aff
-- Unknown date | amendment_record | undated_baseline | SAMDT 5470 —  | event 1e43b18be027
-- Unknown date | amendment_record | undated_baseline | SAMDT 5786 —  | event 1e48e9da6ed3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5712 —  | event 1ebe65d52729
-- Unknown date | amendment_record | undated_baseline | SAMDT 5609 —  | event 1edc7535b252
-- Unknown date | amendment_record | undated_baseline | SAMDT 5711 —  | event 1f3f07538cc4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5474 —  | event 1f729d1d2000
-- Unknown date | amendment_record | undated_baseline | SAMDT 5562 —  | event 200b99a06ce1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5569 —  | event 209b3593fc98
-- Unknown date | amendment_record | undated_baseline | SAMDT 5784 —  | event 214f8a481f41
-- Unknown date | amendment_record | undated_baseline | SAMDT 5765 —  | event 2629c221121e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5610 —  | event 267ece6828f7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5744 —  | event 2680d6d2d138
-- Unknown date | amendment_record | undated_baseline | SAMDT 5605 —  | event 2bd03178f332
-- Unknown date | amendment_record | undated_baseline | SAMDT 5661 —  | event 2c097f3da3df
-- Unknown date | amendment_record | undated_baseline | SAMDT 5642 —  | event 2c28a4ca5f0e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5479 —  | event 2ca44e0d84e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5527 —  | event 2cd25379c0be
-- Unknown date | amendment_record | undated_baseline | SAMDT 5794 —  | event 2d2ba391ba1a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5792 —  | event 2db568992327
-- Unknown date | amendment_record | undated_baseline | SAMDT 5630 —  | event 2ec80310ca26
-- Unknown date | amendment_record | undated_baseline | SAMDT 5640 —  | event 2ecd526818e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5780 —  | event 2eeb45ddfff0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5677 —  | event 2f237461cac5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5449 —  | event 2fbcc39a7a73
-- Unknown date | amendment_record | undated_baseline | SAMDT 5741 —  | event 2fd542dbb615
-- Unknown date | amendment_record | undated_baseline | SAMDT 5703 —  | event 30711edc6caf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5739 —  | event 30ab80c4b906
-- Unknown date | amendment_record | undated_baseline | SAMDT 5563 —  | event 311c71d16daf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5513 —  | event 316726647e44
-- Unknown date | amendment_record | undated_baseline | SAMDT 5460 —  | event 31da870fb66e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5637 —  | event 3217372815b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5466 —  | event 324cf9117cd1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5681 —  | event 326f313599a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5564 —  | event 33bbd6976db0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5645 —  | event 34114c648bb6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5658 —  | event 3421fb565684
-- Unknown date | amendment_record | undated_baseline | SAMDT 5597 —  | event 342d952e2327
-- Unknown date | amendment_record | undated_baseline | SAMDT 5529 —  | event 3554458b49ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 5580 —  | event 36b01b75cae9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5787 —  | event 3706277db769
-- Unknown date | amendment_record | undated_baseline | SAMDT 5769 —  | event 371749a73bfe
-- Unknown date | amendment_record | undated_baseline | SAMDT 5767 —  | event 379fcbe10428
-- Unknown date | amendment_record | undated_baseline | SAMDT 5659 —  | event 381288950f5d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5560 —  | event 38d8b789200b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5446 —  | event 39985654fab2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5692 —  | event 3a9b592e0da9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5662 —  | event 3abf2bca658b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5738 —  | event 3af870e336d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5734 —  | event 3afddb671dc8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5651 —  | event 3c1fbfef62b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5528 —  | event 3d1fcd5b9916
-- Unknown date | amendment_record | undated_baseline | SAMDT 5750 —  | event 3ef062a77682
-- Unknown date | amendment_record | undated_baseline | SAMDT 5811 —  | event 3f09ef3f798d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5515 —  | event 3fe0ddd896da
-- Unknown date | amendment_record | undated_baseline | SAMDT 5522 —  | event 403672b8d627
-- Unknown date | amendment_record | undated_baseline | SAMDT 5469 —  | event 404e8e945a98
-- Unknown date | amendment_record | undated_baseline | SAMDT 5777 —  | event 4125d36a196a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5481 —  | event 417a66e1a08f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5671 —  | event 418c57398652
-- Unknown date | amendment_record | undated_baseline | SAMDT 5608 —  | event 449ba8e06c3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5691 —  | event 45a5f402dd38
-- Unknown date | amendment_record | undated_baseline | SAMDT 5697 —  | event 470beb0bfc6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5764 —  | event 475a2e5f1920
-- Unknown date | amendment_record | undated_baseline | SAMDT 5510 —  | event 477747dcf504
-- Unknown date | amendment_record | undated_baseline | SAMDT 5616 —  | event 48dea26e62f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5682 —  | event 4919c352590d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5568 —  | event 49997daef0c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5547 —  | event 4a9f537b9f68
-- Unknown date | amendment_record | undated_baseline | SAMDT 5578 —  | event 4acb71207edf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5507 —  | event 4c0df68197b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5602 —  | event 4c845b385729
-- Unknown date | amendment_record | undated_baseline | SAMDT 5468 —  | event 4d353ace0fc4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5459 —  | event 4efb1ca786e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5685 —  | event 4f1d34320a9a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5748 —  | event 50212d18833b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5714 —  | event 50d989b466db
-- Unknown date | amendment_record | undated_baseline | SAMDT 5683 —  | event 53738953dba0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5558 —  | event 53b1b52893d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5520 —  | event 55f62847e852
-- Unknown date | amendment_record | undated_baseline | SAMDT 5588 —  | event 56676afa6f86
-- Unknown date | amendment_record | undated_baseline | SAMDT 5508 —  | event 569f9d116709
-- Unknown date | amendment_record | undated_baseline | SAMDT 5582 —  | event 570045ed479b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5669 —  | event 5713ab567100
-- Unknown date | amendment_record | undated_baseline | SAMDT 5723 —  | event 585154513d31
-- Unknown date | amendment_record | undated_baseline | SAMDT 5641 —  | event 5a0192ac0421
-- Unknown date | amendment_record | undated_baseline | SAMDT 5701 —  | event 5a375f579d24
-- Unknown date | amendment_record | undated_baseline | SAMDT 5626 —  | event 5a58be1cd473
-- Unknown date | amendment_record | undated_baseline | SAMDT 5759 —  | event 5adc0d768786
-- Unknown date | amendment_record | undated_baseline | SAMDT 5559 —  | event 5b37cd01a7f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5628 —  | event 5c001475c203
-- Unknown date | amendment_record | undated_baseline | SAMDT 5663 —  | event 5c8263178c36
-- Unknown date | amendment_record | undated_baseline | SAMDT 5454 —  | event 5cfe32c5589d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5755 —  | event 5d50f679f5ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 5688 —  | event 5d7d1a3b003f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5629 —  | event 5f38abb707de
-- Unknown date | amendment_record | undated_baseline | SAMDT 5493 —  | event 5f8dde8ddae8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5698 —  | event 5ff3c2aeb9c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5675 —  | event 6194f9c84a3e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5516 —  | event 62158df60e18
-- Unknown date | amendment_record | undated_baseline | SAMDT 5619 —  | event 62cdaa97e4ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 5737 —  | event 6345aab65798
-- Unknown date | amendment_record | undated_baseline | SAMDT 5690 —  | event 6353fce9bf6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5587 —  | event 63e6b1445cfd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5722 —  | event 643ed49089b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5716 —  | event 64ff53527cdc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5482 —  | event 65520cd75d3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5736 —  | event 668cfa907690
-- Unknown date | amendment_record | undated_baseline | SAMDT 5680 —  | event 66f7f8aa8ca0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5561 —  | event 67048f570ba5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5458 —  | event 68fe35902311
-- Unknown date | amendment_record | undated_baseline | SAMDT 5664 —  | event 6910eb2fe182
-- Unknown date | amendment_record | undated_baseline | SAMDT 5591 —  | event 6947caa6623f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5771 —  | event 6973d54f10e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5732 —  | event 697cdc37c6c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5601 —  | event 69dbd862f7a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5793 —  | event 6c035ccfe2e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5549 —  | event 6dbc1ff9ac2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5783 —  | event 6dc7e2daf9e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5565 —  | event 6ddad79c2347
-- Unknown date | amendment_record | undated_baseline | SAMDT 5791 —  | event 6ef41bdf2c94
-- Unknown date | amendment_record | undated_baseline | SAMDT 5503 —  | event 6ef43a159348
-- Unknown date | amendment_record | undated_baseline | SAMDT 5621 —  | event 6ffced10d49f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5649 —  | event 713b52131d4f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5531 —  | event 7198d44149ee
-- Unknown date | amendment_record | undated_baseline | SAMDT 5500 —  | event 7345e9748d46
-- Unknown date | amendment_record | undated_baseline | SAMDT 5579 —  | event 738f26e3fb75
-- Unknown date | amendment_record | undated_baseline | SAMDT 5772 —  | event 73cb79940371
-- Unknown date | amendment_record | undated_baseline | SAMDT 5672 —  | event 749c581dab94
-- Unknown date | amendment_record | undated_baseline | SAMDT 5678 —  | event 74b70ea0e484
-- Unknown date | amendment_record | undated_baseline | SAMDT 5448 —  | event 75966e047c93
-- Unknown date | amendment_record | undated_baseline | SAMDT 5607 —  | event 771a5a1820ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 5798 —  | event 77d8672a56d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5631 —  | event 781da31aa916
-- Unknown date | amendment_record | undated_baseline | SAMDT 5511 —  | event 7904d36825ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 5570 —  | event 7941dd7872d8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5754 —  | event 7b4115a5db55
-- Unknown date | amendment_record | undated_baseline | SAMDT 5599 —  | event 7d034f1b9c74
-- Unknown date | amendment_record | undated_baseline | SAMDT 5731 —  | event 7da8fb303c52
-- Unknown date | amendment_record | undated_baseline | SAMDT 5546 —  | event 7dfbba91ab80
-- Unknown date | amendment_record | undated_baseline | SAMDT 5530 —  | event 7dfebba73d48
-- Unknown date | amendment_record | undated_baseline | SAMDT 5694 —  | event 7fead83bec5a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5788 —  | event 80fb4947f8b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5620 —  | event 81269727d7dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5760 —  | event 81537a7c45a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5790 —  | event 822c92339879
-- Unknown date | amendment_record | undated_baseline | SAMDT 5491 —  | event 829c52e55bcf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5575 —  | event 82bc2c744339
-- Unknown date | amendment_record | undated_baseline | SAMDT 5536 —  | event 84a0aa9a1e7f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5686 —  | event 853ab5414925
-- Unknown date | amendment_record | undated_baseline | SAMDT 5718 —  | event 8552ecf08d69
-- Unknown date | amendment_record | undated_baseline | SAMDT 5543 —  | event 855a42d75ff7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5742 —  | event 85a68f0cfa04
-- Unknown date | amendment_record | undated_baseline | SAMDT 5782 —  | event 85c54b17b5ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 5633 —  | event 87a1cfefb930
-- Unknown date | amendment_record | undated_baseline | SAMDT 5594 —  | event 89ae65d7477d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5657 —  | event 89fb2e6a2a2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5509 —  | event 8a5a059dd48b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5492 —  | event 8c429006c4cb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5483 —  | event 8c4322d93c3d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5706 —  | event 8e31b5d16204
-- Unknown date | amendment_record | undated_baseline | SAMDT 5753 —  | event 8e4707f58033
-- Unknown date | amendment_record | undated_baseline | SAMDT 5625 —  | event 8efd2b7355e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5489 —  | event 8f36abb4d927
-- Unknown date | amendment_record | undated_baseline | SAMDT 5517 —  | event 8f5170a84edf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5713 —  | event 8f84603c4f29
-- Unknown date | amendment_record | undated_baseline | SAMDT 5467 —  | event 90a19dd9a62f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5540 —  | event 922f6d5462a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5572 —  | event 941e127c7a07
-- Unknown date | amendment_record | undated_baseline | SAMDT 5679 —  | event 96b288e66da2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5757 —  | event 9879f7ad71a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5810 —  | event 98d115d2c23f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5456 —  | event 991fc756d14b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5537 —  | event 994cf3cbd28a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5585 —  | event 99ae200a43b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5589 —  | event 9a9c3f25c17f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5554 —  | event 9abdc0dec567
-- Unknown date | amendment_record | undated_baseline | SAMDT 5648 —  | event 9bc2d0c8dc24
-- Unknown date | amendment_record | undated_baseline | SAMDT 5684 —  | event 9c1dd46f169c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5487 —  | event 9cbe56f27bcf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5550 —  | event 9cbedbdd3b22
-- Unknown date | amendment_record | undated_baseline | SAMDT 5586 —  | event 9d17449ce18f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5699 —  | event 9d8a170e7079
-- Unknown date | amendment_record | undated_baseline | SAMDT 5799 —  | event 9d98cec58df7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5464 —  | event a2d1a4f664fd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5475 —  | event a2f7fa6ef5b4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5746 —  | event a320cefc5254
-- Unknown date | amendment_record | undated_baseline | SAMDT 5497 —  | event a405823c08ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 5526 —  | event a597284ecfcb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5465 —  | event a7437d6a09ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 5795 —  | event a79d50f1f321
-- Unknown date | amendment_record | undated_baseline | SAMDT 5521 —  | event a7c5a868b9e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 5462 —  | event a8803883f666
-- Unknown date | amendment_record | undated_baseline | SAMDT 5519 —  | event a94ffac36ad4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5666 —  | event aa2738eb69c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5770 —  | event aa9a82e5d9f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5696 —  | event ab56eda40680
-- Unknown date | amendment_record | undated_baseline | SAMDT 5577 —  | event adbb8f939f49
-- Unknown date | amendment_record | undated_baseline | SAMDT 5638 —  | event adf493df7a0b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5805 —  | event b0e2d76f940c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5670 —  | event b17b2d482021
-- Unknown date | amendment_record | undated_baseline | SAMDT 5667 —  | event b31d76ce89dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5729 —  | event b5c456fcacae
-- Unknown date | amendment_record | undated_baseline | SAMDT 5552 —  | event b5d59420469a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5612 —  | event b7473fd5af25
-- Unknown date | amendment_record | undated_baseline | SAMDT 5538 —  | event b957fc3fa3fd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5700 —  | event bae8ee4b7233
-- Unknown date | amendment_record | undated_baseline | SAMDT 5622 —  | event bbe5664cad61
-- Unknown date | amendment_record | undated_baseline | SAMDT 5655 —  | event bd6df4c685cb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5756 —  | event bd832ec51391
-- Unknown date | amendment_record | undated_baseline | SAMDT 5624 —  | event bdb59e84e45a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5524 —  | event bf210c29591a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5801 —  | event bff908154792
-- Unknown date | amendment_record | undated_baseline | SAMDT 5571 —  | event c008fabd5a7f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5627 —  | event c2899499e439
-- Unknown date | amendment_record | undated_baseline | SAMDT 5604 —  | event c390aac0281e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5644 —  | event c40e78c147a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5593 —  | event c472bbc968aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 5574 —  | event c4cc94c8c2d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5606 —  | event c4ecab6bb786
-- Unknown date | amendment_record | undated_baseline | SAMDT 5673 —  | event c5e85fff144e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5749 —  | event c60830a11d37
-- Unknown date | amendment_record | undated_baseline | SAMDT 5494 —  | event c61dd9ea3b3b
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event c8df0875657c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5476 —  | event ca02dde6064e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5656 —  | event cb29809db8e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5789 —  | event cc22cf6b4fc4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5596 —  | event cc49e9ee8151
-- Unknown date | amendment_record | undated_baseline | SAMDT 5745 —  | event cc5b3c157d8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5573 —  | event ccb32d77c208
-- Unknown date | amendment_record | undated_baseline | SAMDT 5576 —  | event ccc69b380c15
-- Unknown date | amendment_record | undated_baseline | SAMDT 5715 —  | event cd7eb0036704
-- Unknown date | amendment_record | undated_baseline | SAMDT 5704 —  | event ceb03fd5ebea
-- Unknown date | amendment_record | undated_baseline | SAMDT 5472 —  | event cf3ecade9877
-- Unknown date | amendment_record | undated_baseline | SAMDT 5639 —  | event cf9ef45fae30
-- Unknown date | amendment_record | undated_baseline | SAMDT 5557 —  | event d029af7de9f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5581 —  | event d0eeb8ebe5b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5743 —  | event d14e41185db7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5473 —  | event d1eb3931671e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5751 —  | event d3a44b847c1a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5809 —  | event d55fd0d4a940
-- Unknown date | amendment_record | undated_baseline | SAMDT 5647 —  | event d569bc0c39c5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5618 —  | event d6d22612d0e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5735 —  | event d6ee86c5aa3d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5484 —  | event d77f3b7f78b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5477 —  | event d871b0fd9d55
-- Unknown date | amendment_record | undated_baseline | SAMDT 5584 —  | event d938cf4b216c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5719 —  | event d99d0f5b02c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5708 —  | event d9e3a55aafeb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5551 —  | event da0376a66018
-- Unknown date | amendment_record | undated_baseline | SAMDT 5518 —  | event dc15e32d9f24
-- Unknown date | amendment_record | undated_baseline | SAMDT 5721 —  | event dd56addf9ffd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5443 —  | event e032c0f91cd6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5707 —  | event e09626a00e61
-- Unknown date | amendment_record | undated_baseline | SAMDT 5727 —  | event e2abd7291718
-- Unknown date | amendment_record | undated_baseline | SAMDT 5504 —  | event e38a23fd0b97
-- Unknown date | amendment_record | undated_baseline | SAMDT 5730 —  | event e3e5b97d728f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5653 —  | event e3ed202e3797
-- Unknown date | amendment_record | undated_baseline | SAMDT 5705 —  | event e4eae5147153
-- Unknown date | amendment_record | undated_baseline | SAMDT 5592 —  | event e6f40b5e185d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5807 —  | event e6fb1b5a3342
-- Unknown date | amendment_record | undated_baseline | SAMDT 5553 —  | event e70fa7205c23
-- Unknown date | amendment_record | undated_baseline | SAMDT 5548 —  | event e778d0725b3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5525 —  | event e7aec36c7741
-- Unknown date | amendment_record | undated_baseline | SAMDT 5796 —  | event e7b9331edce7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5650 —  | event e8310d62e53e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5523 —  | event e88752d183d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5635 —  | event ea6411bcdf5c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5646 —  | event ea96b3e59a2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5728 —  | event eaba5b084b71
-- Unknown date | amendment_record | undated_baseline | SAMDT 5598 —  | event eabbdd100f0c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5471 —  | event eafc289c051d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5634 —  | event ec9d9244ac88
-- Unknown date | amendment_record | undated_baseline | SAMDT 5534 —  | event ed02fb20a4f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5800 —  | event ee68bdbdb717
-- Unknown date | amendment_record | undated_baseline | SAMDT 5676 —  | event eefb2d307e89
-- Unknown date | amendment_record | undated_baseline | SAMDT 5687 —  | event ef2d03494c7a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5674 —  | event efe7d3d147bb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5773 —  | event f07d1506b281
-- Unknown date | amendment_record | undated_baseline | SAMDT 5480 —  | event f0adea8a392a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5775 —  | event f0e49517aa86
-- Unknown date | amendment_record | undated_baseline | SAMDT 5533 —  | event f123f27cb352
-- Unknown date | amendment_record | undated_baseline | SAMDT 5776 —  | event f26c579995ba
-- Unknown date | amendment_record | undated_baseline | SAMDT 5752 —  | event f2b761276347
-- Unknown date | amendment_record | undated_baseline | SAMDT 5478 —  | event f2cd4e39476a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5539 —  | event f43129df6bbb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5717 —  | event f478e7647b65
-- Unknown date | amendment_record | undated_baseline | SAMDT 5566 —  | event f57f2d075217
-- Unknown date | amendment_record | undated_baseline | SAMDT 5447 —  | event f58eece62c41
-- Unknown date | amendment_record | undated_baseline | SAMDT 5747 —  | event f756fc1ae4a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5660 —  | event f8a261966733
-- Unknown date | amendment_record | undated_baseline | SAMDT 5643 —  | event f969adbf8b14
-- Unknown date | amendment_record | undated_baseline | SAMDT 5541 —  | event fa4a15284807
-- Unknown date | amendment_record | undated_baseline | SAMDT 5724 —  | event fadfcbe470e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5496 —  | event fb0bff909b07
-- Unknown date | amendment_record | undated_baseline | SAMDT 5766 —  | event fb90bd6ba3b1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5455 —  | event fbd05aa66529
-- Unknown date | amendment_record | undated_baseline | SAMDT 5768 —  | event fc2a8e702c1a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5652 —  | event fcbe4fb24edf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5710 —  | event fd3ef3e94636
-- Unknown date | amendment_record | undated_baseline | SAMDT 5613 —  | event fd6480d97fbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5542 —  | event fd73e883018f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5595 —  | event fd92fc7a8696
-- Unknown date | amendment_record | undated_baseline | SAMDT 5611 —  | event fd9ccf84a9c7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5654 —  | event fdbdf9285b55
-- Unknown date | amendment_record | undated_baseline | SAMDT 5797 —  | event fe6ee21568cd
-
-### 119/s/222 — Whole Milk for Healthy Kids Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/222
-Policy area: Agriculture and Food
-Current action: Became Public Law No: 119-69.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-01-14): Whole Milk for Healthy Kids Act of 2025 This act revises requirements for milk provided by the National School Lunch Program of the Department of Agriculture (USDA) to allow schools to offer students whole and reduced-fat milk. The act also requires that local school food service personnel receive annual training and certification on food allergies. The act permits schools to offer students whole, reduced-fat (2%), low-fat (1%), and fat-free flavored and unflavored milk. The milk that is offered may be organic or nonorganic. Currently, USDA regulations require milk to be fat-free or low-fat and allow milk to be flavored or unflavored. The act…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 51c60f342a68
-
-### 119/s/2296 — National Defense Authorization Act for Fiscal Year 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2296
-Policy area: Armed Forces and National Security
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-07-15): National Defense Authorization Act for Fiscal Year 2026 This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy (DOE). It also authorizes the Defense Nuclear Facilities Safety Board for FY2026. The bill authorizes appropriations but it does not provide budget authority, which is provided by appropriations legislation. Among other elements, the bill authorizes the procurement of various items, including aircraft, ships, and missiles; authorizes active duty and reserve component personnel strength level…
-- Unknown date | amendment_record | undated_baseline | SAMDT 3513 —  | event 00870870d843
-- Unknown date | amendment_record | undated_baseline | SAMDT 3444 —  | event 00c8fd40708b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3497 —  | event 0272e4ae7faa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3708 —  | event 02979435a322
-- Unknown date | amendment_record | undated_baseline | SAMDT 3501 —  | event 02e135ce45e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3577 —  | event 02e3f7febadd
-- Unknown date | amendment_record | undated_baseline | SAMDT 2861 —  | event 030d012de861
-- Unknown date | amendment_record | undated_baseline | SAMDT 3099 —  | event 0314ff459625
-- Unknown date | amendment_record | undated_baseline | SAMDT 3423 —  | event 036201063891
-- Unknown date | amendment_record | undated_baseline | SAMDT 3365 —  | event 0382d79f3b71
-- Unknown date | amendment_record | undated_baseline | SAMDT 3587 —  | event 0394ebdda35a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3792 —  | event 03a22a31e623
-- Unknown date | amendment_record | undated_baseline | SAMDT 3597 —  | event 03b4b6c07985
-- Unknown date | amendment_record | undated_baseline | SAMDT 3450 —  | event 03f772278f01
-- Unknown date | amendment_record | undated_baseline | SAMDT 2993 —  | event 047a53ba6a40
-- Unknown date | amendment_record | undated_baseline | SAMDT 2954 —  | event 04c6c6345844
-- Unknown date | amendment_record | undated_baseline | SAMDT 3248 —  | event 04dd26615d64
-- Unknown date | amendment_record | undated_baseline | SAMDT 3474 —  | event 0510c38594b0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3598 —  | event 05b48e76f631
-- Unknown date | amendment_record | undated_baseline | SAMDT 3796 —  | event 05f9b42762f6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3448 —  | event 067b18b1a849
-- Unknown date | amendment_record | undated_baseline | SAMDT 3198 —  | event 067c07eef9ad
-- Unknown date | amendment_record | undated_baseline | SAMDT 2934 —  | event 06a77b81fea4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3579 —  | event 07038b072321
-- Unknown date | amendment_record | undated_baseline | SAMDT 3131 —  | event 074e951c8149
-- Unknown date | amendment_record | undated_baseline | SAMDT 3771 —  | event 086256c070e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3321 —  | event 0876541d90ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 3656 —  | event 088b2cdff0df
-- Unknown date | amendment_record | undated_baseline | SAMDT 3244 —  | event 08b9764aaba6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3643 —  | event 08d332a40201
-- Unknown date | amendment_record | undated_baseline | SAMDT 3844 —  | event 08def3ce17d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3903 —  | event 09302b8483d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3078 —  | event 09690954295b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3896 —  | event 096f6298dd08
-- Unknown date | amendment_record | undated_baseline | SAMDT 3063 —  | event 09c3f619794d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3787 —  | event 09e1cda185ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 3525 —  | event 09fb3b7c1793
-- Unknown date | amendment_record | undated_baseline | SAMDT 3303 —  | event 0a9eae5d9cd9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3668 —  | event 0ada9e255ffd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3165 —  | event 0b3636b1a1b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3855 —  | event 0b36890ad248
-- Unknown date | amendment_record | undated_baseline | SAMDT 2940 —  | event 0b660b3514b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3673 —  | event 0c68902d7b77
-- Unknown date | amendment_record | undated_baseline | SAMDT 3837 —  | event 0ce068910c96
-- Unknown date | amendment_record | undated_baseline | SAMDT 3494 —  | event 0d430f691f38
-- Unknown date | amendment_record | undated_baseline | SAMDT 3852 —  | event 0db726e377dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3633 —  | event 0e5af9e7ad39
-- Unknown date | amendment_record | undated_baseline | SAMDT 3243 —  | event 0e7422fe625d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3784 —  | event 0eefb21c0129
-- Unknown date | amendment_record | undated_baseline | SAMDT 3816 —  | event 0f4a4b6e9e19
-- Unknown date | amendment_record | undated_baseline | SAMDT 3510 —  | event 0f69ba1eae31
-- Unknown date | amendment_record | undated_baseline | SAMDT 3496 —  | event 0f7386bee5fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3750 —  | event 0f7934b95093
-- Unknown date | amendment_record | undated_baseline | SAMDT 3644 —  | event 1032a4a8642a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3074 —  | event 1038c09058c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3551 —  | event 1042356028f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3092 —  | event 10475a5b83ba
-- Unknown date | amendment_record | undated_baseline | SAMDT 3280 —  | event 104e8282c211
-- Unknown date | amendment_record | undated_baseline | SAMDT 3269 —  | event 108eeba41771
-- Unknown date | amendment_record | undated_baseline | SAMDT 3187 —  | event 10ae1009dd0f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3516 —  | event 10e1b39ae615
-- Unknown date | amendment_record | undated_baseline | SAMDT 3306 —  | event 11562d4efa8d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3798 —  | event 11af46ce7444
-- Unknown date | amendment_record | undated_baseline | SAMDT 3586 —  | event 11ccacdb61d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3534 —  | event 1248b70bcd03
-- Unknown date | amendment_record | undated_baseline | SAMDT 3323 —  | event 12a10de5ed6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3524 —  | event 12b2783b46af
-- Unknown date | amendment_record | undated_baseline | SAMDT 3487 —  | event 131f0b4532b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3684 —  | event 1334a5d50846
-- Unknown date | amendment_record | undated_baseline | SAMDT 3718 —  | event 1384e7e54365
-- Unknown date | amendment_record | undated_baseline | SAMDT 3520 —  | event 1399fd2cfa13
-- Unknown date | amendment_record | undated_baseline | SAMDT 3539 —  | event 13d4d7e98eb4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3809 —  | event 13f19f26b80f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3615 —  | event 14e137e5d7f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3155 —  | event 1530ec0045ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 2937 —  | event 1538846a5340
-- Unknown date | amendment_record | undated_baseline | SAMDT 2902 —  | event 153c17c47de7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3885 —  | event 156f21a7e192
-- Unknown date | amendment_record | undated_baseline | SAMDT 3420 —  | event 15a709194a40
-- Unknown date | amendment_record | undated_baseline | SAMDT 3583 —  | event 16abd2a5f7a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3149 —  | event 17d39553f541
-- Unknown date | amendment_record | undated_baseline | SAMDT 3195 —  | event 1827482d6ea6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3822 —  | event 187600641e1d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3871 —  | event 1898f2830205
-- Unknown date | amendment_record | undated_baseline | SAMDT 3361 —  | event 18a0d29d33dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3878 —  | event 1936e21e7e59
-- Unknown date | amendment_record | undated_baseline | SAMDT 3744 —  | event 1941e5df0dc6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3382 —  | event 199892276102
-- Unknown date | amendment_record | undated_baseline | SAMDT 3758 —  | event 19e06eb3946a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3687 —  | event 1a006d7366a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3360 —  | event 1b6edd56cbad
-- Unknown date | amendment_record | undated_baseline | SAMDT 2921 —  | event 1b7967310071
-- Unknown date | amendment_record | undated_baseline | SAMDT 3422 —  | event 1bf24fc0926b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3797 —  | event 1bf4a78843fe
-- Unknown date | amendment_record | undated_baseline | SAMDT 3293 —  | event 1cdb99b626e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3681 —  | event 1cf0d2b439c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3309 —  | event 1d0558c0ebd7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3475 —  | event 1d46439b7c15
-- Unknown date | amendment_record | undated_baseline | SAMDT 3560 —  | event 1d56b3b9081d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3839 —  | event 1de4505ec27f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3254 —  | event 1df121f1b758
-- Unknown date | amendment_record | undated_baseline | SAMDT 3574 —  | event 1dfd7883a04b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3390 —  | event 1e0359cebb45
-- Unknown date | amendment_record | undated_baseline | SAMDT 3646 —  | event 1e4664123a4c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3316 —  | event 1e55568be624
-- Unknown date | amendment_record | undated_baseline | SAMDT 3068 —  | event 1ef663209075
-- Unknown date | amendment_record | undated_baseline | SAMDT 3746 —  | event 1f0493efe7d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3594 —  | event 1f6c1ce0e9ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 3377 —  | event 1fabbf79dc07
-- Unknown date | amendment_record | undated_baseline | SAMDT 3189 —  | event 20a49467ecfc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3889 —  | event 20ad8a87c3bb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3137 —  | event 20dec9dd55c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3843 —  | event 2120d7771a17
-- Unknown date | amendment_record | undated_baseline | SAMDT 2929 —  | event 22e6ad1f4720
-- Unknown date | amendment_record | undated_baseline | SAMDT 2915 —  | event 22fc5bfb0dd5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3747 —  | event 230b54b530b0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3663 —  | event 238cbab98e30
-- Unknown date | amendment_record | undated_baseline | SAMDT 3105 —  | event 2407535f6f16
-- Unknown date | amendment_record | undated_baseline | SAMDT 3236 —  | event 24856bcd4030
-- Unknown date | amendment_record | undated_baseline | SAMDT 3255 —  | event 24c51b21b2af
-- Unknown date | amendment_record | undated_baseline | SAMDT 3087 —  | event 251a762518b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3304 —  | event 25942e845ca7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3886 —  | event 25b00ed48b35
-- Unknown date | amendment_record | undated_baseline | SAMDT 3242 —  | event 26745aa8a832
-- Unknown date | amendment_record | undated_baseline | SAMDT 3297 —  | event 269811d8236b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3911 —  | event 27046fb1ce9f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3465 —  | event 277197aab740
-- Unknown date | amendment_record | undated_baseline | SAMDT 3984 —  | event 27b8dbaa7092
-- Unknown date | amendment_record | undated_baseline | SAMDT 3553 —  | event 284c0da50aa1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3065 —  | event 28e27e72f044
-- Unknown date | amendment_record | undated_baseline | SAMDT 3603 —  | event 29c01b25afde
-- Unknown date | amendment_record | undated_baseline | SAMDT 3804 —  | event 29e79d38d66c
-- Unknown date | amendment_record | undated_baseline | SAMDT 2905 —  | event 29f31f5a0b1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3860 —  | event 2a1bd538de30
-- Unknown date | amendment_record | undated_baseline | SAMDT 3463 —  | event 2b25ce11cd35
-- Unknown date | amendment_record | undated_baseline | SAMDT 3696 —  | event 2bfeb45e102f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3206 —  | event 2c54c4928df3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3714 —  | event 2cb01ce0f09d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3725 —  | event 2d675a6c7ee1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3547 —  | event 2dadccb23b94
-- Unknown date | amendment_record | undated_baseline | SAMDT 3692 —  | event 2e94c0762fac
-- Unknown date | amendment_record | undated_baseline | SAMDT 3152 —  | event 2ec079a5144b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3523 —  | event 2ef10c5d3abc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3237 —  | event 2f85ef15e3ee
-- Unknown date | amendment_record | undated_baseline | SAMDT 3264 —  | event 2f920c7722a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3484 —  | event 2fed015e1261
-- Unknown date | amendment_record | undated_baseline | SAMDT 3286 —  | event 306979a33f80
-- Unknown date | amendment_record | undated_baseline | SAMDT 3458 —  | event 313fc0b20fb9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3874 —  | event 3151daeec048
-- Unknown date | amendment_record | undated_baseline | SAMDT 3829 —  | event 321fb1f63b90
-- Unknown date | amendment_record | undated_baseline | SAMDT 3247 —  | event 32306d70e784
-- Unknown date | amendment_record | undated_baseline | SAMDT 2959 —  | event 33b7ebd6add2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3782 —  | event 34156a226654
-- Unknown date | amendment_record | undated_baseline | SAMDT 3281 —  | event 341e23ccde34
-- Unknown date | amendment_record | undated_baseline | SAMDT 3451 —  | event 34a15bb3d976
-- Unknown date | amendment_record | undated_baseline | SAMDT 3342 —  | event 34d373f28b72
-- Unknown date | amendment_record | undated_baseline | SAMDT 3565 —  | event 3529ec77f8ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 3532 —  | event 35376b985b3d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3667 —  | event 35b94892e8a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3665 —  | event 35e8b1f5307f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3845 —  | event 3638a6f8f922
-- Unknown date | amendment_record | undated_baseline | SAMDT 3835 —  | event 363bfb43dc4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 2991 —  | event 366466c55052
-- Unknown date | amendment_record | undated_baseline | SAMDT 3142 —  | event 37046b603925
-- Unknown date | amendment_record | undated_baseline | SAMDT 2990 —  | event 3780e219dbfb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3117 —  | event 380b62eeacf4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3556 —  | event 38a8f39a4e46
-- Unknown date | amendment_record | undated_baseline | SAMDT 3508 —  | event 38ec71cfc1a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3737 —  | event 38f18cb9bde5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3745 —  | event 38f46d85b5c7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3098 —  | event 3922a5da7607
-- Unknown date | amendment_record | undated_baseline | SAMDT 3640 —  | event 393f1bd2d0c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3253 —  | event 39ba55988e57
-- Unknown date | amendment_record | undated_baseline | SAMDT 3103 —  | event 3a08748c8162
-- Unknown date | amendment_record | undated_baseline | SAMDT 3892 —  | event 3a3a0eecb656
-- Unknown date | amendment_record | undated_baseline | SAMDT 3327 —  | event 3a8700c04507
-- Unknown date | amendment_record | undated_baseline | SAMDT 3473 —  | event 3aa87a9eab41
-- Unknown date | amendment_record | undated_baseline | SAMDT 3372 —  | event 3b61e79da2fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3347 —  | event 3b66f1148237
-- Unknown date | amendment_record | undated_baseline | SAMDT 3239 —  | event 3b6ff89f91b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3572 —  | event 3b791a37b2dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3902 —  | event 3bd4100404f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3383 —  | event 3be196bd4b7b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3768 —  | event 3bfadb2d72e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3299 —  | event 3c3cdcbc4d41
-- Unknown date | amendment_record | undated_baseline | SAMDT 3773 —  | event 3c5cbcedfb2b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3035 —  | event 3ca41203357d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3636 —  | event 3cadaabdbbe7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3781 —  | event 3d776a5fb18f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3550 —  | event 3e235412e50a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3531 —  | event 3e5887ca43d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 2961 —  | event 3e85746d314c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3312 —  | event 3f91405f95ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 3605 —  | event 3fb56260c0b0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3518 —  | event 3fc41e20d8aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3610 —  | event 3fd61a07a3e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3528 —  | event 400e4a91f0ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 3202 —  | event 4169d6aefd92
-- Unknown date | amendment_record | undated_baseline | SAMDT 3464 —  | event 419e175dd613
-- Unknown date | amendment_record | undated_baseline | SAMDT 3366 —  | event 41da660ff896
-- Unknown date | amendment_record | undated_baseline | SAMDT 3682 —  | event 428b732d8199
-- Unknown date | amendment_record | undated_baseline | SAMDT 3905 —  | event 42afd5a98ff5
-- Unknown date | amendment_record | undated_baseline | SAMDT 2931 —  | event 42f768652b86
-- Unknown date | amendment_record | undated_baseline | SAMDT 3529 —  | event 43b48fb12e2a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3228 —  | event 43b7ac22fb77
-- Unknown date | amendment_record | undated_baseline | SAMDT 3141 —  | event 43e033d5743f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3908 —  | event 4466576a308e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3350 —  | event 44ad52af18ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 3900 —  | event 44b3d28239ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 3877 —  | event 44ee33002564
-- Unknown date | amendment_record | undated_baseline | SAMDT 2994 —  | event 44f484c1e463
-- Unknown date | amendment_record | undated_baseline | SAMDT 3567 —  | event 45177fc711a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3095 —  | event 453b7fd42592
-- Unknown date | amendment_record | undated_baseline | SAMDT 3182 —  | event 458cbd5a8b53
-- Unknown date | amendment_record | undated_baseline | SAMDT 3097 —  | event 4594ad557940
-- Unknown date | amendment_record | undated_baseline | SAMDT 3614 —  | event 46075fd91efa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3777 —  | event 462efa071f56
-- Unknown date | amendment_record | undated_baseline | SAMDT 3509 —  | event 46822702af4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 2951 —  | event 46a16c9a021d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3386 —  | event 4722d83764b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3406 —  | event 47cae22970be
-- Unknown date | amendment_record | undated_baseline | SAMDT 3267 —  | event 48242523a908
-- Unknown date | amendment_record | undated_baseline | SAMDT 3352 —  | event 48675f3ee0ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 3894 —  | event 48b24cc92200
-- Unknown date | amendment_record | undated_baseline | SAMDT 2914 —  | event 48ed519ae1d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3669 —  | event 4940d2cb3704
-- Unknown date | amendment_record | undated_baseline | SAMDT 3388 —  | event 4958254ffb7b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3129 —  | event 4a19c23aca75
-- Unknown date | amendment_record | undated_baseline | SAMDT 3284 —  | event 4ab296714cbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 2963 —  | event 4b5a7f8124c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3452 —  | event 4ba0c71a088e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3585 —  | event 4bc93cebcbfb
-- Unknown date | amendment_record | undated_baseline | SAMDT 2903 —  | event 4beac56876fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3582 —  | event 4bfdb540b027
-- Unknown date | amendment_record | undated_baseline | SAMDT 3419 —  | event 4c20ac5719c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3767 —  | event 4ca2d0df7759
-- Unknown date | amendment_record | undated_baseline | SAMDT 3766 —  | event 4ce3047e1396
-- Unknown date | amendment_record | undated_baseline | SAMDT 3631 —  | event 4cec5fdcc573
-- Unknown date | amendment_record | undated_baseline | SAMDT 3214 —  | event 4d0e840438a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3573 —  | event 4ed883ed665e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3290 —  | event 4ef4b8ff0ca2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3502 —  | event 4fab0cef6f76
-- Unknown date | amendment_record | undated_baseline | SAMDT 3575 —  | event 4fd3aa1384d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3481 —  | event 5013ce3ab7aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3795 —  | event 5023be469958
-- Unknown date | amendment_record | undated_baseline | SAMDT 3720 —  | event 50299f818935
-- Unknown date | amendment_record | undated_baseline | SAMDT 3870 —  | event 5071794edaa1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3555 —  | event 5097eb1b5827
-- Unknown date | amendment_record | undated_baseline | SAMDT 3723 —  | event 50d7d789f03b
-- Unknown date | amendment_record | undated_baseline | SAMDT 2904 —  | event 5114293b26e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 2909 —  | event 514e83b9b3a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3654 —  | event 51c8097831db
-- Unknown date | amendment_record | undated_baseline | SAMDT 3325 —  | event 5205d444e823
-- Unknown date | amendment_record | undated_baseline | SAMDT 3217 —  | event 5239f423f82b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3925 —  | event 525a9bbbcd81
-- Unknown date | amendment_record | undated_baseline | SAMDT 3802 —  | event 52702b0cc60e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3542 —  | event 52cedbd7dc3d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3765 —  | event 535aaac3a7c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3540 —  | event 536b0d60e5f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3313 —  | event 53a9a6225050
-- Unknown date | amendment_record | undated_baseline | SAMDT 3790 —  | event 54231876f574
-- Unknown date | amendment_record | undated_baseline | SAMDT 3840 —  | event 54524a0af529
-- Unknown date | amendment_record | undated_baseline | SAMDT 3559 —  | event 55c0ca158334
-- Unknown date | amendment_record | undated_baseline | SAMDT 3514 —  | event 564329ca95d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 2946 —  | event 573b7369ee18
-- Unknown date | amendment_record | undated_baseline | SAMDT 3445 —  | event 574366d96927
-- Unknown date | amendment_record | undated_baseline | SAMDT 3541 —  | event 575b45aea13b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3639 —  | event 579c7dc97b95
-- Unknown date | amendment_record | undated_baseline | SAMDT 3194 —  | event 57c671940fa9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3173 —  | event 57f94f4d3462
-- Unknown date | amendment_record | undated_baseline | SAMDT 3923 —  | event 57ffe2957dd3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3300 —  | event 584443939f23
-- Unknown date | amendment_record | undated_baseline | SAMDT 3649 —  | event 58b06c39443f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3604 —  | event 59164223d30b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3780 —  | event 59372bffa4a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3125 —  | event 597ad1cea780
-- Unknown date | amendment_record | undated_baseline | SAMDT 3062 —  | event 59837f6593b0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3783 —  | event 598a4902f539
-- Unknown date | amendment_record | undated_baseline | SAMDT 3101 —  | event 599d0825cfcd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3891 —  | event 59a40fd42fcd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3298 —  | event 59ab83861340
-- Unknown date | amendment_record | undated_baseline | SAMDT 3392 —  | event 5a40c2c1b349
-- Unknown date | amendment_record | undated_baseline | SAMDT 3373 —  | event 5a5d3d3002c5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3344 —  | event 5a8afd605dbb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3477 —  | event 5ab21b84c34a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3346 —  | event 5aefed67eec1
-- Unknown date | amendment_record | undated_baseline | SAMDT 2910 —  | event 5b4f686537de
-- Unknown date | amendment_record | undated_baseline | SAMDT 3393 —  | event 5b61f01bd065
-- Unknown date | amendment_record | undated_baseline | SAMDT 3611 —  | event 5bcbf8b4ec5b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3752 —  | event 5be568cd7422
-- Unknown date | amendment_record | undated_baseline | SAMDT 3389 —  | event 5bf46a224766
-- Unknown date | amendment_record | undated_baseline | SAMDT 3846 —  | event 5c2e596c6d9b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3268 —  | event 5c595641b548
-- Unknown date | amendment_record | undated_baseline | SAMDT 3533 —  | event 5c925b7aa8b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3817 —  | event 5ced0d35756c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3634 —  | event 5cf322de3696
-- Unknown date | amendment_record | undated_baseline | SAMDT 3471 —  | event 5d5629f4b0a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3328 —  | event 5d6ebee5415f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3635 —  | event 5de0389632f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3207 —  | event 5de2ae89ef52
-- Unknown date | amendment_record | undated_baseline | SAMDT 3637 —  | event 5e04b4f4fb3c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3505 —  | event 5e58b5ff5bd5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3700 —  | event 5f38a4211a47
-- Unknown date | amendment_record | undated_baseline | SAMDT 3621 —  | event 5f3c48db229d
-- Unknown date | amendment_record | undated_baseline | SAMDT 2939 —  | event 5f47d91514eb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3186 —  | event 5fbce1d58045
-- Unknown date | amendment_record | undated_baseline | SAMDT 3356 —  | event 5feb870d76c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3472 —  | event 610faef6b5ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 3554 —  | event 611319ce0778
-- Unknown date | amendment_record | undated_baseline | SAMDT 3676 —  | event 616d0f00c057
-- Unknown date | amendment_record | undated_baseline | SAMDT 2925 —  | event 61ace4292344
-- Unknown date | amendment_record | undated_baseline | SAMDT 3851 —  | event 622a76775066
-- Unknown date | amendment_record | undated_baseline | SAMDT 3652 —  | event 62bb95f4ba00
-- Unknown date | amendment_record | undated_baseline | SAMDT 3921 —  | event 62c977b3ae39
-- Unknown date | amendment_record | undated_baseline | SAMDT 3064 —  | event 634ec9f19df7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3789 —  | event 636acb771c04
-- Unknown date | amendment_record | undated_baseline | SAMDT 3294 —  | event 6432d4306517
-- Unknown date | amendment_record | undated_baseline | SAMDT 3379 —  | event 644a13c9959e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3204 —  | event 64a33847867f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3674 —  | event 64c9e1aaaaa2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3385 —  | event 6516b80f09f4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3741 —  | event 65235d40a0e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3686 —  | event 65bb5682ff8c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3807 —  | event 66063f58e1bd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3459 —  | event 66711dc4bea8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3859 —  | event 676561e8e3c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3258 —  | event 67865b9d7dbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3051 —  | event 67e0a6926cbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3203 —  | event 682b7fc268d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3592 —  | event 68601f84de41
-- Unknown date | amendment_record | undated_baseline | SAMDT 3153 —  | event 692f559c262b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3698 —  | event 6938c4a6fd0d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3285 —  | event 69e4bf6b9626
-- Unknown date | amendment_record | undated_baseline | SAMDT 3638 —  | event 6a7fbde80cd0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3171 —  | event 6ad6d3a5e4d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3662 —  | event 6aef1b886495
-- Unknown date | amendment_record | undated_baseline | SAMDT 3836 —  | event 6afe3c4a1f31
-- Unknown date | amendment_record | undated_baseline | SAMDT 3705 —  | event 6b5768651754
-- Unknown date | amendment_record | undated_baseline | SAMDT 3623 —  | event 6b75dc8e4cc7
-- Unknown date | amendment_record | undated_baseline | SAMDT 2945 —  | event 6b9104a70e22
-- Unknown date | amendment_record | undated_baseline | SAMDT 3224 —  | event 6c78954d09c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3647 —  | event 6caaa619344d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3856 —  | event 6d3dcb9647ad
-- Unknown date | amendment_record | undated_baseline | SAMDT 3075 —  | event 6d999e454814
-- Unknown date | amendment_record | undated_baseline | SAMDT 3249 —  | event 6dbbf0f17fe7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3083 —  | event 6df494682e3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3252 —  | event 6e2be0b4f6a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3030 —  | event 6e8043835e20
-- Unknown date | amendment_record | undated_baseline | SAMDT 3882 —  | event 6e981bfd6074
-- Unknown date | amendment_record | undated_baseline | SAMDT 3230 —  | event 6eb27efaac3e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3929 —  | event 6ed116f2e060
-- Unknown date | amendment_record | undated_baseline | SAMDT 3691 —  | event 6eda6662f5c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3069 —  | event 6f1da853f398
-- Unknown date | amendment_record | undated_baseline | SAMDT 3546 —  | event 6fd843fd7199
-- Unknown date | amendment_record | undated_baseline | SAMDT 3779 —  | event 6ffb4be510fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3618 —  | event 7001b059fb27
-- Unknown date | amendment_record | undated_baseline | SAMDT 3426 —  | event 700eecdd7be0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3659 —  | event 704e2a34266e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3384 —  | event 70e7193782dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3378 —  | event 71006d293711
-- Unknown date | amendment_record | undated_baseline | SAMDT 3307 —  | event 71388ba98948
-- Unknown date | amendment_record | undated_baseline | SAMDT 3271 —  | event 71adc4f09418
-- Unknown date | amendment_record | undated_baseline | SAMDT 3161 —  | event 71d99c9e5328
-- Unknown date | amendment_record | undated_baseline | SAMDT 3755 —  | event 71fd5a635662
-- Unknown date | amendment_record | undated_baseline | SAMDT 3526 —  | event 7202456b9577
-- Unknown date | amendment_record | undated_baseline | SAMDT 2911 —  | event 72a22ffade4e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3624 —  | event 72cce9c09110
-- Unknown date | amendment_record | undated_baseline | SAMDT 3467 —  | event 72ea2e598159
-- Unknown date | amendment_record | undated_baseline | SAMDT 2949 —  | event 73489795ba81
-- Unknown date | amendment_record | undated_baseline | SAMDT 3233 —  | event 736f03a586e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3322 —  | event 7376083ab2e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3869 —  | event 73767f302994
-- Unknown date | amendment_record | undated_baseline | SAMDT 3159 —  | event 73c045d3bed6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3424 —  | event 74011e7523e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3335 —  | event 744a1bca1ea7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3086 —  | event 746e21fbb08b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3259 —  | event 74a7be4572c9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3240 —  | event 74bf3527dd57
-- Unknown date | amendment_record | undated_baseline | SAMDT 3132 —  | event 752f6fbea425
-- Unknown date | amendment_record | undated_baseline | SAMDT 3112 —  | event 75b4b7207126
-- Unknown date | amendment_record | undated_baseline | SAMDT 3805 —  | event 75dfe9c78172
-- Unknown date | amendment_record | undated_baseline | SAMDT 3719 —  | event 75e666fb8c2f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3241 —  | event 76184a69799c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3133 —  | event 76d5e7dc1016
-- Unknown date | amendment_record | undated_baseline | SAMDT 3917 —  | event 76dbe4b5fe5b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3824 —  | event 76e822d3b0e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3134 —  | event 77212403c286
-- Unknown date | amendment_record | undated_baseline | SAMDT 3838 —  | event 772188b43a31
-- Unknown date | amendment_record | undated_baseline | SAMDT 3218 —  | event 7767fc893419
-- Unknown date | amendment_record | undated_baseline | SAMDT 3515 —  | event 77931c4bef19
-- Unknown date | amendment_record | undated_baseline | SAMDT 3689 —  | event 779f8ed3fc43
-- Unknown date | amendment_record | undated_baseline | SAMDT 3801 —  | event 77ae8646b481
-- Unknown date | amendment_record | undated_baseline | SAMDT 3650 —  | event 780754fae594
-- Unknown date | amendment_record | undated_baseline | SAMDT 3443 —  | event 783e38a57f8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3883 —  | event 786ff67bc4bb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3717 —  | event 78952a67f014
-- Unknown date | amendment_record | undated_baseline | SAMDT 3793 —  | event 796c75077fe1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3234 —  | event 7bbaae47b388
-- Unknown date | amendment_record | undated_baseline | SAMDT 3694 —  | event 7c9530179ff4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3311 —  | event 7cf0ba781efc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3558 —  | event 7d374d59b012
-- Unknown date | amendment_record | undated_baseline | SAMDT 3278 —  | event 7d9ac0abdbbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3876 —  | event 7dbabc52c48c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3495 —  | event 7dd5f87ad3e3
-- Unknown date | amendment_record | undated_baseline | SAMDT 2924 —  | event 7e1f554147e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 2908 —  | event 7e647fd767b4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3660 —  | event 7e9b78e8f687
-- Unknown date | amendment_record | undated_baseline | SAMDT 3672 —  | event 7edf74190ee9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3263 —  | event 7ee336360eda
-- Unknown date | amendment_record | undated_baseline | SAMDT 3318 —  | event 7f574f9a3e22
-- Unknown date | amendment_record | undated_baseline | SAMDT 3733 —  | event 7f85116ee3d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3726 —  | event 7f97bd2d5f71
-- Unknown date | amendment_record | undated_baseline | SAMDT 3332 —  | event 7f9edd8cada5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3628 —  | event 7fe13acf75c9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3879 —  | event 7fec2e08db95
-- Unknown date | amendment_record | undated_baseline | SAMDT 3922 —  | event 801439b3f005
-- Unknown date | amendment_record | undated_baseline | SAMDT 3713 —  | event 8124d5de3a8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3330 —  | event 8133b8adc566
-- Unknown date | amendment_record | undated_baseline | SAMDT 3619 —  | event 81a80edb8f47
-- Unknown date | amendment_record | undated_baseline | SAMDT 3128 —  | event 81bbe9028128
-- Unknown date | amendment_record | undated_baseline | SAMDT 3235 —  | event 82b76d16f199
-- Unknown date | amendment_record | undated_baseline | SAMDT 3381 —  | event 82e06fc602f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3778 —  | event 8303cca98d99
-- Unknown date | amendment_record | undated_baseline | SAMDT 3625 —  | event 83296a4bd303
-- Unknown date | amendment_record | undated_baseline | SAMDT 3785 —  | event 83c3d86536b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3492 —  | event 83e28b8bd041
-- Unknown date | amendment_record | undated_baseline | SAMDT 3188 —  | event 8441326679a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3626 —  | event 84435eaa70d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3380 —  | event 8469dd346ff6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3176 —  | event 84770652a437
-- Unknown date | amendment_record | undated_baseline | SAMDT 3229 —  | event 84816ab8f982
-- Unknown date | amendment_record | undated_baseline | SAMDT 3417 —  | event 8484fbfd2ae0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3906 —  | event 84a45b1e91bb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3609 —  | event 857210418d08
-- Unknown date | amendment_record | undated_baseline | SAMDT 3100 —  | event 85ecc5c68221
-- Unknown date | amendment_record | undated_baseline | SAMDT 3490 —  | event 85ed53d7fb3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3561 —  | event 85f65e450cf4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3222 —  | event 8746dab8f022
-- Unknown date | amendment_record | undated_baseline | SAMDT 3067 —  | event 87a1a9a823f1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3453 —  | event 87ffc75b794a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3478 —  | event 88393925a669
-- Unknown date | amendment_record | undated_baseline | SAMDT 3387 —  | event 886c210869e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3434 —  | event 88d7beec8e32
-- Unknown date | amendment_record | undated_baseline | SAMDT 3629 —  | event 89bc37e5a2e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3571 —  | event 89c1dba9330d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3736 —  | event 8a22582d99d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3620 —  | event 8a815fb793e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3178 —  | event 8aac7c3d9f0a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3265 —  | event 8b59c6aa6284
-- Unknown date | amendment_record | undated_baseline | SAMDT 3348 —  | event 8ba40ef58a7e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3578 —  | event 8c2ce12d10ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 3333 —  | event 8c31ff3e35e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3168 —  | event 8c48b3ad6dae
-- Unknown date | amendment_record | undated_baseline | SAMDT 3760 —  | event 8c646787ff2d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3262 —  | event 8c94a173e017
-- Unknown date | amendment_record | undated_baseline | SAMDT 3832 —  | event 8cdc1a520d0b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3549 —  | event 8d850ebf3ec1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3179 —  | event 8d9e08c8cc56
-- Unknown date | amendment_record | undated_baseline | SAMDT 3622 —  | event 8dd922b1b04c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3397 —  | event 8de4ac6c7194
-- Unknown date | amendment_record | undated_baseline | SAMDT 3655 —  | event 8de580c4c95d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3775 —  | event 8e8151cc06ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 3266 —  | event 8f352fb58ba5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3772 —  | event 9041e385cda0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3363 —  | event 9042cda76824
-- Unknown date | amendment_record | undated_baseline | SAMDT 3174 —  | event 9097b2d4f6d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3181 —  | event 910a8c9bf42b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3403 —  | event 915ee57c6873
-- Unknown date | amendment_record | undated_baseline | SAMDT 3830 —  | event 917362fe465e
-- Unknown date | amendment_record | undated_baseline | SAMDT 2960 —  | event 91a79b16f3b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 3690 —  | event 929456861f6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3651 —  | event 93205d7b67d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3160 —  | event 935e3076c03c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3544 —  | event 93c071f83c90
-- Unknown date | amendment_record | undated_baseline | SAMDT 3506 —  | event 93f388eee07a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3111 —  | event 93f73c73429d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3440 —  | event 946d4d3c0ead
-- Unknown date | amendment_record | undated_baseline | SAMDT 3721 —  | event 94ccf37827da
-- Unknown date | amendment_record | undated_baseline | SAMDT 3552 —  | event 9513f516e397
-- Unknown date | amendment_record | undated_baseline | SAMDT 3250 —  | event 951e343474cf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3032 —  | event 95a7bf8c7a00
-- Unknown date | amendment_record | undated_baseline | SAMDT 3683 —  | event 969cb604abd2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3215 —  | event 9731d099667e
-- Unknown date | amendment_record | undated_baseline | SAMDT 2906 —  | event 97bf0b98bbcc
-- Unknown date | amendment_record | undated_baseline | SAMDT 2947 —  | event 97e06f054569
-- Unknown date | amendment_record | undated_baseline | SAMDT 3456 —  | event 97fbbf7d0b8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3130 —  | event 9826a1dac57e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3192 —  | event 983b0b1c324e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3812 —  | event 98df85481fe4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3143 —  | event 99135fee3deb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3710 —  | event 999418da9ba5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3653 —  | event 999947958e1f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3897 —  | event 99ca949d5992
-- Unknown date | amendment_record | undated_baseline | SAMDT 3400 —  | event 99eb00596a11
-- Unknown date | amendment_record | undated_baseline | SAMDT 3914 —  | event 99fa41019e15
-- Unknown date | amendment_record | undated_baseline | SAMDT 3519 —  | event 9a1905a64cd0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3657 —  | event 9a5122c06a50
-- Unknown date | amendment_record | undated_baseline | SAMDT 2923 —  | event 9a5f377a7721
-- Unknown date | amendment_record | undated_baseline | SAMDT 3569 —  | event 9b975cd5ac9e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3774 —  | event 9ca07cd0e9f4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3488 —  | event 9cfddad3d226
-- Unknown date | amendment_record | undated_baseline | SAMDT 3729 —  | event 9d02a6c58754
-- Unknown date | amendment_record | undated_baseline | SAMDT 2958 —  | event 9e039859b875
-- Unknown date | amendment_record | undated_baseline | SAMDT 3584 —  | event 9e6bcf87411d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3831 —  | event 9e8d5f3848ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 2935 —  | event 9ed28970557c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3162 —  | event 9edab3f20257
-- Unknown date | amendment_record | undated_baseline | SAMDT 3907 —  | event 9f1ac6a08442
-- Unknown date | amendment_record | undated_baseline | SAMDT 2933 —  | event 9f8258118d8b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3257 —  | event 9fa44a96301d
-- Unknown date | amendment_record | undated_baseline | SAMDT 2907 —  | event 9fcd042e4445
-- Unknown date | amendment_record | undated_baseline | SAMDT 3666 —  | event a015630d1bdb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3671 —  | event a03498726699
-- Unknown date | amendment_record | undated_baseline | SAMDT 3794 —  | event a04b6e593f37
-- Unknown date | amendment_record | undated_baseline | SAMDT 3096 —  | event a058dc75c9fe
-- Unknown date | amendment_record | undated_baseline | SAMDT 3675 —  | event a0636f39a18b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3590 —  | event a13e7310cf11
-- Unknown date | amendment_record | undated_baseline | SAMDT 3138 —  | event a189f11df91d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3401 —  | event a19d259c4948
-- Unknown date | amendment_record | undated_baseline | SAMDT 2912 —  | event a1f4502ac1d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3857 —  | event a207a2aaf0a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3591 —  | event a20bf2ca967a
-- Unknown date | amendment_record | undated_baseline | SAMDT 2942 —  | event a2df2e997d6f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3357 —  | event a44dfc04e163
-- Unknown date | amendment_record | undated_baseline | SAMDT 2955 —  | event a47e3c497348
-- Unknown date | amendment_record | undated_baseline | SAMDT 2913 —  | event a488a9713f30
-- Unknown date | amendment_record | undated_baseline | SAMDT 3599 —  | event a4fc71d23115
-- Unknown date | amendment_record | undated_baseline | SAMDT 3630 —  | event a63d30cc51ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 2916 —  | event a6c99e741050
-- Unknown date | amendment_record | undated_baseline | SAMDT 3538 —  | event a6ee9b2f3c8a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3517 —  | event a6fccb636a9e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3246 —  | event a71a16b04747
-- Unknown date | amendment_record | undated_baseline | SAMDT 3709 —  | event a71f19a2667b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3483 —  | event a7386cb47328
-- Unknown date | amendment_record | undated_baseline | SAMDT 3612 —  | event a73ebcd85d4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 2927 —  | event a753fe595e2f
-- Unknown date | amendment_record | undated_baseline | SAMDT 2920 —  | event a79ec9d7bcaa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3704 —  | event a7d86bb2c0d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3154 —  | event a7f986f88d4c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3589 —  | event a7fd53cb6a14
-- Unknown date | amendment_record | undated_baseline | SAMDT 3010 —  | event a86321058dc2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3276 —  | event a973fa2ab311
-- Unknown date | amendment_record | undated_baseline | SAMDT 3291 —  | event a9f3206c183c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3127 —  | event aa05fb1d825f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3803 —  | event aa5634181e6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3504 —  | event aad5b652a118
-- Unknown date | amendment_record | undated_baseline | SAMDT 3498 —  | event ab38bbc41a9e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3606 —  | event ab7d7093f20c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3102 —  | event abb6c5712fc5
-- Unknown date | amendment_record | undated_baseline | SAMDT 2968 —  | event abf6dacbe50c
-- Unknown date | amendment_record | undated_baseline | SAMDT 2987 —  | event ac08a735c6cb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3169 —  | event ac3421e4bad3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3106 —  | event ac56e9d09544
-- Unknown date | amendment_record | undated_baseline | SAMDT 3820 —  | event ac7cc4eaf34c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3881 —  | event acd61a14793c
-- Unknown date | amendment_record | undated_baseline | SAMDT 2953 —  | event acfbe3d2fb0e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3277 —  | event ad58d99f18da
-- Unknown date | amendment_record | undated_baseline | SAMDT 3476 —  | event ad5e921d8242
-- Unknown date | amendment_record | undated_baseline | SAMDT 3425 —  | event ad7789bce74a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3320 —  | event ad92f35aff0e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3326 —  | event addca27d1e89
-- Unknown date | amendment_record | undated_baseline | SAMDT 3212 —  | event ade86a0d93a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3722 —  | event aea649688fbd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3191 —  | event afe6deff0a39
-- Unknown date | amendment_record | undated_baseline | SAMDT 3314 —  | event aff5ff00838c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3135 —  | event b0817b2cd258
-- Unknown date | amendment_record | undated_baseline | SAMDT 3749 —  | event b0b8a517f622
-- Unknown date | amendment_record | undated_baseline | SAMDT 3085 —  | event b15aa0278496
-- Unknown date | amendment_record | undated_baseline | SAMDT 3260 —  | event b1c8a0de36bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3695 —  | event b23933edc36d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3197 —  | event b26928f896db
-- Unknown date | amendment_record | undated_baseline | SAMDT 3738 —  | event b2af1b004483
-- Unknown date | amendment_record | undated_baseline | SAMDT 2964 —  | event b2f736da9fe5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3920 —  | event b3105943c04e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3364 —  | event b354b5c99a5f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3455 —  | event b40b3ecb6f6a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3581 —  | event b442a50ad5e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3527 —  | event b44be7567252
-- Unknown date | amendment_record | undated_baseline | SAMDT 3641 —  | event b4688f9d84d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 2957 —  | event b47c3fcf7fc8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3493 —  | event b5135c8cf487
-- Unknown date | amendment_record | undated_baseline | SAMDT 3305 —  | event b5a96dbcd841
-- Unknown date | amendment_record | undated_baseline | SAMDT 3289 —  | event b760645273fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3273 —  | event b7701b9d1b58
-- Unknown date | amendment_record | undated_baseline | SAMDT 2900 —  | event b77102a02bc3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3175 —  | event b82f590d9848
-- Unknown date | amendment_record | undated_baseline | SAMDT 3167 —  | event b83e6aa6a90a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3685 —  | event b84953059c6f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3815 —  | event b8b38954b1cb
-- Unknown date | amendment_record | undated_baseline | SAMDT 3310 —  | event b9507185f191
-- Unknown date | amendment_record | undated_baseline | SAMDT 3076 —  | event b95d70dcffb5
-- Unknown date | amendment_record | undated_baseline | SAMDT 2978 —  | event b96a1351fc7d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3699 —  | event b96bad521cb3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3077 —  | event b97d04daf76d
-- Unknown date | amendment_record | undated_baseline | SAMDT 2936 —  | event b9cd9c5826e3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3909 —  | event ba193d81452e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3399 —  | event ba5fc1442d16
-- Unknown date | amendment_record | undated_baseline | SAMDT 3850 —  | event ba78d963a05e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3735 —  | event ba91030ee032
-- Unknown date | amendment_record | undated_baseline | SAMDT 3221 —  | event bac7f26e2268
-- Unknown date | amendment_record | undated_baseline | SAMDT 3613 —  | event bacd8993efc5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3441 —  | event bb0a74f6f6cf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3338 —  | event bb24074d8e33
-- Unknown date | amendment_record | undated_baseline | SAMDT 3537 —  | event bb8b94ec1513
-- Unknown date | amendment_record | undated_baseline | SAMDT 3715 —  | event bbdb6cb5f929
-- Unknown date | amendment_record | undated_baseline | SAMDT 3521 —  | event bd52e82ad9ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 2948 —  | event bd708261ac01
-- Unknown date | amendment_record | undated_baseline | SAMDT 3437 —  | event be4835c4e62d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3429 —  | event be7ad6b44df5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3522 —  | event bf142e4401c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3661 —  | event bf79e0f173fd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3562 —  | event bfbb861cf588
-- Unknown date | amendment_record | undated_baseline | SAMDT 2930 —  | event c0bc44858604
-- Unknown date | amendment_record | undated_baseline | SAMDT 3566 —  | event c1089964f914
-- Unknown date | amendment_record | undated_baseline | SAMDT 3315 —  | event c19f4b8094fd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3677 —  | event c1c6797870d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3349 —  | event c234634dab68
-- Unknown date | amendment_record | undated_baseline | SAMDT 3632 —  | event c27137ec48e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3177 —  | event c2f25557873a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3716 —  | event c2f37305cecf
-- Unknown date | amendment_record | undated_baseline | SAMDT 2932 —  | event c3078b869897
-- Unknown date | amendment_record | undated_baseline | SAMDT 2938 —  | event c36638029522
-- Unknown date | amendment_record | undated_baseline | SAMDT 3678 —  | event c39cd10f4329
-- Unknown date | amendment_record | undated_baseline | SAMDT 3438 —  | event c437b15f4a6d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3421 —  | event c4ec69eb9b0a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3786 —  | event c54717a9471a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3915 —  | event c5e0b26c9824
-- Unknown date | amendment_record | undated_baseline | SAMDT 3279 —  | event c7111d9c62cc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3151 —  | event c71248dbf0a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3731 —  | event c74807e4f470
-- Unknown date | amendment_record | undated_baseline | SAMDT 2950 —  | event c7ac7c44f001
-- Unknown date | amendment_record | undated_baseline | SAMDT 3754 —  | event c87b77e8901d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3104 —  | event c883a494a9ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 3461 —  | event c8a776f0407f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3341 —  | event c938b4bd2ffa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3398 —  | event c94bb3b97b2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3084 —  | event c94e8f498789
-- Unknown date | amendment_record | undated_baseline | SAMDT 3875 —  | event c9a49a871cf3
-- Unknown date | amendment_record | undated_baseline | SAMDT 2969 —  | event ca216d1aa083
-- Unknown date | amendment_record | undated_baseline | SAMDT 3893 —  | event caa15743792a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3460 —  | event cabaa2f5a9b1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3275 —  | event caca78e6b760
-- Unknown date | amendment_record | undated_baseline | SAMDT 3270 —  | event cafe70c921ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 3679 —  | event cb4932894417
-- Unknown date | amendment_record | undated_baseline | SAMDT 2922 —  | event cb7c0a5da956
-- Unknown date | amendment_record | undated_baseline | SAMDT 3884 —  | event cb80479e6029
-- Unknown date | amendment_record | undated_baseline | SAMDT 2980 —  | event cbcbad6ec19c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3231 —  | event cbdf91001630
-- Unknown date | amendment_record | undated_baseline | SAMDT 3791 —  | event cc1a70dd6bea
-- Unknown date | amendment_record | undated_baseline | SAMDT 3740 —  | event cc42f933fecc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3454 —  | event cca823ea5857
-- Unknown date | amendment_record | undated_baseline | SAMDT 3359 —  | event ccc3a158f48d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3374 —  | event ccd123231ee2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3184 —  | event ccecbd816c09
-- Unknown date | amendment_record | undated_baseline | SAMDT 3251 —  | event cd23517cc610
-- Unknown date | amendment_record | undated_baseline | SAMDT 3334 —  | event cd90aa6cbd5f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3564 —  | event cdb04067da24
-- Unknown date | amendment_record | undated_baseline | SAMDT 3806 —  | event cdc854878f1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3371 —  | event ce333d798b45
-- Unknown date | amendment_record | undated_baseline | SAMDT 3739 —  | event ce838a7b0e1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3576 —  | event ceab532e0029
-- Unknown date | amendment_record | undated_baseline | SAMDT 3511 —  | event ced9d6b20468
-- Unknown date | amendment_record | undated_baseline | SAMDT 3468 —  | event cf0b6423d22f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3407 —  | event cf66fc1f5bfa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3645 —  | event cf7a07152668
-- Unknown date | amendment_record | undated_baseline | SAMDT 3580 —  | event cf952c872ca3
-- Unknown date | amendment_record | undated_baseline | SAMDT 2926 —  | event cf9fa6b1f099
-- Unknown date | amendment_record | undated_baseline | SAMDT 3339 —  | event cfa5db69da3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3172 —  | event cfc7a732dc6f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3706 —  | event cfcd97d8913e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3362 —  | event d048fa26e368
-- Unknown date | amendment_record | undated_baseline | SAMDT 3226 —  | event d0890afb7fc2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3462 —  | event d148a0e1cd1f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3201 —  | event d170c4dfe147
-- Unknown date | amendment_record | undated_baseline | SAMDT 3545 —  | event d1f95d38da08
-- Unknown date | amendment_record | undated_baseline | SAMDT 3769 —  | event d27f6ac3e03a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3543 —  | event d29215b261c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3180 —  | event d2a75a8f58bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3833 —  | event d2c51a8850ba
-- Unknown date | amendment_record | undated_baseline | SAMDT 2992 —  | event d2f1b271542b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3292 —  | event d30f7b68209e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3164 —  | event d4ccb268b29a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3116 —  | event d4e98a997d4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3216 —  | event d4f010ddc40f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3396 —  | event d4f6b5101734
-- Unknown date | amendment_record | undated_baseline | SAMDT 2919 —  | event d50c7f60904a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3358 —  | event d5266a11d98c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3066 —  | event d54d2d9c3e70
-- Unknown date | amendment_record | undated_baseline | SAMDT 3232 —  | event d571facf7c82
-- Unknown date | amendment_record | undated_baseline | SAMDT 3821 —  | event d610f8c1c6c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3734 —  | event d61c8d36f078
-- Unknown date | amendment_record | undated_baseline | SAMDT 3050 —  | event d636e3237545
-- Unknown date | amendment_record | undated_baseline | SAMDT 2944 —  | event d63d4c290018
-- Unknown date | amendment_record | undated_baseline | SAMDT 3482 —  | event d705d8e51468
-- Unknown date | amendment_record | undated_baseline | SAMDT 3296 —  | event d7f5d27319e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3238 —  | event d8498fd46d3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3664 —  | event d8c867dda0c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3727 —  | event d9156a303d2a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3308 —  | event d96b24405e1c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3512 —  | event d9e6351cfc4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3410 —  | event da8596a8b100
-- Unknown date | amendment_record | undated_baseline | SAMDT 3910 —  | event db3efae53b3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3904 —  | event db774e20a16d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3470 —  | event db890db6c264
-- Unknown date | amendment_record | undated_baseline | SAMDT 3536 —  | event dbf5b39ae6b0
-- Unknown date | amendment_record | undated_baseline | SAMDT 3507 —  | event dc2b5f182a27
-- Unknown date | amendment_record | undated_baseline | SAMDT 3808 —  | event dd35919e618f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3261 —  | event ddae7877c6a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3730 —  | event de32bb92ddd1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3776 —  | event de5dca99de0b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3924 —  | event def6715bc0f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3862 —  | event df2252ce5c1d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3762 —  | event e0249e953d20
-- Unknown date | amendment_record | undated_baseline | SAMDT 3617 —  | event e05271281b5b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3345 —  | event e0b7819a00c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3763 —  | event e0fd6082a1d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3219 —  | event e16327352752
-- Unknown date | amendment_record | undated_baseline | SAMDT 3479 —  | event e2785ce97e88
-- Unknown date | amendment_record | undated_baseline | SAMDT 3353 —  | event e28e0b358461
-- Unknown date | amendment_record | undated_baseline | SAMDT 3185 —  | event e31df935b9db
-- Unknown date | amendment_record | undated_baseline | SAMDT 3225 —  | event e3529d341bb9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3757 —  | event e36c17c268c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3770 —  | event e3e0d203a426
-- Unknown date | amendment_record | undated_baseline | SAMDT 3898 —  | event e4425f618045
-- Unknown date | amendment_record | undated_baseline | SAMDT 3480 —  | event e44826857002
-- Unknown date | amendment_record | undated_baseline | SAMDT 3711 —  | event e546801e6bd3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3209 —  | event e561cf8f0636
-- Unknown date | amendment_record | undated_baseline | SAMDT 3743 —  | event e5e2460c8d86
-- Unknown date | amendment_record | undated_baseline | SAMDT 3060 —  | event e5eb5cd716e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 3548 —  | event e60701416ca5
-- Unknown date | amendment_record | undated_baseline | SAMDT 3449 —  | event e6189185b49d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3503 —  | event e65a744ce342
-- Unknown date | amendment_record | undated_baseline | SAMDT 3595 —  | event e67a225761bd
-- Unknown date | amendment_record | undated_baseline | SAMDT 3491 —  | event e6a00c25a46d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3593 —  | event e6c8f6e1ef3e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3282 —  | event e7521e99b2f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3457 —  | event e79ceca942ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 3158 —  | event e802880b53e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 3034 —  | event e86476f12d2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3120 —  | event e8b7725ecfd8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3658 —  | event e95b6e15a597
-- Unknown date | amendment_record | undated_baseline | SAMDT 3329 —  | event e96b8100161d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3404 —  | event e9f42e6c4f6d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3301 —  | event eaa42a29fb01
-- Unknown date | amendment_record | undated_baseline | SAMDT 2941 —  | event eb3c82a22c27
-- Unknown date | amendment_record | undated_baseline | SAMDT 3343 —  | event eb427d8bd336
-- Unknown date | amendment_record | undated_baseline | SAMDT 3600 —  | event eb601c7d4a18
-- Unknown date | amendment_record | undated_baseline | SAMDT 3648 —  | event eb806f6f504b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3245 —  | event ec7776ef0852
-- Unknown date | amendment_record | undated_baseline | SAMDT 3391 —  | event ecc44fbd99f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3442 —  | event ed4006f4bd49
-- Unknown date | amendment_record | undated_baseline | SAMDT 3375 —  | event ed778ed3a658
-- Unknown date | amendment_record | undated_baseline | SAMDT 2918 —  | event ee934edb9169
-- Unknown date | amendment_record | undated_baseline | SAMDT 3861 —  | event ee938a178cce
-- Unknown date | amendment_record | undated_baseline | SAMDT 3563 —  | event eed1551dba79
-- Unknown date | amendment_record | undated_baseline | SAMDT 3588 —  | event ef6c9708b0bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3688 —  | event efeae32901c9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3295 —  | event efeaec5e0a7a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3319 —  | event f010dcbd8e27
-- Unknown date | amendment_record | undated_baseline | SAMDT 3324 —  | event f05b668b34bd
-- Unknown date | amendment_record | undated_baseline | SAMDT 2962 —  | event f0b45477a3d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 3094 —  | event f1038e85572e
-- Unknown date | amendment_record | undated_baseline | SAMDT 2995 —  | event f135818c0186
-- Unknown date | amendment_record | undated_baseline | SAMDT 3150 —  | event f15dec815913
-- Unknown date | amendment_record | undated_baseline | SAMDT 2917 —  | event f1ae741da68b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3627 —  | event f26fbde1d734
-- Unknown date | amendment_record | undated_baseline | SAMDT 3256 —  | event f2b0dcd2a9d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3183 —  | event f2c53eae63bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3394 —  | event f2da50d0e0e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3608 —  | event f38fa2856f9f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3670 —  | event f393d2b5fa0c
-- Unknown date | amendment_record | undated_baseline | SAMDT 3147 —  | event f40fe5680581
-- Unknown date | amendment_record | undated_baseline | SAMDT 3331 —  | event f4c59ed4b6fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3800 —  | event f4edb7221677
-- Unknown date | amendment_record | undated_baseline | SAMDT 2956 —  | event f53289a332e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 3642 —  | event f5659c584440
-- Unknown date | amendment_record | undated_baseline | SAMDT 3317 —  | event f5741e86d4bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 3499 —  | event f5970affdd30
-- Unknown date | amendment_record | undated_baseline | SAMDT 3602 —  | event f6620e6a5c71
-- Unknown date | amendment_record | undated_baseline | SAMDT 3166 —  | event f66b004d5318
-- Unknown date | amendment_record | undated_baseline | SAMDT 3196 —  | event f704eee9e819
-- Unknown date | amendment_record | undated_baseline | SAMDT 3756 —  | event f742ebe65515
-- Unknown date | amendment_record | undated_baseline | SAMDT 3211 —  | event f750b364fe5a
-- Unknown date | amendment_record | undated_baseline | SAMDT 3402 —  | event f8048819bbce
-- Unknown date | amendment_record | undated_baseline | SAMDT 3283 —  | event f8913bd17e07
-- Unknown date | amendment_record | undated_baseline | SAMDT 3469 —  | event f89ec16d5b5e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3436 —  | event f8d73771fb7b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3205 —  | event f91a500f88a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 3336 —  | event f9417ad3108b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3287 —  | event f97daf7421d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3568 —  | event f9cbc4586004
-- Unknown date | amendment_record | undated_baseline | SAMDT 3446 —  | event fa4106965343
-- Unknown date | amendment_record | undated_baseline | SAMDT 3887 —  | event fa630e87320b
-- Unknown date | amendment_record | undated_baseline | SAMDT 3693 —  | event fab0b8e5e9be
-- Unknown date | amendment_record | undated_baseline | SAMDT 3764 —  | event fab970401b04
-- Unknown date | amendment_record | undated_baseline | SAMDT 3607 —  | event fb1a0a21e115
-- Unknown date | amendment_record | undated_baseline | SAMDT 3858 —  | event fc38da5b59bf
-- Unknown date | amendment_record | undated_baseline | SAMDT 3354 —  | event fc45e2a2eb3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 3596 —  | event fc8631908c7e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3895 —  | event fc8969b23682
-- Unknown date | amendment_record | undated_baseline | SAMDT 3395 —  | event fcd56c19fddc
-- Unknown date | amendment_record | undated_baseline | SAMDT 2943 —  | event fd58b2dcf563
-- Unknown date | amendment_record | undated_baseline | SAMDT 2901 —  | event fd5fd4dfe231
-- Unknown date | amendment_record | undated_baseline | SAMDT 3227 —  | event fd9ea686b49e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3500 —  | event fd9f0604429d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3707 —  | event fe415a72ef2d
-- Unknown date | amendment_record | undated_baseline | SAMDT 3170 —  | event fe64014a37aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 3873 —  | event fe86f78693f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 3302 —  | event fea88dc82dfe
-- Unknown date | amendment_record | undated_baseline | SAMDT 3701 —  | event fed2f26dcd6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 3616 —  | event ff0cd2bbb1d8
-
-### 119/s/2398 — Kay Hagan Tick Reauthorization Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2398
-Policy area: Health
-Current action: Became Public Law No: 119-118.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-30): Kay Hagan Tick Reauthorization Act This act reauthorizes through FY2030 activities of the Centers for Disease Control and Prevention to address vector-borne diseases (e.g., diseases spread by bites from ticks or mosquitoes). These activities include (1) a national strategy, (2) grants for regional centers of excellence, and (3) cooperative agreements with state, local, and tribal health departments to increase capacity for preventing and responding to vector-borne diseases.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 84ab8eb29158
-
-### 119/s/257 — Promoting Resilient Supply Chains Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/257
-Policy area: Commerce
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-06-26): Promoting Resilient Supply Chains Act of 2025 This bill requires the Industry and Analysis office of the International Trade Administration of the Department of Commerce to promote the resilience of critical industries and supply chains and respond to disruptions. Specifically, the office must (1) establish the Supply Chain Resilience Working Group; (2) assess, map, and model critical supply chains; (3) identify high-priority supply chain gaps and vulnerabilities in critical industries; (4) identify and evaluate the effect of potential supply chain disruptions on market stability; and (5) collaborate with other governmental bodies and key int…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 8f7bdc84a31e
-
-### 119/s/2878 — Great Lakes Fishery Research Reauthorization Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2878
-Policy area: Public Lands and Natural Resources
-Current action: Became Public Law No: 119-67.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-26): Great Lakes Fishery Research Reauthorization Act This act reauthorizes through FY2030 research and monitoring conducted by the U.S. Geological Survey in support of binational fisheries within the Great Lakes Basin. This research is completed through the Great Lakes Science Center and may involve invasive species science, studies on fishery resources, and the use of biological assessment tools and other capabilities to support fishery management decisions.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 09e3021abba4
-
-### 119/s/331 — HALT Fentanyl Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/331
-Policy area: Crime and Law Enforcement
-Current action: Became Public Law No: 119-26.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-07-17): Halt All Lethal Trafficking of Fentanyl Act or the HALT Fentanyl Act This act permanently places fentanyl-related substances as a class into schedule I of the Controlled Substances Act. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act. Under the act, offenses involving fentanyl-related substances are triggered by the same quantity thresholds and subject to the same penalties as offenses involving fentanyl analogues (e.g., off…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 024071b277e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 1263 —  | event 0dde906ca4b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 1249 —  | event 10a2449d6129
-- Unknown date | amendment_record | undated_baseline | SAMDT 1243 —  | event 1cc37a36554c
-- Unknown date | amendment_record | undated_baseline | SAMDT 1260 —  | event 1f12d294c039
-- Unknown date | amendment_record | undated_baseline | SAMDT 1251 —  | event 2c6cb9c1abd8
-- Unknown date | amendment_record | undated_baseline | SAMDT 1255 —  | event 2ca84377a940
-- Unknown date | amendment_record | undated_baseline | SAMDT 1233 —  | event 3359aa7f25da
-- Unknown date | amendment_record | undated_baseline | SAMDT 1238 —  | event 3d12f6ebfb68
-- Unknown date | amendment_record | undated_baseline | SAMDT 1264 —  | event 42231b71a6de
-- Unknown date | amendment_record | undated_baseline | SAMDT 1235 —  | event 52ceb8376127
-- Unknown date | amendment_record | undated_baseline | SAMDT 1240 —  | event 55d8c22fa328
-- Unknown date | amendment_record | undated_baseline | SAMDT 1241 —  | event 579f27b57adf
-- Unknown date | amendment_record | undated_baseline | SAMDT 1242 —  | event 61bb4a587f7e
-- Unknown date | amendment_record | undated_baseline | SAMDT 1259 —  | event 6643aa0710ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 1254 —  | event 742aed4acd20
-- Unknown date | amendment_record | undated_baseline | SAMDT 1232 —  | event 7616052f1450
-- Unknown date | amendment_record | undated_baseline | SAMDT 1250 —  | event 7c91b159d49e
-- Unknown date | amendment_record | undated_baseline | SAMDT 1256 —  | event 7de3dc8bd59c
-- Unknown date | amendment_record | undated_baseline | SAMDT 1234 —  | event 827a33772be4
-- Unknown date | amendment_record | undated_baseline | SAMDT 1253 —  | event 8854eb0b9031
-- Unknown date | amendment_record | undated_baseline | SAMDT 1247 —  | event 9147634a23b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 1257 —  | event 98f34cd0965e
-- Unknown date | amendment_record | undated_baseline | SAMDT 1265 —  | event 9d8c882274db
-- Unknown date | amendment_record | undated_baseline | SAMDT 1245 —  | event 9df6db65bb8a
-- Unknown date | amendment_record | undated_baseline | SAMDT 1244 —  | event b3504c781165
-- Unknown date | amendment_record | undated_baseline | SAMDT 1231 —  | event b7094124f4b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 1252 —  | event b7f6761e9660
-- Unknown date | amendment_record | undated_baseline | SAMDT 1246 —  | event c32b9f8561a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 1261 —  | event c456a04bae2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 1248 —  | event c9986cf5ab4c
-- Unknown date | amendment_record | undated_baseline | SAMDT 1258 —  | event d790bb19a1a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 1262 —  | event d9a3a236be8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 1239 —  | event dee29f28bc93
-- Unknown date | amendment_record | undated_baseline | SAMDT 1236 —  | event ffee0b518e19
-
-### 119/s/3923 — Weather Research and Forecasting Innovation Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3923
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
+### 119/s/1924 — Improving Mental Health Access for Students Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1924
+Policy area: Education
+Current action: Message on Senate action sent to the House.
+Previous observed action: Passed Senate with an amendment by Voice Vote.
 Official summary not available; consult text versions in JSON.
-- Unknown date | amendment_record | undated_baseline | SAMDT 6838 —  | event faa8015f9be7
+- 2026-12-17 | action | historical_catchup | Passed Senate: Passed Senate with an amendment by Voice Vote. | event 85ad13a7de0a
+- 2026-12-18 | action | recent_date | Message on Senate action sent to the House. | event 9d70820a32e7
 
 ### 119/s/4110 — EMPOWER for Health Act
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4110
 Policy area: Health
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.
-Previous observed action: Unverified
+Current action: Passed Senate with an amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.
 CRS summary excerpt (action date 2026-07-28): Educating Medical Professionals and Optimizing Workforce Efficiency and Readiness for Health Act or the EMPOWER for Health Act This bill reauthorizes through FY2031 and revises a range of programs that provide funding and other resources to support recruiting, training, and retaining individuals to work or teach in the health professions. These programs are administered by the Health Resources and Services Administration (HRSA). For instance, the bill revises an educational loan repayment program for certain pediatric health specialists that agree to practice in areas with shortages of such specialists. The bill (1) requires direct clinical c…
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 2820e7717505
-
-### 119/s/4784 — National Defense Authorization Act for Fiscal Year 2027
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4784
-Policy area: Armed Forces and National Security
-Current action: Motion to proceed to consideration of measure made in Senate. (CR S4276)
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-06-15): National Defense Authorization Act for Fiscal Year 2027 This bill sets forth policies and authorities for FY2027 for Department of Defense (DOD) programs, activities, and military construction as well as the national security programs of the Department of Energy (DOE). Among other elements, the bill authorizes the procurement of various items, including aircraft and ships; sets active duty and reserve component personnel strength levels; sets policy regarding various aspects of military health care and military compensation; sets policy regarding DOD acquisitions and acquisition management, including contracting authorities; sets policy for v…
-- Unknown date | amendment_record | undated_baseline | SAMDT 6654 —  | event 001039ecf51d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6395 —  | event 00ba1523c586
-- Unknown date | amendment_record | undated_baseline | SAMDT 6646 —  | event 00c0bc125af5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6495 —  | event 00c3d02b519e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5849 —  | event 00c52ca97762
-- Unknown date | amendment_record | undated_baseline | SAMDT 6135 —  | event 00d9a4262e4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6262 —  | event 00eb396483fe
-- Unknown date | amendment_record | undated_baseline | SAMDT 6456 —  | event 00ebb84e246c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5881 —  | event 00edd75112de
-- Unknown date | amendment_record | undated_baseline | SAMDT 6266 —  | event 01a616dff453
-- Unknown date | amendment_record | undated_baseline | SAMDT 6377 —  | event 01ad8db33cba
-- Unknown date | amendment_record | undated_baseline | SAMDT 6769 —  | event 01d0b10ab6a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6094 —  | event 020609c3beba
-- Unknown date | amendment_record | undated_baseline | SAMDT 6228 —  | event 024f8f9b2efb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6391 —  | event 026b0b1a74d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6160 —  | event 03e7bb61faa6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6056 —  | event 04141bf634e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6060 —  | event 04465bf96ea2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6250 —  | event 0460bd891207
-- Unknown date | amendment_record | undated_baseline | SAMDT 6544 —  | event 04c6b3eb3528
-- Unknown date | amendment_record | undated_baseline | SAMDT 6185 —  | event 04e8be6c3f31
-- Unknown date | amendment_record | undated_baseline | SAMDT 6621 —  | event 052779fd825a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5930 —  | event 055a181bb553
-- Unknown date | amendment_record | undated_baseline | SAMDT 6196 —  | event 05c079f6b1fd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6238 —  | event 05d86f859792
-- Unknown date | amendment_record | undated_baseline | SAMDT 6541 —  | event 05ea8d824e9a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5840 —  | event 05fa2e4cb0a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 7043 —  | event 0607547ca3e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6306 —  | event 0635bc104a83
-- Unknown date | amendment_record | undated_baseline | SAMDT 6703 —  | event 0641affdbf86
-- Unknown date | amendment_record | undated_baseline | SAMDT 5989 —  | event 0674dfdbffb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6036 —  | event 0688c966754d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6381 —  | event 06a16bd3359f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6193 —  | event 07461f730534
-- Unknown date | amendment_record | undated_baseline | SAMDT 5977 —  | event 0759cf78cbcd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5902 —  | event 0798dad03bfb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6421 —  | event 07af4a471006
-- Unknown date | amendment_record | undated_baseline | SAMDT 6461 —  | event 089286473d77
-- Unknown date | amendment_record | undated_baseline | SAMDT 6184 —  | event 08dd3ced83f1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6368 —  | event 091ede2c300e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5880 —  | event 09dff1e6e80a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6242 —  | event 0a6f446c414c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6077 —  | event 0abab6a137d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6556 —  | event 0b4dab92a79e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6028 —  | event 0b9f45290386
-- Unknown date | amendment_record | undated_baseline | SAMDT 5853 —  | event 0bced6c0988e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6113 —  | event 0bf9bbbcb14f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6667 —  | event 0c2aff594f8c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5988 —  | event 0c3944ab44e6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6155 —  | event 0c4b77c7d9cc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5920 —  | event 0c6af2cf525c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6018 —  | event 0d3d032b4903
-- Unknown date | amendment_record | undated_baseline | SAMDT 6075 —  | event 0d7e0dc98aa4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5921 —  | event 0d8d3661fc9c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6546 —  | event 0e12d4ad3e98
-- Unknown date | amendment_record | undated_baseline | SAMDT 6105 —  | event 0e39c846e6a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6579 —  | event 0e82f3e82e25
-- Unknown date | amendment_record | undated_baseline | SAMDT 6158 —  | event 0e99d133d76e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6315 —  | event 0f12f14942c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6234 —  | event 0f859d720ca8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5862 —  | event 102e427ec9a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6632 —  | event 10867ee02dc7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6257 —  | event 10a6ff573062
-- Unknown date | amendment_record | undated_baseline | SAMDT 6631 —  | event 10a9f88404f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6006 —  | event 113873339527
-- Unknown date | amendment_record | undated_baseline | SAMDT 6220 —  | event 115d5f17fd09
-- Unknown date | amendment_record | undated_baseline | SAMDT 5979 —  | event 11a401d401c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6178 —  | event 11dfe8af1467
-- Unknown date | amendment_record | undated_baseline | SAMDT 5952 —  | event 11e8941eed26
-- Unknown date | amendment_record | undated_baseline | SAMDT 5896 —  | event 1250331674d5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6694 —  | event 1299b5cc30e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5995 —  | event 130d9bd3d242
-- Unknown date | amendment_record | undated_baseline | SAMDT 6351 —  | event 13350643eca2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6492 —  | event 1353068afc11
-- Unknown date | amendment_record | undated_baseline | SAMDT 6511 —  | event 135f675027bb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6251 —  | event 137b9d51baf4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6229 —  | event 137f5216b2cf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6124 —  | event 13b046bc914a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6436 —  | event 144bdc811871
-- Unknown date | amendment_record | undated_baseline | SAMDT 5917 —  | event 1471e166b8ee
-- Unknown date | amendment_record | undated_baseline | SAMDT 6651 —  | event 1479558628f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5992 —  | event 14b3110dbec0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6154 —  | event 15406e714e00
-- Unknown date | amendment_record | undated_baseline | SAMDT 5987 —  | event 15af30907564
-- Unknown date | amendment_record | undated_baseline | SAMDT 6016 —  | event 15b2a0f9dcb4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6137 —  | event 15d15c682ad6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6480 —  | event 1642ee176e84
-- Unknown date | amendment_record | undated_baseline | SAMDT 6537 —  | event 1648c9c161b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6555 —  | event 164a847fda28
-- Unknown date | amendment_record | undated_baseline | SAMDT 6655 —  | event 16551dccf5d7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6447 —  | event 167352fc28e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6522 —  | event 16b2ba852ea5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6100 —  | event 16d06f6fd7d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6618 —  | event 16d718ecb8a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6348 —  | event 17975cfe6238
-- Unknown date | amendment_record | undated_baseline | SAMDT 6336 —  | event 18398081a6d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6496 —  | event 183b781e6de3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6701 —  | event 18edf7851660
-- Unknown date | amendment_record | undated_baseline | SAMDT 6675 —  | event 1920352fa960
-- Unknown date | amendment_record | undated_baseline | SAMDT 6446 —  | event 19357f08160a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6527 —  | event 193c5cd00362
-- Unknown date | amendment_record | undated_baseline | SAMDT 6066 —  | event 198308eda32a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6367 —  | event 19e8c6f63e55
-- Unknown date | amendment_record | undated_baseline | SAMDT 6112 —  | event 1a4fe8e9dcfc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6497 —  | event 1acc3d072443
-- Unknown date | amendment_record | undated_baseline | SAMDT 6427 —  | event 1b95441c8424
-- Unknown date | amendment_record | undated_baseline | SAMDT 6148 —  | event 1bd39214d21e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6429 —  | event 1c00c9a924c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6321 —  | event 1c3ba2af54b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6055 —  | event 1c88c5bffba5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6226 —  | event 1cc91f49006d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6019 —  | event 1cf306d2da35
-- Unknown date | amendment_record | undated_baseline | SAMDT 6096 —  | event 1d024334eb6f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6531 —  | event 1d1732aa7a02
-- Unknown date | amendment_record | undated_baseline | SAMDT 6569 —  | event 1d28f96521d5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6718 —  | event 1dbbb146c7ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6690 —  | event 1dd15064d414
-- Unknown date | amendment_record | undated_baseline | SAMDT 6699 —  | event 1e18fed99415
-- Unknown date | amendment_record | undated_baseline | SAMDT 6560 —  | event 1e1d305ca4ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 5894 —  | event 1e6295e0f1e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6130 —  | event 1e8678494e2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6088 —  | event 1eb6c3886d73
-- Unknown date | amendment_record | undated_baseline | SAMDT 6365 —  | event 1ebb03914d5e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6033 —  | event 1f08758caea0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6247 —  | event 201d6eec8aa1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5922 —  | event 206be8027875
-- Unknown date | amendment_record | undated_baseline | SAMDT 6571 —  | event 20db06d6bb6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6209 —  | event 21184fce39bf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6308 —  | event 2158fc21c8a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5984 —  | event 216adaad0a68
-- Unknown date | amendment_record | undated_baseline | SAMDT 6534 —  | event 21ab1b1d714a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5935 —  | event 21db2644709b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6021 —  | event 2224505817e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6101 —  | event 224e967e7cbd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5863 —  | event 226ce36754eb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5855 —  | event 227708673b83
-- Unknown date | amendment_record | undated_baseline | SAMDT 6027 —  | event 22fde1583f81
-- Unknown date | amendment_record | undated_baseline | SAMDT 6263 —  | event 2385508fc96a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6162 —  | event 23a6691971b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6419 —  | event 24b85a9dba62
-- Unknown date | amendment_record | undated_baseline | SAMDT 5889 —  | event 24c55b87a366
-- Unknown date | amendment_record | undated_baseline | SAMDT 6584 —  | event 2543bb276510
-- Unknown date | amendment_record | undated_baseline | SAMDT 6434 —  | event 260c535dab2b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6641 —  | event 260e94028449
-- Unknown date | amendment_record | undated_baseline | SAMDT 5854 —  | event 2651a7e38472
-- Unknown date | amendment_record | undated_baseline | SAMDT 6659 —  | event 266abb9f7654
-- Unknown date | amendment_record | undated_baseline | SAMDT 6583 —  | event 269a8cebe59b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6614 —  | event 26d208b876d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6594 —  | event 27b8d88277ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6213 —  | event 27ca98b5b487
-- Unknown date | amendment_record | undated_baseline | SAMDT 5975 —  | event 27e53e5826dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6261 —  | event 28252fd73a40
-- Unknown date | amendment_record | undated_baseline | SAMDT 6119 —  | event 282cdec0ca8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6704 —  | event 28f6af1cb458
-- Unknown date | amendment_record | undated_baseline | SAMDT 5976 —  | event 2921cbb6c3da
-- Unknown date | amendment_record | undated_baseline | SAMDT 5937 —  | event 2937126bde67
-- Unknown date | amendment_record | undated_baseline | SAMDT 6600 —  | event 2949cb9723e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6609 —  | event 296c305d4200
-- Unknown date | amendment_record | undated_baseline | SAMDT 6657 —  | event 2995b5206712
-- Unknown date | amendment_record | undated_baseline | SAMDT 6637 —  | event 2a2077cec98f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6405 —  | event 2abb7fefca02
-- Unknown date | amendment_record | undated_baseline | SAMDT 6493 —  | event 2afcaaf9c386
-- Unknown date | amendment_record | undated_baseline | SAMDT 5842 —  | event 2c5228c366b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5871 —  | event 2c8609ac86a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6039 —  | event 2cae2f92122f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6455 —  | event 2cc128afea2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6300 —  | event 2dec632a6ae7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6567 —  | event 2e83fcc33e23
-- Unknown date | amendment_record | undated_baseline | SAMDT 6065 —  | event 2ef72fd83ef5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5954 —  | event 2f3228205fbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6224 —  | event 2f5b2e8f1c7f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6087 —  | event 2f9f417e96e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6576 —  | event 3120f6361a9e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6204 —  | event 31b448c9d52a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6140 —  | event 325f32d3f41a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6090 —  | event 3273d5a295c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5861 —  | event 33016f118007
-- Unknown date | amendment_record | undated_baseline | SAMDT 5933 —  | event 330c94664512
-- Unknown date | amendment_record | undated_baseline | SAMDT 6490 —  | event 3371083982ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6299 —  | event 33be17a6218b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6514 —  | event 33e0e7707766
-- Unknown date | amendment_record | undated_baseline | SAMDT 5911 —  | event 340fa8ebd885
-- Unknown date | amendment_record | undated_baseline | SAMDT 6384 —  | event 3439fb2439f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6533 —  | event 35a62621b90c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6588 —  | event 35e1a1a21988
-- Unknown date | amendment_record | undated_baseline | SAMDT 6335 —  | event 36316925e31f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5946 —  | event 363a62ac91df
-- Unknown date | amendment_record | undated_baseline | SAMDT 5980 —  | event 36517a2b3542
-- Unknown date | amendment_record | undated_baseline | SAMDT 6397 —  | event 367da6b1b9b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6448 —  | event 36a6d972216d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6369 —  | event 36a80e435888
-- Unknown date | amendment_record | undated_baseline | SAMDT 6138 —  | event 36b0a4a073df
-- Unknown date | amendment_record | undated_baseline | SAMDT 6568 —  | event 36e6aaa8c404
-- Unknown date | amendment_record | undated_baseline | SAMDT 6182 —  | event 3721dfa7cb95
-- Unknown date | amendment_record | undated_baseline | SAMDT 5837 —  | event 3740abe1fa39
-- Unknown date | amendment_record | undated_baseline | SAMDT 6725 —  | event 38bcf32d78d7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6078 —  | event 38c85397d94a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6702 —  | event 38dfbfd081ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 5858 —  | event 394afba0a4c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5895 —  | event 394cfdcc8aaf
-- Unknown date | amendment_record | undated_baseline | SAMDT 5996 —  | event 3a16de9b6fb2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6325 —  | event 3a9020fdacdf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6543 —  | event 3ae4e7f2719f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6372 —  | event 3ae6fd7b8f05
-- Unknown date | amendment_record | undated_baseline | SAMDT 6494 —  | event 3af1f190521a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6330 —  | event 3bb45739a99e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6001 —  | event 3c5ac9532675
-- Unknown date | amendment_record | undated_baseline | SAMDT 6650 —  | event 3c6413bcd8a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6231 —  | event 3c789e1430e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6627 —  | event 3c923550462b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6382 —  | event 3c937693daa1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6192 —  | event 3ccc08e37ad0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6276 —  | event 3cda1cf8e3f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6081 —  | event 3cdefa8d66ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6212 —  | event 3e02345ae07e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5832 —  | event 3e6d66d0ee11
-- Unknown date | amendment_record | undated_baseline | SAMDT 5964 —  | event 3ea9fd938eb5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6558 —  | event 3eb1be594b6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6332 —  | event 3ede6ed13136
-- Unknown date | amendment_record | undated_baseline | SAMDT 6592 —  | event 3fb58ff043aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6157 —  | event 3fe52b5ab16a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6483 —  | event 3fff68971048
-- Unknown date | amendment_record | undated_baseline | SAMDT 6357 —  | event 4028d3318cc7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6674 —  | event 409c4ebec44d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6623 —  | event 40e51243a575
-- Unknown date | amendment_record | undated_baseline | SAMDT 5928 —  | event 41468a957384
-- Unknown date | amendment_record | undated_baseline | SAMDT 5903 —  | event 4157b377fa40
-- Unknown date | amendment_record | undated_baseline | SAMDT 6132 —  | event 419b493dd9ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6297 —  | event 419c46e5c9de
-- Unknown date | amendment_record | undated_baseline | SAMDT 6679 —  | event 41db3d60d5dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6375 —  | event 425c108cbe65
-- Unknown date | amendment_record | undated_baseline | SAMDT 6647 —  | event 42919a306f03
-- Unknown date | amendment_record | undated_baseline | SAMDT 5978 —  | event 43487e005863
-- Unknown date | amendment_record | undated_baseline | SAMDT 6563 —  | event 437f227a6866
-- Unknown date | amendment_record | undated_baseline | SAMDT 6364 —  | event 4396c9c12f9c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5941 —  | event 43c5bef36bc5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6539 —  | event 444af18a4e44
-- Unknown date | amendment_record | undated_baseline | SAMDT 6349 —  | event 44c93904e2aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 5908 —  | event 456e111b172d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6085 —  | event 457f082f7d3c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5971 —  | event 4584b06fdb2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6386 —  | event 45ac8d6d2824
-- Unknown date | amendment_record | undated_baseline | SAMDT 6283 —  | event 45f2b587be4d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6640 —  | event 463e66f14974
-- Unknown date | amendment_record | undated_baseline | SAMDT 5997 —  | event 469fbed37728
-- Unknown date | amendment_record | undated_baseline | SAMDT 5874 —  | event 46f9d681e072
-- Unknown date | amendment_record | undated_baseline | SAMDT 6221 —  | event 481d3d81d232
-- Unknown date | amendment_record | undated_baseline | SAMDT 6518 —  | event 48741bb3feb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6485 —  | event 48969a2dead8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6528 —  | event 48a7db6ffaeb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6023 —  | event 48f72d153209
-- Unknown date | amendment_record | undated_baseline | SAMDT 5938 —  | event 493a766ae08c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6289 —  | event 4b7fd990136b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5951 —  | event 4bc8e8482667
-- Unknown date | amendment_record | undated_baseline | SAMDT 5953 —  | event 4c01ae598302
-- Unknown date | amendment_record | undated_baseline | SAMDT 6705 —  | event 4c3d4ac3751a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5981 —  | event 4c4a9eb2f07e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6216 —  | event 4c561586cd5f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5891 —  | event 4c8e2a37d2e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6180 —  | event 4daf6feb4ab6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6696 —  | event 4dd4bbec26e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6344 —  | event 4de573a91fb2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6334 —  | event 4e18e9619d7d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6104 —  | event 4ec4652d13c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6181 —  | event 4f2096f1d9a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6317 —  | event 4f7b7f810ca4
-- Unknown date | amendment_record | undated_baseline | SAMDT 5890 —  | event 4f9a00f29586
-- Unknown date | amendment_record | undated_baseline | SAMDT 6574 —  | event 4fdcc5babba2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5969 —  | event 5044dd0ec28e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6041 —  | event 5083bf5af4f6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6040 —  | event 514b47ad4547
-- Unknown date | amendment_record | undated_baseline | SAMDT 6566 —  | event 51d70db7bc70
-- Unknown date | amendment_record | undated_baseline | SAMDT 6089 —  | event 52035e935640
-- Unknown date | amendment_record | undated_baseline | SAMDT 6582 —  | event 52572fe3fff0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6129 —  | event 5264ec94f101
-- Unknown date | amendment_record | undated_baseline | SAMDT 6186 —  | event 5272a743a797
-- Unknown date | amendment_record | undated_baseline | SAMDT 6327 —  | event 529d7359ffee
-- Unknown date | amendment_record | undated_baseline | SAMDT 6388 —  | event 52a3b1b493e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6542 —  | event 52deea207b8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5936 —  | event 52e3a18bfd00
-- Unknown date | amendment_record | undated_baseline | SAMDT 6146 —  | event 52e871324e58
-- Unknown date | amendment_record | undated_baseline | SAMDT 6282 —  | event 52f807dea66d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6009 —  | event 535c2d3c5921
-- Unknown date | amendment_record | undated_baseline | SAMDT 6095 —  | event 54217fc2a5f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6406 —  | event 550cf0dc57a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6649 —  | event 5517607b7461
-- Unknown date | amendment_record | undated_baseline | SAMDT 5947 —  | event 55a04b5ec188
-- Unknown date | amendment_record | undated_baseline | SAMDT 6362 —  | event 55db894ef6a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 7021 —  | event 560d81c7c9a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6350 —  | event 5618e94258ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 6515 —  | event 56901deb8d37
-- Unknown date | amendment_record | undated_baseline | SAMDT 5986 —  | event 56b44cf1d26c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6243 —  | event 56f243584138
-- Unknown date | amendment_record | undated_baseline | SAMDT 5883 —  | event 5736853e72b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6505 —  | event 584b7497519b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6635 —  | event 58941bcba65f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6232 —  | event 58a20b28637e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6580 —  | event 58ec3eb34c11
-- Unknown date | amendment_record | undated_baseline | SAMDT 5916 —  | event 59290143eacd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6219 —  | event 59eda65f18f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6338 —  | event 59ee8d852080
-- Unknown date | amendment_record | undated_baseline | SAMDT 6225 —  | event 5a09c435be53
-- Unknown date | amendment_record | undated_baseline | SAMDT 6471 —  | event 5a16b0a4f7df
-- Unknown date | amendment_record | undated_baseline | SAMDT 6274 —  | event 5a82c8c5e109
-- Unknown date | amendment_record | undated_baseline | SAMDT 6343 —  | event 5ae0f0f09788
-- Unknown date | amendment_record | undated_baseline | SAMDT 5948 —  | event 5b0251e7687d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5848 —  | event 5b156f388afd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5929 —  | event 5b37fe9e630c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6603 —  | event 5bd611cf1ecc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5960 —  | event 5ca0b6295ed8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6208 —  | event 5cc88bd05103
-- Unknown date | amendment_record | undated_baseline | SAMDT 5931 —  | event 5cd29f1ac338
-- Unknown date | amendment_record | undated_baseline | SAMDT 6152 —  | event 5cf2ab27a415
-- Unknown date | amendment_record | undated_baseline | SAMDT 6697 —  | event 5d2027d0f0e9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6689 —  | event 5d28051f0946
-- Unknown date | amendment_record | undated_baseline | SAMDT 6171 —  | event 5d3572cbc282
-- Unknown date | amendment_record | undated_baseline | SAMDT 6392 —  | event 5d8d01e3cc79
-- Unknown date | amendment_record | undated_baseline | SAMDT 5927 —  | event 5dfca510602c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6311 —  | event 5e51ff68f2e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6559 —  | event 5e53338f3499
-- Unknown date | amendment_record | undated_baseline | SAMDT 6223 —  | event 5e76afe0bb46
-- Unknown date | amendment_record | undated_baseline | SAMDT 6120 —  | event 5e8555b9d188
-- Unknown date | amendment_record | undated_baseline | SAMDT 6529 —  | event 5f218f8fb308
-- Unknown date | amendment_record | undated_baseline | SAMDT 6394 —  | event 5f3088699640
-- Unknown date | amendment_record | undated_baseline | SAMDT 6323 —  | event 5f6abf6dce42
-- Unknown date | amendment_record | undated_baseline | SAMDT 5879 —  | event 5f7072b8b818
-- Unknown date | amendment_record | undated_baseline | SAMDT 6562 —  | event 5fc5b9021008
-- Unknown date | amendment_record | undated_baseline | SAMDT 6403 —  | event 5fc72935f516
-- Unknown date | amendment_record | undated_baseline | SAMDT 5836 —  | event 6003e35798b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6399 —  | event 604faa8bec66
-- Unknown date | amendment_record | undated_baseline | SAMDT 6093 —  | event 606b429d85f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 5957 —  | event 607edee98d64
-- Unknown date | amendment_record | undated_baseline | SAMDT 5882 —  | event 60ab055464a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6235 —  | event 60cad7a4ce56
-- Unknown date | amendment_record | undated_baseline | SAMDT 6520 —  | event 60df9a527570
-- Unknown date | amendment_record | undated_baseline | SAMDT 6608 —  | event 60e18b20eb6d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6661 —  | event 616809a9fe0f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6378 —  | event 619c6356d5ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 5847 —  | event 61b89ab49219
-- Unknown date | amendment_record | undated_baseline | SAMDT 6292 —  | event 61f9468340b7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6133 —  | event 620bc9863c1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6043 —  | event 62608b40c0a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6057 —  | event 62804eafb1d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6191 —  | event 63071c63d604
-- Unknown date | amendment_record | undated_baseline | SAMDT 6218 —  | event 63711605106e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6020 —  | event 63d6904be028
-- Unknown date | amendment_record | undated_baseline | SAMDT 6379 —  | event 6414d70b53a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6176 —  | event 643150f21578
-- Unknown date | amendment_record | undated_baseline | SAMDT 6099 —  | event 6437441fe238
-- Unknown date | amendment_record | undated_baseline | SAMDT 6664 —  | event 64480c454afc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6437 —  | event 644aa83abf88
-- Unknown date | amendment_record | undated_baseline | SAMDT 6139 —  | event 64acb3e91353
-- Unknown date | amendment_record | undated_baseline | SAMDT 5884 —  | event 64c640a23ae7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6508 —  | event 64fe9d23000a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6538 —  | event 65157bb63188
-- Unknown date | amendment_record | undated_baseline | SAMDT 6402 —  | event 65ad77869528
-- Unknown date | amendment_record | undated_baseline | SAMDT 6026 —  | event 65f2a24b502b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5866 —  | event 6621fdcc848a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6487 —  | event 663792a51259
-- Unknown date | amendment_record | undated_baseline | SAMDT 6307 —  | event 664512acd805
-- Unknown date | amendment_record | undated_baseline | SAMDT 6499 —  | event 66d55f760930
-- Unknown date | amendment_record | undated_baseline | SAMDT 5834 —  | event 66e40865de2b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6045 —  | event 66f9db89a590
-- Unknown date | amendment_record | undated_baseline | SAMDT 6214 —  | event 6764f0f23f49
-- Unknown date | amendment_record | undated_baseline | SAMDT 6303 —  | event 6787b28d7921
-- Unknown date | amendment_record | undated_baseline | SAMDT 5822 —  | event 678c5886d136
-- Unknown date | amendment_record | undated_baseline | SAMDT 6029 —  | event 67aa728106d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6098 —  | event 67caa5399ee6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6668 —  | event 67ce73aaaef0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6355 —  | event 67d132037205
-- Unknown date | amendment_record | undated_baseline | SAMDT 6049 —  | event 682e3d07043a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6241 —  | event 690f3ddb2ed5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6273 —  | event 69514370dad8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6322 —  | event 699119665f64
-- Unknown date | amendment_record | undated_baseline | SAMDT 6079 —  | event 6997a3b8cf63
-- Unknown date | amendment_record | undated_baseline | SAMDT 6304 —  | event 6a3cc8de1eb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6275 —  | event 6a3d924558a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6115 —  | event 6a486de36e8d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6611 —  | event 6a6aa3065e72
-- Unknown date | amendment_record | undated_baseline | SAMDT 6310 —  | event 6a76523532b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6624 —  | event 6a87e991dacb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6147 —  | event 6ad57c2265ed
-- Unknown date | amendment_record | undated_baseline | SAMDT 6422 —  | event 6b487347ce6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6438 —  | event 6b83b1aa4c3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6545 —  | event 6b8e0080bd82
-- Unknown date | amendment_record | undated_baseline | SAMDT 6622 —  | event 6bc493471b9a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6599 —  | event 6bdd4dbb016a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6328 —  | event 6c39e8e36ed1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6037 —  | event 6c7a405bc747
-- Unknown date | amendment_record | undated_baseline | SAMDT 6630 —  | event 6d21246a3b54
-- Unknown date | amendment_record | undated_baseline | SAMDT 6366 —  | event 6da0cfffda76
-- Unknown date | amendment_record | undated_baseline | SAMDT 6108 —  | event 6dc193885acd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6083 —  | event 6e067117319c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6339 —  | event 6e390bfa0492
-- Unknown date | amendment_record | undated_baseline | SAMDT 6519 —  | event 6e60d3f62df3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6312 —  | event 6e7121323c72
-- Unknown date | amendment_record | undated_baseline | SAMDT 6284 —  | event 6ef61699fbbe
-- Unknown date | amendment_record | undated_baseline | SAMDT 5857 —  | event 6f620ed6a77b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6188 —  | event 700b64e3ef1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6479 —  | event 7141c6f142e0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6047 —  | event 722bb80b3194
-- Unknown date | amendment_record | undated_baseline | SAMDT 6246 —  | event 731dd120a00e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5850 —  | event 7371ea62d831
-- Unknown date | amendment_record | undated_baseline | SAMDT 6595 —  | event 7380fbc4aa31
-- Unknown date | amendment_record | undated_baseline | SAMDT 6380 —  | event 738e9b032828
-- Unknown date | amendment_record | undated_baseline | SAMDT 6030 —  | event 73dc332cac96
-- Unknown date | amendment_record | undated_baseline | SAMDT 6153 —  | event 745b716290e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6620 —  | event 74f0e905fa76
-- Unknown date | amendment_record | undated_baseline | SAMDT 6264 —  | event 752b2766f2dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6106 —  | event 755b69435dc4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6491 —  | event 75608e8993d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6032 —  | event 75c7ac72293a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6498 —  | event 75f19a91248c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6070 —  | event 765b829641e3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5973 —  | event 76673d13d5ac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6389 —  | event 76826b6d2ecd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6177 —  | event 76d23afd1359
-- Unknown date | amendment_record | undated_baseline | SAMDT 6509 —  | event 76fb6280d876
-- Unknown date | amendment_record | undated_baseline | SAMDT 6116 —  | event 76fd78bc5cad
-- Unknown date | amendment_record | undated_baseline | SAMDT 6118 —  | event 76fe90c9ecc8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6230 —  | event 7710d02f3f8d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6393 —  | event 77ab5793f6c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6416 —  | event 782aadf1ed8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5939 —  | event 78f3b9474954
-- Unknown date | amendment_record | undated_baseline | SAMDT 6619 —  | event 791ccecdff0e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6287 —  | event 7961fc314d2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5934 —  | event 79db27e2d72a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6444 —  | event 79e769997535
-- Unknown date | amendment_record | undated_baseline | SAMDT 6450 —  | event 7a0af6299b5a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6489 —  | event 7b220c299a87
-- Unknown date | amendment_record | undated_baseline | SAMDT 6294 —  | event 7bd7edbaaf36
-- Unknown date | amendment_record | undated_baseline | SAMDT 6431 —  | event 7c1e236127a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6042 —  | event 7c2bcfa037c8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6488 —  | event 7c334c1e9afa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6465 —  | event 7c4db25f3f15
-- Unknown date | amendment_record | undated_baseline | SAMDT 5829 —  | event 7cdd9d0b3c63
-- Unknown date | amendment_record | undated_baseline | SAMDT 6686 —  | event 7e1d9f64e364
-- Unknown date | amendment_record | undated_baseline | SAMDT 6190 —  | event 7e944d28a96d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5878 —  | event 7f2eab72ce38
-- Unknown date | amendment_record | undated_baseline | SAMDT 6629 —  | event 7f6ab8e7a154
-- Unknown date | amendment_record | undated_baseline | SAMDT 6407 —  | event 7fc1354e90b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6561 —  | event 80af2dd36ef7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6432 —  | event 80b7959e6d76
-- Unknown date | amendment_record | undated_baseline | SAMDT 6117 —  | event 80c72df1fe93
-- Unknown date | amendment_record | undated_baseline | SAMDT 6319 —  | event 80ca226c723f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6470 —  | event 80f5f5240bb6
-- Unknown date | amendment_record | undated_baseline | SAMDT 5856 —  | event 8103d23ad7c5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6467 —  | event 810412b3e191
-- Unknown date | amendment_record | undated_baseline | SAMDT 6215 —  | event 819af76c95ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 5868 —  | event 81f20e9a9348
-- Unknown date | amendment_record | undated_baseline | SAMDT 5915 —  | event 81fa0facbb37
-- Unknown date | amendment_record | undated_baseline | SAMDT 6598 —  | event 822d4fcc9f40
-- Unknown date | amendment_record | undated_baseline | SAMDT 6236 —  | event 823b6b6aed48
-- Unknown date | amendment_record | undated_baseline | SAMDT 6064 —  | event 82433d07925d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6062 —  | event 825bab047219
-- Unknown date | amendment_record | undated_baseline | SAMDT 6404 —  | event 826a6802de85
-- Unknown date | amendment_record | undated_baseline | SAMDT 6210 —  | event 82b33d9562d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6277 —  | event 8331cf3c6b9f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6453 —  | event 836a64563b98
-- Unknown date | amendment_record | undated_baseline | SAMDT 5918 —  | event 83f1370e318e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6602 —  | event 83f58f264928
-- Unknown date | amendment_record | undated_baseline | SAMDT 6084 —  | event 8418c7a845ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6179 —  | event 842fc2c158c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6400 —  | event 84c0f2d9e964
-- Unknown date | amendment_record | undated_baseline | SAMDT 6415 —  | event 8532b608154a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5958 —  | event 859079973f50
-- Unknown date | amendment_record | undated_baseline | SAMDT 5942 —  | event 85c4fb0110db
-- Unknown date | amendment_record | undated_baseline | SAMDT 6097 —  | event 86056d6b3ee8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6031 —  | event 866e35fc1344
-- Unknown date | amendment_record | undated_baseline | SAMDT 5845 —  | event 867a2cecd3b6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6295 —  | event 86aa8802cf89
-- Unknown date | amendment_record | undated_baseline | SAMDT 6517 —  | event 88789f76071e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6548 —  | event 88c4ee4f023f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5923 —  | event 88d0e0b0f496
-- Unknown date | amendment_record | undated_baseline | SAMDT 5873 —  | event 88d758350683
-- Unknown date | amendment_record | undated_baseline | SAMDT 6222 —  | event 88d8bd17c78b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6565 —  | event 88d9fd8b9423
-- Unknown date | amendment_record | undated_baseline | SAMDT 6201 —  | event 8abb8a10df08
-- Unknown date | amendment_record | undated_baseline | SAMDT 5972 —  | event 8acc5a16d4c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6345 —  | event 8b6263c46c4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6540 —  | event 8b7ff4ba986f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6564 —  | event 8bbfe19a55dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6678 —  | event 8c17fb5eeead
-- Unknown date | amendment_record | undated_baseline | SAMDT 5970 —  | event 8d09ae8f1173
-- Unknown date | amendment_record | undated_baseline | SAMDT 5870 —  | event 8d8bda6a2b80
-- Unknown date | amendment_record | undated_baseline | SAMDT 6175 —  | event 8e22a8048a10
-- Unknown date | amendment_record | undated_baseline | SAMDT 6126 —  | event 8e9d09264409
-- Unknown date | amendment_record | undated_baseline | SAMDT 6743 —  | event 8ee693aebe18
-- Unknown date | amendment_record | undated_baseline | SAMDT 6207 —  | event 8f2c047bebb0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6035 —  | event 8f7074cc6f57
-- Unknown date | amendment_record | undated_baseline | SAMDT 6141 —  | event 8f909d39b93f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5900 —  | event 8f90b2894145
-- Unknown date | amendment_record | undated_baseline | SAMDT 5955 —  | event 8feb60df0dba
-- Unknown date | amendment_record | undated_baseline | SAMDT 6547 —  | event 905f791855cb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6248 —  | event 90628c7bb0e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5893 —  | event 90d41a6cc42d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6370 —  | event 9168fbe79d63
-- Unknown date | amendment_record | undated_baseline | SAMDT 6430 —  | event 918a3364fd65
-- Unknown date | amendment_record | undated_baseline | SAMDT 5909 —  | event 9221372925ae
-- Unknown date | amendment_record | undated_baseline | SAMDT 6524 —  | event 92796c93d601
-- Unknown date | amendment_record | undated_baseline | SAMDT 6648 —  | event 929895fdc30b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6484 —  | event 92f5ec111631
-- Unknown date | amendment_record | undated_baseline | SAMDT 6481 —  | event 92f7605e0e9d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6502 —  | event 93416fccffef
-- Unknown date | amendment_record | undated_baseline | SAMDT 5906 —  | event 94a661a95736
-- Unknown date | amendment_record | undated_baseline | SAMDT 6443 —  | event 94a75c8a1171
-- Unknown date | amendment_record | undated_baseline | SAMDT 6525 —  | event 94b6b2f8c9b1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6320 —  | event 94db07753151
-- Unknown date | amendment_record | undated_baseline | SAMDT 6111 —  | event 9582d3747456
-- Unknown date | amendment_record | undated_baseline | SAMDT 5914 —  | event 95b05b093553
-- Unknown date | amendment_record | undated_baseline | SAMDT 6313 —  | event 95d227c4c6e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6475 —  | event 960b837cf6fe
-- Unknown date | amendment_record | undated_baseline | SAMDT 6549 —  | event 96314965adde
-- Unknown date | amendment_record | undated_baseline | SAMDT 6440 —  | event 9676acea878e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6131 —  | event 968317e45541
-- Unknown date | amendment_record | undated_baseline | SAMDT 6272 —  | event 96a4ff07ce77
-- Unknown date | amendment_record | undated_baseline | SAMDT 5990 —  | event 976c03c147c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6604 —  | event 97ac9ea8a840
-- Unknown date | amendment_record | undated_baseline | SAMDT 5943 —  | event 97fd473434ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6258 —  | event 98622d2dba4d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6203 —  | event 988d101395ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6693 —  | event 98cc188027d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6597 —  | event 98d8fdc623d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5949 —  | event 98e245783092
-- Unknown date | amendment_record | undated_baseline | SAMDT 5945 —  | event 99081243b556
-- Unknown date | amendment_record | undated_baseline | SAMDT 6590 —  | event 990a463130d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6676 —  | event 99b18e4b9b51
-- Unknown date | amendment_record | undated_baseline | SAMDT 6681 —  | event 99cba617e657
-- Unknown date | amendment_record | undated_baseline | SAMDT 6165 —  | event 9a356e7b5364
-- Unknown date | amendment_record | undated_baseline | SAMDT 6472 —  | event 9acb8e9827ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 5843 —  | event 9b41bfa2c719
-- Unknown date | amendment_record | undated_baseline | SAMDT 6553 —  | event 9b4ab26ea54c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6076 —  | event 9ba5df11b8f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6356 —  | event 9bbe8eb97ff7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6271 —  | event 9bde9487927d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6167 —  | event 9c052312c92b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5940 —  | event 9c369c9a2551
-- Unknown date | amendment_record | undated_baseline | SAMDT 6134 —  | event 9c6dc657d040
-- Unknown date | amendment_record | undated_baseline | SAMDT 6687 —  | event 9d5784bf3098
-- Unknown date | amendment_record | undated_baseline | SAMDT 6536 —  | event 9d592f96919d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5877 —  | event 9d614e294480
-- Unknown date | amendment_record | undated_baseline | SAMDT 6072 —  | event 9d910f168329
-- Unknown date | amendment_record | undated_baseline | SAMDT 6398 —  | event 9dc5d1f04417
-- Unknown date | amendment_record | undated_baseline | SAMDT 6669 —  | event 9e55f92b1abe
-- Unknown date | amendment_record | undated_baseline | SAMDT 6634 —  | event 9f0639757859
-- Unknown date | amendment_record | undated_baseline | SAMDT 6442 —  | event 9f35b8faf971
-- Unknown date | amendment_record | undated_baseline | SAMDT 6477 —  | event 9f8a29dc6503
-- Unknown date | amendment_record | undated_baseline | SAMDT 5926 —  | event 9f8e4c015ad9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6374 —  | event a03f22f720f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6237 —  | event a05df605b017
-- Unknown date | amendment_record | undated_baseline | SAMDT 6000 —  | event a065efae9958
-- Unknown date | amendment_record | undated_baseline | SAMDT 6121 —  | event a1849dd7195d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6091 —  | event a1ad7bcbd784
-- Unknown date | amendment_record | undated_baseline | SAMDT 6601 —  | event a1ea9c7cd4d8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6278 —  | event a26111a01d12
-- Unknown date | amendment_record | undated_baseline | SAMDT 6015 —  | event a2bfb092da93
-- Unknown date | amendment_record | undated_baseline | SAMDT 6168 —  | event a2c0a66b3d71
-- Unknown date | amendment_record | undated_baseline | SAMDT 6069 —  | event a323dab3ece9
-- Unknown date | amendment_record | undated_baseline | SAMDT 5999 —  | event a33be80a71c1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6136 —  | event a3449713a833
-- Unknown date | amendment_record | undated_baseline | SAMDT 6063 —  | event a371b220ac23
-- Unknown date | amendment_record | undated_baseline | SAMDT 6002 —  | event a391c244ec16
-- Unknown date | amendment_record | undated_baseline | SAMDT 6059 —  | event a40c1bb05189
-- Unknown date | amendment_record | undated_baseline | SAMDT 6412 —  | event a46ec6fe125c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6425 —  | event a5074a740741
-- Unknown date | amendment_record | undated_baseline | SAMDT 6685 —  | event a508f17f72be
-- Unknown date | amendment_record | undated_baseline | SAMDT 5869 —  | event a53ed556211f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5901 —  | event a59c44a5dbac
-- Unknown date | amendment_record | undated_baseline | SAMDT 6409 —  | event a5e6b91b6b7c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6363 —  | event a619be9ee95f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5932 —  | event a6a13ab975f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6333 —  | event a6aca491fa2e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6441 —  | event a773ecdfb2e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6606 —  | event a7789d9459b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6463 —  | event a7883a498bf3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6025 —  | event a78b107affd1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6452 —  | event a7b7ba552167
-- Unknown date | amendment_record | undated_baseline | SAMDT 6417 —  | event a7db1a00f185
-- Unknown date | amendment_record | undated_baseline | SAMDT 6331 —  | event a81884fc6336
-- Unknown date | amendment_record | undated_baseline | SAMDT 6504 —  | event a8575909c77e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6501 —  | event a8892056c23b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6291 —  | event a91823c8e220
-- Unknown date | amendment_record | undated_baseline | SAMDT 6301 —  | event a933e4b85bcd
-- Unknown date | amendment_record | undated_baseline | SAMDT 5859 —  | event a9a7afedade0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6633 —  | event a9dc4e5c12e5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6044 —  | event aa60a539b9f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6449 —  | event aa81818c4684
-- Unknown date | amendment_record | undated_baseline | SAMDT 6666 —  | event aaa8086a5066
-- Unknown date | amendment_record | undated_baseline | SAMDT 6068 —  | event aaea9f5cded3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6691 —  | event abc125fc8dd8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6645 —  | event ac3e11f07b3a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6296 —  | event ad12a4ea02f6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6103 —  | event add990da08c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6150 —  | event ae07bfa55bbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6285 —  | event ae2e5108131a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6478 —  | event ae73f18a4e64
-- Unknown date | amendment_record | undated_baseline | SAMDT 6034 —  | event aeb6a46c9366
-- Unknown date | amendment_record | undated_baseline | SAMDT 6352 —  | event aedbe06683f0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6008 —  | event af863546a384
-- Unknown date | amendment_record | undated_baseline | SAMDT 6605 —  | event af8a5311663f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5904 —  | event b092d086975a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6550 —  | event b0b1104babfe
-- Unknown date | amendment_record | undated_baseline | SAMDT 6401 —  | event b0c71574a26e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6337 —  | event b13c845bd664
-- Unknown date | amendment_record | undated_baseline | SAMDT 6692 —  | event b1a423df81f1
-- Unknown date | amendment_record | undated_baseline | SAMDT 5852 —  | event b1f9a2665f91
-- Unknown date | amendment_record | undated_baseline | SAMDT 6454 —  | event b203875f4c11
-- Unknown date | amendment_record | undated_baseline | SAMDT 5959 —  | event b22f5f47f646
-- Unknown date | amendment_record | undated_baseline | SAMDT 6459 —  | event b28405f99adc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6038 —  | event b318d0e0f714
-- Unknown date | amendment_record | undated_baseline | SAMDT 6613 —  | event b354261295e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6326 —  | event b358ee5f7c3f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5875 —  | event b3682eb96391
-- Unknown date | amendment_record | undated_baseline | SAMDT 6314 —  | event b377375c5fa9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6067 —  | event b3aedc8bb251
-- Unknown date | amendment_record | undated_baseline | SAMDT 6469 —  | event b3c72570ac36
-- Unknown date | amendment_record | undated_baseline | SAMDT 6053 —  | event b3dd9ac4e86e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6156 —  | event b411604ca97b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6610 —  | event b418aa88d38f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6341 —  | event b441b60f3d6f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6663 —  | event b487587f5ce0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6387 —  | event b4b9df099cda
-- Unknown date | amendment_record | undated_baseline | SAMDT 5899 —  | event b4cb71df2434
-- Unknown date | amendment_record | undated_baseline | SAMDT 5888 —  | event b5542f990130
-- Unknown date | amendment_record | undated_baseline | SAMDT 6572 —  | event b5605bd1ba97
-- Unknown date | amendment_record | undated_baseline | SAMDT 5967 —  | event b57ae95ade69
-- Unknown date | amendment_record | undated_baseline | SAMDT 6051 —  | event b58adc6fb54d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6269 —  | event b742c0259804
-- Unknown date | amendment_record | undated_baseline | SAMDT 6172 —  | event b77672e5c03d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5991 —  | event b7793131d21b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5974 —  | event b79117bf725b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6298 —  | event b795acefe16d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6151 —  | event b7edcc56d7e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6010 —  | event b814e173045f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6122 —  | event b8a849af5809
-- Unknown date | amendment_record | undated_baseline | SAMDT 5864 —  | event b93f554863bf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6658 —  | event b987d09abc6c
-- Unknown date | amendment_record | undated_baseline | SAMDT 5924 —  | event b995cded1244
-- Unknown date | amendment_record | undated_baseline | SAMDT 5835 —  | event ba0997777b83
-- Unknown date | amendment_record | undated_baseline | SAMDT 6127 —  | event ba13b391be95
-- Unknown date | amendment_record | undated_baseline | SAMDT 6288 —  | event ba4513481099
-- Unknown date | amendment_record | undated_baseline | SAMDT 6512 —  | event baf7b5e8c088
-- Unknown date | amendment_record | undated_baseline | SAMDT 5913 —  | event baf88fb35694
-- Unknown date | amendment_record | undated_baseline | SAMDT 5993 —  | event bb43115cde65
-- Unknown date | amendment_record | undated_baseline | SAMDT 5982 —  | event bb4a40a576a7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6012 —  | event bbb58347aa62
-- Unknown date | amendment_record | undated_baseline | SAMDT 6672 —  | event bbcad42287af
-- Unknown date | amendment_record | undated_baseline | SAMDT 6183 —  | event bcd096d91507
-- Unknown date | amendment_record | undated_baseline | SAMDT 6080 —  | event bce833f026d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6376 —  | event bced03d21c32
-- Unknown date | amendment_record | undated_baseline | SAMDT 6652 —  | event bd40c9282a84
-- Unknown date | amendment_record | undated_baseline | SAMDT 6426 —  | event bdb6c7c86d67
-- Unknown date | amendment_record | undated_baseline | SAMDT 5907 —  | event be14cd77e3fc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6342 —  | event be530f94a5ad
-- Unknown date | amendment_record | undated_baseline | SAMDT 6677 —  | event be96fce85614
-- Unknown date | amendment_record | undated_baseline | SAMDT 6516 —  | event beaf7672516f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6170 —  | event beb2b325ec8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6163 —  | event bf2107649926
-- Unknown date | amendment_record | undated_baseline | SAMDT 6507 —  | event bf22c6f56864
-- Unknown date | amendment_record | undated_baseline | SAMDT 6159 —  | event bf8f3e5061c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6684 —  | event c01e84e27971
-- Unknown date | amendment_record | undated_baseline | SAMDT 6682 —  | event c0f09eb74cb4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6708 —  | event c157d902cf4f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6591 —  | event c1ac700c054d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6309 —  | event c1b01958aa06
-- Unknown date | amendment_record | undated_baseline | SAMDT 6199 —  | event c1de526224b8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5867 —  | event c23b8c99daf8
-- Unknown date | amendment_record | undated_baseline | SAMDT 5905 —  | event c2545b21bfd6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6660 —  | event c27389fbdbcf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6435 —  | event c2e946324481
-- Unknown date | amendment_record | undated_baseline | SAMDT 6642 —  | event c447c139e2fc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6530 —  | event c4b6e0e397c8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6286 —  | event c4ba1496ae53
-- Unknown date | amendment_record | undated_baseline | SAMDT 6195 —  | event c4c1307848d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6082 —  | event c594109460fc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5910 —  | event c5949849eea5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6638 —  | event c5f69d2b5bae
-- Unknown date | amendment_record | undated_baseline | SAMDT 6211 —  | event c65b0707757e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6532 —  | event c6825528f885
-- Unknown date | amendment_record | undated_baseline | SAMDT 6570 —  | event c698ef416d5a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6408 —  | event c7958bc20622
-- Unknown date | amendment_record | undated_baseline | SAMDT 5912 —  | event c7e9af617fcf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6259 —  | event c88b368b86c8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6187 —  | event c8bf49744a1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6114 —  | event c8c18723a416
-- Unknown date | amendment_record | undated_baseline | SAMDT 6626 —  | event c8cc64fa8ca8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6521 —  | event c946d1e1242f
-- Unknown date | amendment_record | undated_baseline | SAMDT 5985 —  | event c97f4227bd0f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6205 —  | event c995dc0f6dc7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6013 —  | event ca0a76ccdd97
-- Unknown date | amendment_record | undated_baseline | SAMDT 5828 —  | event ca12108f728d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6354 —  | event cab110d7dd4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6653 —  | event cbc1125cec70
-- Unknown date | amendment_record | undated_baseline | SAMDT 6596 —  | event cbfa38a87659
-- Unknown date | amendment_record | undated_baseline | SAMDT 6227 —  | event cc6478ebf7e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6457 —  | event cc6e7e70931c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6340 —  | event ccc80292b95c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6359 —  | event ccf303780a23
-- Unknown date | amendment_record | undated_baseline | SAMDT 6268 —  | event cd2ace6fb1ee
-- Unknown date | amendment_record | undated_baseline | SAMDT 6014 —  | event cd537a2d54b1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6482 —  | event ce59f9438bfa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6698 —  | event cf35d0e56854
-- Unknown date | amendment_record | undated_baseline | SAMDT 5962 —  | event cf602c252907
-- Unknown date | amendment_record | undated_baseline | SAMDT 5956 —  | event cf780f5d106c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6128 —  | event cfcfd2e5826a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6413 —  | event d01c2bf2518c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6586 —  | event d01cf67e43b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6383 —  | event d094ebf10876
-- Unknown date | amendment_record | undated_baseline | SAMDT 5961 —  | event d103f6afcfa7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6486 —  | event d114434e1f56
-- Unknown date | amendment_record | undated_baseline | SAMDT 6125 —  | event d1de78041109
-- Unknown date | amendment_record | undated_baseline | SAMDT 5885 —  | event d1edcd973b69
-- Unknown date | amendment_record | undated_baseline | SAMDT 6513 —  | event d23593c86597
-- Unknown date | amendment_record | undated_baseline | SAMDT 6245 —  | event d23d02be5b3b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6593 —  | event d2ec2dea3b87
-- Unknown date | amendment_record | undated_baseline | SAMDT 5886 —  | event d3418a0a8d19
-- Unknown date | amendment_record | undated_baseline | SAMDT 6414 —  | event d42926b522d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 6688 —  | event d43f5f472cd9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6746 —  | event d4cb8c19243b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5968 —  | event d4cdbd1ff595
-- Unknown date | amendment_record | undated_baseline | SAMDT 6476 —  | event d5630857948a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6552 —  | event d58573777681
-- Unknown date | amendment_record | undated_baseline | SAMDT 6281 —  | event d5b31daae892
-- Unknown date | amendment_record | undated_baseline | SAMDT 6557 —  | event d60ee0c2e5d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6092 —  | event d6f46c65f824
-- Unknown date | amendment_record | undated_baseline | SAMDT 6102 —  | event d71cb5d19b1c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6244 —  | event d71ccf0fc4fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 6462 —  | event d7db7aa56548
-- Unknown date | amendment_record | undated_baseline | SAMDT 6639 —  | event d81cc7c987ef
-- Unknown date | amendment_record | undated_baseline | SAMDT 6575 —  | event d8bf55915292
-- Unknown date | amendment_record | undated_baseline | SAMDT 6424 —  | event d9241920dbfd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6173 —  | event d986132ab12d
-- Unknown date | amendment_record | undated_baseline | SAMDT 5983 —  | event d9b575d2961b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6005 —  | event d9d6d4625bcc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6451 —  | event d9df1c482c41
-- Unknown date | amendment_record | undated_baseline | SAMDT 6267 —  | event da1aca62868b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6161 —  | event da265cab101a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6270 —  | event da358220ea47
-- Unknown date | amendment_record | undated_baseline | SAMDT 6280 —  | event da41d424d513
-- Unknown date | amendment_record | undated_baseline | SAMDT 6061 —  | event da6edc31eb74
-- Unknown date | amendment_record | undated_baseline | SAMDT 6625 —  | event daa37c7e2fbf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6636 —  | event dae63bc4fa4c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6460 —  | event db3399cb6d02
-- Unknown date | amendment_record | undated_baseline | SAMDT 6673 —  | event db4bbbc3bb8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6316 —  | event db514da0d6d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6439 —  | event db82da5aac78
-- Unknown date | amendment_record | undated_baseline | SAMDT 5844 —  | event db984d58aeaf
-- Unknown date | amendment_record | undated_baseline | SAMDT 6390 —  | event dc73abd1beea
-- Unknown date | amendment_record | undated_baseline | SAMDT 6585 —  | event dc78e546aee7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6510 —  | event dc945c16bd47
-- Unknown date | amendment_record | undated_baseline | SAMDT 6458 —  | event dc9925dcde29
-- Unknown date | amendment_record | undated_baseline | SAMDT 6217 —  | event dcb3769f2106
-- Unknown date | amendment_record | undated_baseline | SAMDT 6189 —  | event dcb47268560a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6385 —  | event dcc2d966e617
-- Unknown date | amendment_record | undated_baseline | SAMDT 6149 —  | event dd38141868a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6017 —  | event ddd5bb3e3178
-- Unknown date | amendment_record | undated_baseline | SAMDT 6239 —  | event dde35552454a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5950 —  | event ddfb16689840
-- Unknown date | amendment_record | undated_baseline | SAMDT 6410 —  | event de05d5f43932
-- Unknown date | amendment_record | undated_baseline | SAMDT 6503 —  | event de3f21ee95db
-- Unknown date | amendment_record | undated_baseline | SAMDT 5846 —  | event deb08c998ec3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6255 —  | event deb874ff23d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6644 —  | event dfd4cd502fab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6428 —  | event e01e1c618df7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6110 —  | event e0892f81dcad
-- Unknown date | amendment_record | undated_baseline | SAMDT 6353 —  | event e15c1381e94a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6373 —  | event e1a1587c2420
-- Unknown date | amendment_record | undated_baseline | SAMDT 5841 —  | event e1bbfc7a8d6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6252 —  | event e21ee113b853
-- Unknown date | amendment_record | undated_baseline | SAMDT 6254 —  | event e236204e0294
-- Unknown date | amendment_record | undated_baseline | SAMDT 6616 —  | event e27e100015ad
-- Unknown date | amendment_record | undated_baseline | SAMDT 6615 —  | event e3350594c3b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6318 —  | event e398eb707016
-- Unknown date | amendment_record | undated_baseline | SAMDT 6302 —  | event e3d0c8d20410
-- Unknown date | amendment_record | undated_baseline | SAMDT 6506 —  | event e3f890140462
-- Unknown date | amendment_record | undated_baseline | SAMDT 6526 —  | event e42b464f7dec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6842 —  | event e4c65f08713c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6418 —  | event e4d66947f833
-- Unknown date | amendment_record | undated_baseline | SAMDT 5851 —  | event e4e12bb4119f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6607 —  | event e508b6bec4a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6194 —  | event e51ab34c53ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 6700 —  | event e541bacf3ec6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6612 —  | event e5619d988b26
-- Unknown date | amendment_record | undated_baseline | SAMDT 6071 —  | event e5ca0b6ed643
-- Unknown date | amendment_record | undated_baseline | SAMDT 6617 —  | event e641c6932cff
-- Unknown date | amendment_record | undated_baseline | SAMDT 6671 —  | event e6517e02f226
-- Unknown date | amendment_record | undated_baseline | SAMDT 6011 —  | event e656016e4138
-- Unknown date | amendment_record | undated_baseline | SAMDT 6433 —  | event e67a17faed4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6249 —  | event e6971029f226
-- Unknown date | amendment_record | undated_baseline | SAMDT 6665 —  | event e6d57e0d8f4a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6265 —  | event e76b73e560a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6052 —  | event e78393929e8e
-- Unknown date | amendment_record | undated_baseline | SAMDT 5860 —  | event e7aa4522996e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6361 —  | event e7e2756776bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 5892 —  | event e7ffe039eff1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6260 —  | event e8c17d8d5c55
-- Unknown date | amendment_record | undated_baseline | SAMDT 6411 —  | event e8efd6b1dd8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6551 —  | event e95d248e28ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6240 —  | event e969f2b8ebe3
-- Unknown date | amendment_record | undated_baseline | SAMDT 5925 —  | event e9cb506667aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 5887 —  | event e9ffa11335af
-- Unknown date | amendment_record | undated_baseline | SAMDT 5998 —  | event eac4c0cf3112
-- Unknown date | amendment_record | undated_baseline | SAMDT 6293 —  | event eb104553ec52
-- Unknown date | amendment_record | undated_baseline | SAMDT 6022 —  | event eb6e502434bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 6346 —  | event eb8cc8d1ffd8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6464 —  | event eb9fe3241f4d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6371 —  | event ebd69e80fa64
-- Unknown date | amendment_record | undated_baseline | SAMDT 6587 —  | event ebe9bb388bf5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6305 —  | event ec5f71ee8139
-- Unknown date | amendment_record | undated_baseline | SAMDT 5872 —  | event ec72d11502e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6198 —  | event ece6e9539557
-- Unknown date | amendment_record | undated_baseline | SAMDT 6643 —  | event ed4559c12c8f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6468 —  | event ed5c96023a17
-- Unknown date | amendment_record | undated_baseline | SAMDT 6628 —  | event eded9161a826
-- Unknown date | amendment_record | undated_baseline | SAMDT 6473 —  | event edeebb9c0532
-- Unknown date | amendment_record | undated_baseline | SAMDT 6202 —  | event ee2596bde6e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 5994 —  | event ee4bb2beb8f7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6004 —  | event ee684846c10e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6233 —  | event ee78250a0a85
-- Unknown date | amendment_record | undated_baseline | SAMDT 6290 —  | event eea02ad3f046
-- Unknown date | amendment_record | undated_baseline | SAMDT 6164 —  | event ef187afae30d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6683 —  | event ef1bdf43f03c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6474 —  | event ef6169bb8d25
-- Unknown date | amendment_record | undated_baseline | SAMDT 6197 —  | event ef9c6127d53b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6174 —  | event efb2a1390bb6
-- Unknown date | amendment_record | undated_baseline | SAMDT 6578 —  | event f06d6a15ade3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6589 —  | event f0d46cf38799
-- Unknown date | amendment_record | undated_baseline | SAMDT 5965 —  | event f0f8508a07a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6329 —  | event f171df69772f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6670 —  | event f18f51e464f1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6123 —  | event f1ba53ced15b
-- Unknown date | amendment_record | undated_baseline | SAMDT 5898 —  | event f2b5cbc28144
-- Unknown date | amendment_record | undated_baseline | SAMDT 6358 —  | event f2cafc77200b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6656 —  | event f2fa1e6975a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6841 —  | event f32b9e04b3cd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6073 —  | event f341ead6b83b
-- Unknown date | amendment_record | undated_baseline | SAMDT 6324 —  | event f3449f3a38ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 6074 —  | event f38b240738f4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6145 —  | event f38e7f7d85b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6007 —  | event f3a09764cd95
-- Unknown date | amendment_record | undated_baseline | SAMDT 6144 —  | event f3cb26d2713c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6792 —  | event f410dc64f8ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 6500 —  | event f48d08f08b3a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6523 —  | event f4a3d0782b2a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5966 —  | event f4ea2df069f8
-- Unknown date | amendment_record | undated_baseline | SAMDT 6466 —  | event f531999c1132
-- Unknown date | amendment_record | undated_baseline | SAMDT 6003 —  | event f53b1c015b77
-- Unknown date | amendment_record | undated_baseline | SAMDT 6050 —  | event f53f84d80185
-- Unknown date | amendment_record | undated_baseline | SAMDT 5963 —  | event f5582c3c536a
-- Unknown date | amendment_record | undated_baseline | SAMDT 5865 —  | event f558bf9c91ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 6253 —  | event f56adb6fe186
-- Unknown date | amendment_record | undated_baseline | SAMDT 6662 —  | event f59f0c523d0f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6086 —  | event f5de937c7e29
-- Unknown date | amendment_record | undated_baseline | SAMDT 6577 —  | event f5ed035143e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 6680 —  | event f5ff935c849f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6142 —  | event f6ae81122958
-- Unknown date | amendment_record | undated_baseline | SAMDT 6279 —  | event f6c8987e1499
-- Unknown date | amendment_record | undated_baseline | SAMDT 6206 —  | event f6f7ed3983d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 6695 —  | event f701534a46a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 6169 —  | event f810c0fc18ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 5876 —  | event f863572479cd
-- Unknown date | amendment_record | undated_baseline | SAMDT 6581 —  | event f8adc09f0357
-- Unknown date | amendment_record | undated_baseline | SAMDT 6445 —  | event f8e180fe6543
-- Unknown date | amendment_record | undated_baseline | SAMDT 6048 —  | event f8e72ddb698f
-- Unknown date | amendment_record | undated_baseline | SAMDT 6535 —  | event f8ed627ed0ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 6046 —  | event f906bac2083e
-- Unknown date | amendment_record | undated_baseline | SAMDT 6143 —  | event f92bcc896891
-- Unknown date | amendment_record | undated_baseline | SAMDT 6166 —  | event f942f17a483d
-- Unknown date | amendment_record | undated_baseline | SAMDT 6109 —  | event f9466632f3d5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6024 —  | event f960e6c5ddcb
-- Unknown date | amendment_record | undated_baseline | SAMDT 5833 —  | event fa7625a1af15
-- Unknown date | amendment_record | undated_baseline | SAMDT 6791 —  | event fb5415cdc9c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 6573 —  | event fb755020c322
-- Unknown date | amendment_record | undated_baseline | SAMDT 6107 —  | event fc1c26ff03b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 6058 —  | event fc787cba5e7c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6347 —  | event fc7b8a2ad2d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 6256 —  | event fc92c8a73c19
-- Unknown date | amendment_record | undated_baseline | SAMDT 5944 —  | event fca11a3d005c
-- Unknown date | amendment_record | undated_baseline | SAMDT 6200 —  | event fcfabfa0b08a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6554 —  | event fd2711eab1da
-- Unknown date | amendment_record | undated_baseline | SAMDT 6360 —  | event fdb5c162a768
-- Unknown date | amendment_record | undated_baseline | SAMDT 6054 —  | event fe1f8bd901e7
-- Unknown date | amendment_record | undated_baseline | SAMDT 6396 —  | event fead57da9bbb
-- Unknown date | amendment_record | undated_baseline | SAMDT 6420 —  | event ff8022c0b6c5
-- Unknown date | amendment_record | undated_baseline | SAMDT 5919 —  | event ff8adc15604a
-- Unknown date | amendment_record | undated_baseline | SAMDT 6423 —  | event ffc08a736d08
+- 2026-12-18 | action | recent_date | Measure laid before Senate by unanimous consent. | event 199f38534e7d
+- 2026-12-18 | action | recent_date | Passed Senate with an amendment by Unanimous Consent. | event 5d46c783171e
+- 2026-12-18 | action | recent_date | The committee substitute withdrawn by Unanimous Consent. | event 777ea2fbb14f
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate with an amendment by Unanimous Consent. | event 94e1c066e044
+- 2026-12-18 | amendment_record | recent_date | SAMDT 7143 — In the nature of a substitute. | event b473ee265053
 
 ### 119/s/4846 — TAAP Act
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4846
 Policy area: Water Resources Development
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
-Previous observed action: Unverified
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
 Official summary not available; consult text versions in JSON.
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 907e01402d96
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 37b0180841c1
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 7e862d068aec
 
 ### 119/s/5241 — A bill to designate the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the "John Madden Memorial Post Office".
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5241
 Policy area: Government Operations and Politics
-Current action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
-Previous observed action: Unverified
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
 CRS summary excerpt (action date 2026-08-04): This bill designates the facility of the United States Postal Service located at 200 1st Avenue Southeast in Austin, Minnesota, as the "John Madden Memorial Post Office".
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 7a997c4dbbe8
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 45a99fbb58a1
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 8572e0bf2831
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event cb29987a51b6
 
 ### 119/s/527 — Prescription Pricing for the People Act of 2025
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/527
 Policy area: Commerce
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 42.
-Previous observed action: Unverified
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 42.
 CRS summary excerpt (action date 2025-02-11): Prescription Pricing for the People Act of 20 25 This bill requires the Federal Trade Commission (FTC) to report about anticompetitive practices and other trends within the pharmaceutical supply chain that may impact the cost of prescription drugs. The report must address whether pharmacy benefit managers (PBMs) (1) reimburse pharmacies owned by the PBM at a higher price than other pharmacies, and (2) implement formulary designs to increase the market share of higher-cost prescription drugs or depress the market share of lower-cost prescription drugs. The FTC also must provide recommendations to increase transparency in the supply chain, prev…
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 523ce0845154
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 8677856972e9
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 9ea91580a72c
 
 ### 119/s/5416 — A bill to designate the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the "Detective Allan Reddins Post Office Building".
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5416
 Policy area: Government Operations and Politics
-Current action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
-Previous observed action: Unverified
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
 CRS summary excerpt (action date 2026-09-16): This bill designates the facility of the United States Postal Service located at 901 Lake Street in Oak Park, Illinois, as the "Detective Allan Reddins Post Office Building".
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 96e04aecec7f
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 4f3549dda388
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event 718c1c991a50
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event 976976f50742
 
 ### 119/s/5780 — A bill to designate the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the "Officer Blake A. Reynolds Post Office Building".
 Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5780
 Policy area: Government Operations and Politics
+Current action: Passed Senate without amendment by Unanimous Consent.
+Previous observed action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+CRS summary excerpt (action date 2026-11-19): This bill designates the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the "Officer Blake A. Reynolds Post Office Building".
+- 2026-12-18 | action | recent_date | Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent. | event 6a5dbc4ca438
+- 2026-12-18 | action | recent_date | Passed Senate without amendment by Unanimous Consent. | event 9907e9abdf7a
+- 2026-12-18 | action | recent_date | Passed Senate: Passed Senate without amendment by Unanimous Consent. | event c267ec324d09
+
+### 119/s/6063 — A bill to amend title 38, United States Code, to expand eligibility for care from the Department of Veterans Affairs to include members of the reserve components of the Armed Forces, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6063
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Veterans' Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Veterans' Affairs. | event c2abe28d1885
+- 2026-12-18 | introduction | recent_date | introduction | event d4654a69fa48
+- 2026-12-18 | action | recent_date | Introduced in Senate | event f4705e07598d
+
+### 119/s/6064 — A bill to amend title 38, United States Code, to expand entitlement of veterans to care from the Department of Veterans Affairs and to guarantee health care benefits for veterans enrolled in the patient enrollment system of the Department, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6064
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Veterans' Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 0c7168df7687
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Veterans' Affairs. | event d5851f4986d7
+- 2026-12-18 | introduction | recent_date | introduction | event f16df3943636
+
+### 119/s/6065 — A bill to require the Secretary of Health and Human Services, acting through the Assistant Secretary for Strategic Preparedness and Response, to use advance market commitments and offtake agreements to support biotechnology, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6065
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | event 5d6e1e336202
+- 2026-12-18 | introduction | recent_date | introduction | event 64d126c0ce5c
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 85564b242b9f
+
+### 119/s/6066 — A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6066
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Foreign Relations.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 729cf68fd027
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Foreign Relations. | event b68124bc4fb7
+- 2026-12-18 | action | recent_date | Introduced in Senate | event f748eb9f5f43
+
+### 119/s/6067 — A bill to ensure progress toward the fulfillment by the Federal Government of its trust and treaty obligations to Native Americans and Tribal governments, to ensure funding for programs for Native Americans and Tribal governments, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6067
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Indian Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 43e801ab6fd4
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 924352432ec7
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Indian Affairs. | event fcb28c290382
+
+### 119/s/6068 — A bill to provide for the standardization and consistent review of patient experience data in the process for approval of new drugs, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6068
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 05216e054113
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | event 0f6999bd6909
+- 2026-12-18 | introduction | recent_date | introduction | event 9e2553ff6b59
+
+### 119/s/6069 — A bill to ban stock trading for certain senior Government officials, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6069
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Finance.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 3e2eed6215cd
+- 2026-12-18 | introduction | recent_date | introduction | event ee0b9e7881f6
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Finance. | event fdc731dcb9cd
+
+### 119/s/6070 — A bill to amend title 28, United States Code, to limit terms of justices of the Supreme Court.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6070
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event af9fd57b03d4
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on the Judiciary. | event c75928bf6550
+- 2026-12-18 | introduction | recent_date | introduction | event e5d00ce37c4b
+
+### 119/s/6071 — A bill to amend the Consumer Product Safety Act to direct the Consumer Product Safety Commission to establish consumer product safety standards for firearm locks, safes, and other similar secure storage devices, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6071
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Commerce, Science, and Transportation. | event 271a35366bb2
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 788fe02f5d01
+- 2026-12-18 | introduction | recent_date | introduction | event c61ad7a48a67
+
+### 119/s/6072 — A bill to establish a competitive grant program to support out-of-school-time youth workforce readiness programs, providing employability skills development, career exploration, employment readiness training, mentoring, work-based learning, and workforce opportunities for eligible youth.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6072
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 308fac918daa
+- 2026-12-18 | introduction | recent_date | introduction | event 780a7479ab3b
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | event a2a3b6b05f8b
+
+### 119/s/6073 — A bill to award career pathways innovation grants to local educational agencies and consortia of local educational agencies, to provide technical assistance within the Office of Career, Technical, and Adult Education to administer the grants and support the local educational agencies with the preparation of grant applications and management of grant funds, to amend the Higher Education Act of 1965 to support community college and industry partnerships, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6073
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 0f8fd04bc445
+- 2026-12-18 | action | recent_date | Introduced in Senate | event a56cd3c18281
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | event ea4dd2ff5ae4
+
+### 119/s/6074 — A bill to provide grants to States, Indian Tribes, and Tribal organizations for activities to increase the availability of child care options and to support the child care workforce, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6074
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 9d108dbe2531
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Health, Education, Labor, and Pensions. | event c56cde9a1ba7
+- 2026-12-18 | introduction | recent_date | introduction | event e517c638e638
+
+### 119/s/6075 — A bill to reauthorize the Cybersecurity Act of 2015.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6075
+Policy area: Unverified
 Current action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-11-19): This bill designates the facility of the United States Postal Service located at 501 West Memorial Drive in Muncie, Indiana, as the "Officer Blake A. Reynolds Post Office Building".
-- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event 91fb7625b37b
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 2d5141b43c1b
+- 2026-12-18 | introduction | recent_date | introduction | event 8b162598feae
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Homeland Security and Governmental Affairs. | event e7403c4ced3a
 
-### 119/s/875 — FIRM Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/875
-Policy area: Finance and Financial Sector
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 32.
+### 119/s/6076 — A bill to authorize the multiyear procurement of the Joint Direct Attack Munition (JDAM).
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6076
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Armed Services.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation Management Act or the FIRM Act This bill prohibits the consideration of reputational risk by federal banking agencies when regulating, examining, or supervising a depository institution or credit union. The bill defines reputational risk as the potential for negative publicity or public attention to decrease confidence in the institution, lead to litigation, reduce revenues, or result in other adverse impacts to the institution. Agencies must report on the implementation of this bill.
-- Unknown date | amendment_record | undated_baseline | SAMDT 3930 —  | event 576df4823ac9
-- Unknown date | amendment_record | undated_baseline | SAMDT 3931 —  | event 761e2540b4c4
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 4f93f87447db
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Armed Services. | event 6748a77def6f
+- 2026-12-18 | introduction | recent_date | introduction | event d401bbd5f38f
+
+### 119/s/6077 — A bill to require the Secretary of Defense to increase the limitation on the combined sum of purchase orders for technical assistance for public participation in defense environmental restoration activities, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6077
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Armed Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 140aade6d31d
+- 2026-12-18 | introduction | recent_date | introduction | event 666baeeb495b
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Armed Services. | event d503e9b5c19c
+
+### 119/s/6078 — A bill to amend title 39, United States Code, to provide that the United States Postal Service may provide certain basic financial services, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6078
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Homeland Security and Governmental Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 0ae8c864eaba
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Homeland Security and Governmental Affairs. | event 84551b1ecfb7
+- 2026-12-18 | introduction | recent_date | introduction | event 96cfad515ccf
+
+### 119/s/6079 — A bill to amend title 10, United States Code, to require the provision of notice to certain entities regarding updates made to the public dashboard of the Department of Defense on remediation of perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6079
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Armed Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 163730835e23
+- 2026-12-18 | introduction | recent_date | introduction | event a66182aeb2b0
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Armed Services. | event d0d558facef1
+
+### 119/s/6080 — A bill to require the Secretary of Defense to initiate certain removal actions with respect to perfluoroalkyl and polyfluoroalkyl substances, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6080
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Armed Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 982907c620b3
+- 2026-12-18 | action | recent_date | Introduced in Senate | event a0e0aea72a7c
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Armed Services. | event a3cb482327bc
+
+### 119/s/6081 — A bill to amend the Federal Reserve Act to provide reforms to the Federal Reserve System, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6081
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 0295526ad370
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Banking, Housing, and Urban Affairs. | event 33a68d3b4ba9
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 34b358ec38c8
+
+### 119/s/6082 — A bill to amend the Internal Revenue Code of 1986 to expand and modify employer educational assistance programs, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6082
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Finance.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 075a71a42ef7
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 83a0f17b5e99
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Finance. | event fc8f51a1ada3
+
+### 119/s/6083 — A bill to amend the Pittman-Robertson Wildlife Restoration Act to make supplemental funds available for management of fish and wildlife species of greatest conservation need as determined by State fish and wildlife agencies, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6083
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Environment and Public Works.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Read twice and referred to the Committee on Environment and Public Works. | event 072e0e6253d4
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 4534b916dd6e
+- 2026-12-18 | introduction | recent_date | introduction | event db8245698505
+
+### 119/s/6084 — Space Ready Let's Go Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6084
+Policy area: Unverified
+Current action: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Introduced in Senate | event 42849ae2b1df
+- 2026-12-18 | action | recent_date | Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. | event 5d0abdd43fb5
+- 2026-12-18 | action | recent_date | Passed Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. | event b206b6cb7d93
+- 2026-12-18 | introduction | recent_date | introduction | event d2d9b3425e47
+- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event e0661f3fdd9d
+
+### 119/s/6085 — NDO Fairness Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6085
+Policy area: Unverified
+Current action: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Passed Senate: Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. | event 1599ecf02f11
+- 2026-12-18 | introduction | recent_date | introduction | event 4bd3c3d5f138
+- 2026-12-18 | action | recent_date | Introduced in the Senate, read twice, considered, read the third time, and passed without amendment by Unanimous Consent. | event 985c344c9a08
+- 2026-12-18T05:00:00Z | text_version | recent_date | Engrossed in Senate | event a1e8bb288218
+- 2026-12-18 | action | recent_date | Introduced in Senate | event eed220eee54c
+
+### 119/sres/1004 — A resolution to provide for the approval of final regulations relating to Federal service labor-management relations that are applicable to the Senate and the employees of the Senate, and that were issued by the Office of Compliance, now known as the Office of Congressional Workplace Rights, on August 19, 1996, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/1004
+Policy area: Unverified
+Current action: Referred to the Committee on Rules and Administration.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | introduction | recent_date | introduction | event 4e11a35d3c3d
+- 2026-12-18 | action | recent_date | Referred to the Committee on Rules and Administration. | event 5cb35aa8288e
+- 2026-12-18 | action | recent_date | Submitted in Senate | event 99fedd7525ce
+
+### 119/sres/1005 — A resolution commending and congratulating the Golden State Valkyries for winning the 2026 Women's National Basketball Association Finals.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/1005
+Policy area: Unverified
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. | event 1f8aefe54730
+- 2026-12-18 | action | recent_date | Agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. | event 990c98a3dff6
+- 2026-12-18 | introduction | recent_date | introduction | event a6d57bc69436
+
+### 119/sres/1006 — A resolution congratulating Adams State University's men's and women's cross country teams for winning the 2026 National Collegiate Athletic Association Division II Cross Country Championships.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/1006
+Policy area: Unverified
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. | event 1d7659aafef9
+- 2026-12-18 | introduction | recent_date | introduction | event b46e1c28911a
+- 2026-12-18 | action | recent_date | Agreed to in Senate: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. | event dd7a7aece810
+
+### 119/sres/983 — A resolution remembering the December 6, 2019, terrorist attack at Naval Air Station Pensacola and commemorating those who lost their lives, and those who were injured, in the line of duty.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/983
+Policy area: Unverified
+Current action: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-18 | action | recent_date | Agreed to in Senate: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. | event 405c041c2684
+- 2026-12-18 | action | recent_date | Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. | event 677c411b5866
+- 2026-12-18 | action | recent_date | Senate Committee on Armed Services discharged by Unanimous Consent. | event 830a56f37374
 
 
 ## Unresolved records
@@ -3398,7 +1614,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/hr/3071: historical_backfill — awaiting enrichment
 - 119/hr/3083: historical_backfill — awaiting enrichment
 - 119/hr/3096: historical_backfill — awaiting enrichment
-- 119/hr/3100: historical_backfill — awaiting enrichment
 - 119/hr/3105: historical_backfill — awaiting enrichment
 - 119/hr/3109: historical_backfill — awaiting enrichment
 - 119/hr/3111: historical_backfill — awaiting enrichment
@@ -3517,7 +1732,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/hr/374: historical_backfill — awaiting enrichment
 - 119/hr/3740: historical_backfill — awaiting enrichment
 - 119/hr/3742: historical_backfill — awaiting enrichment
-- 119/hr/375: historical_backfill — awaiting enrichment
 - 119/hr/376: historical_backfill — awaiting enrichment
 - 119/hr/377: historical_backfill — awaiting enrichment
 - 119/hr/3777: historical_backfill — awaiting enrichment
@@ -3713,7 +1927,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/hr/6521: historical_backfill — awaiting enrichment
 - 119/hr/6593: historical_backfill — awaiting enrichment
 - 119/hr/6602: historical_backfill — awaiting enrichment
-- 119/hr/6644: historical_backfill — awaiting enrichment
 - 119/hr/6736: historical_backfill — awaiting enrichment
 - 119/hr/6806: historical_backfill — awaiting enrichment
 - 119/hr/685: historical_backfill — awaiting enrichment
@@ -3761,7 +1974,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/hr/8205: historical_backfill — awaiting enrichment
 - 119/hr/8246: historical_backfill — awaiting enrichment
 - 119/hr/8322: historical_backfill — awaiting enrichment
-- 119/hr/8326: historical_backfill — awaiting enrichment
 - 119/hr/833: historical_backfill — awaiting enrichment
 - 119/hr/8331: historical_backfill — awaiting enrichment
 - 119/hr/837: historical_backfill — awaiting enrichment
@@ -3787,7 +1999,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/hr/8915: historical_backfill — awaiting enrichment
 - 119/hr/8939: historical_backfill — awaiting enrichment
 - 119/hr/8981: historical_backfill — awaiting enrichment
-- 119/hr/8999: historical_backfill — awaiting enrichment
 - 119/hr/9000: historical_backfill — awaiting enrichment
 - 119/hr/9010: historical_backfill — awaiting enrichment
 - 119/hr/9017: historical_backfill — awaiting enrichment
@@ -3907,7 +2118,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/18: historical_backfill — awaiting enrichment
 - 119/s/184: historical_backfill — awaiting enrichment
 - 119/s/1874: historical_backfill — awaiting enrichment
-- 119/s/1892: historical_backfill — awaiting enrichment
 - 119/s/19: historical_backfill — awaiting enrichment
 - 119/s/1906: historical_backfill — awaiting enrichment
 - 119/s/195: historical_backfill — awaiting enrichment
@@ -3935,9 +2145,7 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/2767: historical_backfill — awaiting enrichment
 - 119/s/2808: historical_backfill — awaiting enrichment
 - 119/s/290: historical_backfill — awaiting enrichment
-- 119/s/2913: historical_backfill — awaiting enrichment
 - 119/s/292: historical_backfill — awaiting enrichment
-- 119/s/2955: historical_backfill — awaiting enrichment
 - 119/s/2980: historical_backfill — awaiting enrichment
 - 119/s/3138: historical_backfill — awaiting enrichment
 - 119/s/3187: historical_backfill — awaiting enrichment
@@ -3948,16 +2156,12 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/3348: historical_backfill — awaiting enrichment
 - 119/s/3360: historical_backfill — awaiting enrichment
 - 119/s/3427: historical_backfill — awaiting enrichment
-- 119/s/3442: historical_backfill — awaiting enrichment
 - 119/s/3572: historical_backfill — awaiting enrichment
 - 119/s/3580: historical_backfill — awaiting enrichment
-- 119/s/3615: historical_backfill — awaiting enrichment
 - 119/s/3620: historical_backfill — awaiting enrichment
 - 119/s/3633: historical_backfill — awaiting enrichment
 - 119/s/3687: historical_backfill — awaiting enrichment
-- 119/s/3694: historical_backfill — awaiting enrichment
 - 119/s/3715: historical_backfill — awaiting enrichment
-- 119/s/3719: historical_backfill — awaiting enrichment
 - 119/s/3745: historical_backfill — awaiting enrichment
 - 119/s/3778: historical_backfill — awaiting enrichment
 - 119/s/3779: historical_backfill — awaiting enrichment
@@ -3972,9 +2176,7 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/4226: historical_backfill — awaiting enrichment
 - 119/s/4256: historical_backfill — awaiting enrichment
 - 119/s/4300: historical_backfill — awaiting enrichment
-- 119/s/4318: historical_backfill — awaiting enrichment
 - 119/s/4407: historical_backfill — awaiting enrichment
-- 119/s/4437: historical_backfill — awaiting enrichment
 - 119/s/4441: historical_backfill — awaiting enrichment
 - 119/s/4443: historical_backfill — awaiting enrichment
 - 119/s/4465: historical_backfill — awaiting enrichment
@@ -3996,17 +2198,14 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/5: historical_backfill — awaiting enrichment
 - 119/s/5018: historical_backfill — awaiting enrichment
 - 119/s/5023: historical_backfill — awaiting enrichment
-- 119/s/5037: historical_backfill — awaiting enrichment
 - 119/s/5042: historical_backfill — awaiting enrichment
 - 119/s/5066: historical_backfill — awaiting enrichment
 - 119/s/5071: historical_backfill — awaiting enrichment
-- 119/s/5076: historical_backfill — awaiting enrichment
 - 119/s/5094: historical_backfill — awaiting enrichment
 - 119/s/5149: historical_backfill — awaiting enrichment
 - 119/s/517: historical_backfill — awaiting enrichment
 - 119/s/5180: historical_backfill — awaiting enrichment
 - 119/s/5188: historical_backfill — awaiting enrichment
-- 119/s/5194: historical_backfill — awaiting enrichment
 - 119/s/5214: historical_backfill — awaiting enrichment
 - 119/s/5218: historical_backfill — awaiting enrichment
 - 119/s/5238: historical_backfill — awaiting enrichment
@@ -4025,7 +2224,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/5547: historical_backfill — awaiting enrichment
 - 119/s/5559: historical_backfill — awaiting enrichment
 - 119/s/5587: historical_backfill — awaiting enrichment
-- 119/s/5608: historical_backfill — awaiting enrichment
 - 119/s/5656: historical_backfill — awaiting enrichment
 - 119/s/5691: historical_backfill — awaiting enrichment
 - 119/s/5701: historical_backfill — awaiting enrichment
@@ -4116,7 +2314,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/s/891: historical_backfill — awaiting enrichment
 - 119/s/909: historical_backfill — awaiting enrichment
 - 119/s/910: historical_backfill — awaiting enrichment
-- 119/s/925: historical_backfill — awaiting enrichment
 - 119/s/93: historical_backfill — awaiting enrichment
 - 119/s/933: historical_backfill — awaiting enrichment
 - 119/s/945: historical_backfill — awaiting enrichment
@@ -4132,7 +2329,6 @@ CRS summary excerpt (action date 2025-03-06): Financial Integrity and Regulation
 - 119/sconres/16: historical_backfill — awaiting enrichment
 - 119/sconres/36: historical_backfill — awaiting enrichment
 - 119/sconres/40: historical_backfill — awaiting enrichment
-- 119/sconres/6: historical_backfill — awaiting enrichment
 - 119/sconres/8: historical_backfill — awaiting enrichment
 - 119/sjres/12: historical_backfill — awaiting enrichment
 - 119/sjres/16: historical_backfill — awaiting enrichment
