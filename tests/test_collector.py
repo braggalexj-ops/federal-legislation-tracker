@@ -190,4 +190,44 @@ class PriorityTests(unittest.TestCase):
         self.assertEqual(r["coverage"]["pending_records"],0)
         self.assertEqual(len({e["id"] for e in r["new_events"]}),len(r["new_events"]))
 
+class DailyScopeTests(unittest.TestCase):
+    setUp=PriorityTests.setUp
+    tearDown=PriorityTests.tearDown
+    def test_daily_defers_history_without_losing_listing(self):
+        api=PriorityAPI()
+        r=run(api,self.db,NOW,workers=1,mode="daily")
+        self.assertEqual(r["daily_scope_coverage"]["target_records"],1)
+        self.assertEqual(r["daily_scope_coverage"]["complete_records"],1)
+        self.assertEqual(r["daily_scope_coverage"]["historical_backfill_pending"],2)
+        self.assertEqual(r["coverage"]["unique_updated_bills_identified"],3)
+        self.assertNotIn("bill/118/hr/1",api.calls)
+        self.assertNotIn("bill/119/hr/1",api.calls)
+        self.assertEqual(r["listing_records"]["118/hr/1"]["collection_scope"],"historical_backfill")
+        self.assertEqual(self.db.execute("SELECT count(*) FROM pending").fetchone()[0],2)
+    def test_late_update_and_historical_backfill(self):
+        api=PriorityAPI()
+        for row in api.rows: row["updateDate"]="2026-12-18T03:00:00Z"
+        run(api,self.db,NOW,workers=1,mode="daily")
+        api=PriorityAPI()
+        for row in api.rows: row["updateDate"]="2026-12-18T03:00:00Z"
+        api.rows[0]["updateDate"]="2026-12-19T07:00:00Z"
+        r=run(api,self.db,NOW+timedelta(hours=2),workers=1,mode="daily")
+        self.assertIn("bill/118/hr/1",api.calls)
+        self.assertNotIn("bill/119/hr/1",api.calls)
+        self.assertEqual(r["daily_scope_coverage"]["complete_records"],2)
+        self.assertEqual(r["daily_scope_coverage"]["historical_backfill_pending"],1)
+        r=run(api,self.db,NOW+timedelta(hours=4),workers=1,mode="backfill")
+        self.assertEqual(r["coverage"]["pending_records"],0)
+    def test_daily_retry_survives_aging_out(self):
+        api=PriorityAPI(budget=3)
+        for row in api.rows: row["updateDate"]="2026-12-18T03:00:00Z"
+        r=run(api,self.db,NOW,workers=1,mode="daily")
+        self.assertEqual(r["daily_scope_coverage"]["pending_records"],1)
+        second=PriorityAPI()
+        for row in second.rows: row["updateDate"]="2026-12-18T03:00:00Z"
+        r=run(second,self.db,NOW+timedelta(days=5),workers=1,mode="daily")
+        self.assertIn("bill/119/s/2",second.calls)
+        self.assertEqual(r["daily_scope_coverage"]["pending_records"],0)
+        self.assertEqual(r["daily_scope_coverage"]["historical_backfill_pending"],2)
+
 if __name__=="__main__": unittest.main()
