@@ -8,6 +8,8 @@ import os
 import re
 import sqlite3
 import time
+import threading
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -74,7 +76,8 @@ class API:
     def __init__(self, key, budget=3400):
         self.key, self.budget, self.requests = key, budget, 0
         self.deadline = time.monotonic() + 45*60
-        self.opener = build_opener(NoRedirect())
+        self.lock = threading.Lock()
+        self.local = threading.local()
 
     def get(self, path, **params):
         if not re.fullmatch(r"[a-zA-Z0-9/-]+", path):
@@ -83,21 +86,25 @@ class API:
         # The API accepts api.data.gov's X-Api-Key header. Never follow
         # response-provided URLs with credentials; reconstruct known paths.
         for i in range(4):
-            if self.requests >= self.budget or time.monotonic() >= self.deadline:
-                self.budget=self.requests
-                raise FetchError("Request budget or time limit exhausted")
-            self.requests += 1
+            with self.lock:
+                if self.requests >= self.budget or time.monotonic() >= self.deadline:
+                    self.budget=self.requests
+                    raise FetchError("Request budget or time limit exhausted")
+                self.requests += 1
+            if not hasattr(self.local, "opener"):
+                self.local.opener = build_opener(NoRedirect())
             try:
-                with self.opener.open(Request(url, headers={"X-Api-Key": self.key,
+                with self.local.opener.open(Request(url, headers={"X-Api-Key": self.key,
                         "User-Agent":"FederalLegislationTracker/1.0"}), timeout=25) as r:
                     return redact(json.load(r),self.key)
             except HTTPError as e:
-                if e.code not in (429, 500, 502, 503, 504) or i == 3:
-                    raise FetchError(f"Congress API HTTP {e.code}") from None
                 if e.code == 429:
-                    # Do not spend the remaining budget fighting the hourly limit.
-                    self.budget = self.requests
+                    # Stop new requests; in-flight requests may still finish.
+                    with self.lock:
+                        self.budget = self.requests
                     raise FetchError("Congress API rate limit; remaining work queued") from None
+                if e.code not in (500, 502, 503, 504) or i == 3:
+                    raise FetchError(f"Congress API HTTP {e.code}") from None
             except (TimeoutError, URLError, ValueError):
                 if i == 3:
                     raise FetchError("Congress API transport or JSON error") from None
@@ -195,9 +202,14 @@ def normalize_summary(summaries):
     latest = max(summaries, key=lambda s:(s.get("actionDate") or "",s.get("updateDate") or ""))
     return {**latest, "text":clean(latest.get("text"))}
 
-def collect_bill(api,key,seed,db,stamp,cutoff,fallback=True):
-    old_row = db.execute("SELECT body FROM bills WHERE id=?",(key,)).fetchone()
-    old = json.loads(old_row[0]) if old_row else {}
+def seed_fingerprint(seed):
+    # No update timestamp means there is no reliable cache key.
+    if not seed.get("updateDate") and not seed.get("updateDateIncludingText"):
+        return None
+    return stable([seed.get(k) for k in ("updateDate","updateDateIncludingText","title","latestAction","introducedDate")])
+
+def fetch_bill(api,key,seed,fallback=True):
+    # Network-only part; workers never access SQLite.
     errors, warnings = [], []
     path = f"bill/{key}"
     detail = seed.copy()
@@ -241,21 +253,31 @@ def collect_bill(api,key,seed,db,stamp,cutoff,fallback=True):
             errors.append(f"{suffix} unavailable")
     if not detail.get("title"):
         errors.append("title unavailable")
+    return detail, source, actions, summaries, amendments, versions, errors, warnings
+
+def collect_bill(api,key,seed,db,stamp,cutoff,fallback=True,fetched=None):
+    old_row = db.execute("SELECT body FROM bills WHERE id=?",(key,)).fetchone()
+    old = json.loads(old_row[0]) if old_row else {}
+    detail, source, actions, summaries, amendments, versions, errors, warnings = (
+        fetched if fetched is not None else fetch_bill(api,key,seed,fallback))
     # Store only fields needed by downstream consumers. Preserve last verified
     # data when an endpoint is temporarily unavailable, marking it as partial.
     summary = normalize_summary(summaries) if summaries is not None else old.get("summary")
     old_status = old.get("latest_action")
     current = detail.get("latestAction") or old_status
+    previous_status = old.get("previous_observed_action") if current == old_status else old_status
     body = {"id":key,"title":detail.get("title") or old.get("title"),
             "introduced_date":detail.get("introducedDate") or old.get("introduced_date"),
             "policy_area":(detail.get("policyArea") or {}).get("name") or old.get("policy_area"),
             "sponsors":detail.get("sponsors",old.get("sponsors",[])),
-            "latest_action":current,"previous_observed_action":old_status,
+            "latest_action":current,"previous_observed_action":previous_status,
             "summary":summary,"source":source,"url":source_url(key),
             "govinfo_url":xml_url(key),
             "amendments":amendments if amendments is not None else old.get("amendments",[]),
             "text_versions":versions if versions is not None else old.get("text_versions",[]),
-            "errors":errors,"warnings":warnings,"summary_available":bool(summary and summary.get("text"))}
+            "errors":errors,"warnings":warnings,"summary_available":bool(summary and summary.get("text")),
+            "seed_fingerprint":seed_fingerprint(seed),"detail_checked_at":stamp,
+            "detail_status":"partial" if errors or warnings else "complete"}
     known=bool(old)
     if body["introduced_date"]:
         event(db,key,"introduction",body["introduced_date"],body["introduced_date"],
@@ -292,19 +314,43 @@ def collect_bill(api,key,seed,db,stamp,cutoff,fallback=True):
     db.commit()
     return body
 
-def run(api,db,now,lookback=7):
+def seed_action_date(seed):
+    return (seed.get("latestAction") or {}).get("actionDate") or seed.get("introducedDate") or ""
+
+def queue_priority(key,seed,active,cutoff,discovered):
+    # Most recent legislative action first, and active Congress before historical.
+    action_date = seed_action_date(seed)
+    try:
+        day = datetime.fromisoformat(action_date[:10]).toordinal()
+    except ValueError:
+        day = 0
+    return (int(key.split("/")[0]) != active,
+            not (action_date >= cutoff), -day, key not in discovered, key)
+
+def event_class(e, cutoff):
+    if e["kind"] == "summary_publication":
+        return "administrative_summary_update"
+    date = e.get("date") or ""
+    if not date:
+        return "undated_baseline"
+    return "recent_date" if date[:10] >= cutoff else "historical_catchup"
+
+def run(api,db,now,lookback=7,workers=6):
     stamp=iso(now)
+    active=congress_for(now)
     last=db.execute("SELECT value FROM meta WHERE k='last_complete_listing'").fetchone()
     since=now-timedelta(days=lookback)
     if last:
         since=min(since,datetime.fromisoformat(last[0].replace("Z","+00:00"))-timedelta(days=1))
     local_cutoff=since.astimezone(EASTERN).date().isoformat()
-    seeds={r["id"]:json.loads(r["seed"]) for r in db.execute("SELECT * FROM pending")}
+    # Dates without times cannot establish an exact 24-hour interval.
+    recent_cutoff=(now-timedelta(hours=24)).astimezone(EASTERN).date().isoformat()
+    pending={r["id"]:json.loads(r["seed"]) for r in db.execute("SELECT * FROM pending")}
+    seeds=dict(pending)
     pending_before=len(seeds)
     discovered=set()
     sources=[]
-    for c in range(congress_for(since)-1,congress_for(now)+1):
-        if c<1: continue
+    for c in range(active,max(1,congress_for(since)-1)-1,-1):
         try:
             rows,w=api.pages(f"bill/{c}","bills",fromDateTime=iso(since),toDateTime=stamp)
             for b in rows:
@@ -315,50 +361,128 @@ def run(api,db,now,lookback=7):
             sources.append({"congress":c,"retrieved":len(rows),"warnings":w,"ok":not w})
         except (FetchError,KeyError,ValueError,TypeError):
             sources.append({"congress":c,"ok":False,"error":"Listing incomplete or unavailable"})
-    # Queue all identified records before enrichment: a crash cannot lose them.
+    cached=set()
+    listing_records={}
+    # Publish lightweight listing metadata for every discovered or queued record;
+    # this is not equivalent to full detail or action-history coverage.
     for key,seed in seeds.items():
-        db.execute("INSERT OR IGNORE INTO pending VALUES(?,?,?)",(key,dump(seed),"awaiting enrichment"))
+        old_row=db.execute("SELECT body FROM bills WHERE id=?",(key,)).fetchone()
+        old=json.loads(old_row[0]) if old_row else {}
+        fp=seed_fingerprint(seed)
+        if key not in pending and fp and old.get("seed_fingerprint")==fp and not old.get("errors") and not old.get("warnings"):
+            cached.add(key)
+        else:
+            db.execute("INSERT INTO pending VALUES(?,?,?) ON CONFLICT(id) DO UPDATE SET seed=excluded.seed",
+                       (key,dump(seed),"awaiting enrichment"))
+        listing_records[key]={"id":key,"title":seed.get("title"),"latest_action":seed.get("latestAction"),
+             "introduced_date":seed.get("introducedDate"),"update_date":seed.get("updateDate"),
+             "update_date_including_text":seed.get("updateDateIncludingText"),"url":source_url(key),
+             "source":"Congress.gov API listing","seen_in_current_listing":key in discovered}
+        # Emit listing events using the same identity as action-history events,
+        # including when the record never reaches the detail phase.
+        a=seed.get("latestAction") or {}
+        date=a.get("actionDate") or ""
+        label=clean(a.get("text"))
+        if date and label:
+            event(db,key,"action",date,[date,label],
+                  {"action":a,"previous_observed_action":(pending.get(key) or {}).get("latestAction") or old.get("latest_action"),"observed_from":"listing"},
+                  stamp,local_cutoff,bool(old))
+        if seed.get("introducedDate"):
+            date=seed["introducedDate"]
+            event(db,key,"introduction",date,date,{"title":seed.get("title"),"observed_from":"listing"},
+                  stamp,local_cutoff,bool(old))
     db.commit()
+    work=sorted(((k,s) for k,s in seeds.items() if k not in cached),
+                key=lambda x:queue_priority(x[0],x[1],active,recent_cutoff,discovered))
     processed=[]
-    for key,seed in sorted(seeds.items(),key=lambda x:(x[0] not in discovered, x[0])):
-        if api.requests>=api.budget: break
-        try:
-            processed.append(collect_bill(api,key,seed,db,stamp,local_cutoff))
-        except FetchError:
-            break
+    # Bounded batches keep the latest priority records ahead of historical work.
+    # Only the main thread writes snapshots/events; requests share one budget.
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        for offset in range(0,len(work),workers):
+            if api.requests>=api.budget: break
+            batch=work[offset:offset+workers]
+            futures=[pool.submit(fetch_bill,api,key,seed) for key,seed in batch]
+            for (key,seed),future in zip(batch,futures):
+                try:
+                    fetched=future.result()
+                except FetchError:
+                    continue
+                processed.append(collect_bill(api,key,seed,db,stamp,local_cutoff,fetched=fetched))
     complete=all(s["ok"] for s in sources)
     if complete:
         db.execute("INSERT OR REPLACE INTO meta VALUES('last_complete_listing',?)",(stamp,))
     db.commit()
-    # Preserve a rolling feed of recent discoveries so delayed daily briefings
-    # can catch up even if they miss one GitHub run.
     latest=[json.loads(r[0]) for r in db.execute(
         "SELECT body FROM events WHERE reportable=1 AND discovered=? ORDER BY bill_id,id",(stamp,))]
     recent=[json.loads(r[0]) | {"discovered_at":r[1]} for r in db.execute(
         "SELECT body,discovered FROM events WHERE reportable=1 AND discovered>=? ORDER BY discovered,bill_id,id",
         (iso(now-timedelta(days=7)),))]
+    latest=[e | {"reporting_class":event_class(e,recent_cutoff)} for e in latest]
+    recent=[e | {"reporting_class":event_class(e,recent_cutoff)} for e in recent]
     waiting=[{"id":r["id"],"reason":r["reason"],"seed_title":json.loads(r["seed"]).get("title")}
              for r in db.execute("SELECT * FROM pending ORDER BY id")]
+    waiting_keys={r["id"] for r in waiting}
+    done={b["id"] for b in processed if not b["errors"] and not b["warnings"]}|cached
     keys={e["bill_id"] for e in recent}|set(seeds)
     bills={}
     for key in sorted(keys):
         r=db.execute("SELECT body FROM bills WHERE id=?",(key,)).fetchone()
-        if r: bills[key]=json.loads(r[0])
-    return {"schema_version":1,"generated_at":stamp,"window_start":iso(since),
+        entry=json.loads(r[0]) if r else {}
+        listing=listing_records.get(key)
+        if listing:
+            listing["detail_status"]="complete" if key in done else "pending"
+            if key in waiting_keys:
+                # Never imply an older cached action or summary is up to date.
+                if listing["latest_action"]:
+                    previous=entry.get("latest_action")
+                    entry["latest_action"]=listing["latest_action"]
+                    if previous and previous != listing["latest_action"]:
+                        entry["previous_observed_action"]=previous
+                entry.update(id=key,title=listing["title"] or entry.get("title"),url=listing["url"],
+                             introduced_date=listing["introduced_date"] or entry.get("introduced_date"),
+                             detail_status="pending",listing_only=not bool(r))
+        if entry: bills[key]=entry
+    by_congress={}
+    for c in sorted({int(k.split("/")[0]) for k in seeds}|{active},reverse=True):
+        relevant={k for k in discovered if int(k.split("/")[0])==c}
+        queued={k for k in waiting_keys if int(k.split("/")[0])==c}
+        all_work={k for k in seeds if int(k.split("/")[0])==c}
+        by_congress[str(c)]={"identified_in_window":len(relevant),
+             "listed_titles":sum(bool(listing_records[k]["title"]) for k in relevant),
+             "listed_latest_actions":sum(bool((listing_records[k]["latest_action"] or {}).get("text")) for k in relevant),
+             "identified_with_complete_details":len(relevant&done),
+             "cached_complete":len(all_work&cached),"pending":len(queued),
+             "recent_action_date_identified":sum(seed_action_date(seeds[k])>=recent_cutoff for k in relevant),
+             "recent_action_date_complete":sum(seed_action_date(seeds[k])>=recent_cutoff for k in relevant&done)}
+    return {"schema_version":2,"generated_at":stamp,"window_start":iso(since),
+            "recent_action_date_cutoff_eastern":recent_cutoff,"active_congress":active,
             "listing_complete_for_requested_queries":complete,"sources":sources,
             "coverage":{"unique_updated_bills_identified":len(discovered),
                 "pending_at_start":pending_before,"bills_attempted":len(processed),
                 "complete_endpoint_sets":sum(not b["errors"] and not b["warnings"] for b in processed),
+                "cached_complete_records":len(cached),
+                "identified_with_complete_details":len(discovered&done),
                 "titles_available":sum(bool(b["title"]) for b in processed),
                 "official_summaries_available":sum(bool((b.get("summary") or {}).get("text")) for b in processed),
                 "latest_actions_available":sum(bool((b.get("latest_action") or {}).get("text")) for b in processed),
                 "new_discovery_events":len(latest),"new_introductions_detected":sum(e["kind"]=="introduction" for e in latest),
                 "pending_records":len(waiting),"api_requests":api.requests},
+            "coverage_by_congress":by_congress,
+            "independent_verification_sources":{
+                "senate_floor":"https://www.senate.gov/legislative/LIS/floor_activity/floor_activity.htm",
+                "senate_votes":"https://www.senate.gov/legislative/votes_new.htm",
+                "house_floor":"https://clerk.house.gov/FloorSummary",
+                "house_votes":"https://clerk.house.gov/Votes",
+                "daily_digest":"https://www.govinfo.gov/app/collection/crec",
+                "house_schedule":"https://www.majorityleader.gov/schedule/",
+                "senate_schedule":"https://www.senate.gov/legislative/schedule.htm"},
             "limitations":["Counts reflect retrieved records, not a denominator for all congressional activity.",
-                "Bill-level actions, metadata and amendment listings only; individual amendment histories, roll-call totals, floor schedules and full-text diffs require supplementary sources.",
+                "Listing-level latest action is not full action history. Pending detail is not verified current; cached records reuse unchanged API update fingerprints.",
+                "Recent-date grouping includes the previous Eastern calendar date; dates without times cannot prove an exact 24-hour window.",
+                "Bill-level actions, metadata and amendment listings only; independently reconcile official floor activity, votes and calendars before reporting.",
                 "CRS summaries may lag, and may describe an earlier version. Text version publication is not proof of substantive changes.",
                 "GovInfo XML fallback enriches already identified bills; it does not independently enumerate the universe."],
-            "new_events":latest,"recent_events":recent,"bills":bills,"unresolved":waiting}
+            "new_events":latest,"recent_events":recent,"bills":bills,"listing_records":listing_records,"unresolved":waiting}
 
 def write_report(report,out):
     p=out/"latest.json"
@@ -366,10 +490,14 @@ def write_report(report,out):
     tmp.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     tmp.replace(p)
     lines=["# Legislative data feed","",f"Generated: {report['generated_at']}",
+           f"Collection completed: {report.get('completed_at','Not recorded')}",
            f"Lookback start: {report['window_start']}",
            f"Listing complete for requested queries: {report['listing_complete_for_requested_queries']}","",
            "## Coverage"]
     lines += [f"- {k.replace('_',' ')}: {v}" for k,v in report["coverage"].items()]
+    lines += ["","## Coverage by Congress"]
+    for c,metrics in report.get("coverage_by_congress",{}).items():
+        lines.append(f"- Congress {c}: {metrics['identified_with_complete_details']}/{metrics['identified_in_window']} identified records with complete details; {metrics['listed_latest_actions']} listing actions; {metrics['pending']} pending.")
     lines += ["","## Source queries"]
     lines += [f"- Congress {x['congress']}: {x.get('retrieved','unavailable')} records; complete={x['ok']}"
               for x in report["sources"]]
@@ -396,9 +524,11 @@ def write_report(report,out):
                 action=f"{a.get('type','Amendment')} {a.get('number','')} — {clean(a.get('purpose') or a.get('description'))}"
             if not action and e.get("version"):
                 action=e["version"].get("type") or "Text version"
-            lines.append(f"- {e['date'] or 'Unknown date'} | {e['kind']} | {action or e['kind']} | event {e['id'][:12]}")
+            lines.append(f"- {e['date'] or 'Unknown date'} | {e['kind']} | {e.get('reporting_class','unclassified')} | {action or e['kind']} | event {e['id'][:12]}")
         lines.append("")
     lines += ["","## Unresolved records"]+[f"- {p['id']}: {p['reason']}" for p in report["unresolved"]]
+    lines += ["","## Independent verification (not automatically reconciled)"]
+    lines += [f"- {name}: {url}" for name,url in report.get("independent_verification_sources",{}).items()]
     lines += ["","## Limitations"]+["- "+l for l in report["limitations"]]
     (out/"latest.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
 
@@ -407,15 +537,18 @@ def main():
     p.add_argument("--data-dir",type=Path,default=Path("data"))
     p.add_argument("--lookback",type=int,default=7)
     p.add_argument("--budget",type=int,default=3400)
+    p.add_argument("--workers",type=int,default=6)
     args=p.parse_args()
     if not (1<=args.lookback<=60 and 1<=args.budget<=3400):
         p.error("lookback must be 1–60 and budget 1–3400")
+    if not 1<=args.workers<=8: p.error("workers must be 1–8")
     secret=os.environ.get("CONGRESS_API_KEY")
     if not secret: raise SystemExit("CONGRESS_API_KEY is missing")
     args.data_dir.mkdir(parents=True,exist_ok=True)
     db=db_open(args.data_dir/"legislation.sqlite")
     try:
-        report=run(API(secret,args.budget),db,datetime.now(UTC),args.lookback)
+        report=run(API(secret,args.budget),db,datetime.now(UTC),args.lookback,args.workers)
+        report["completed_at"]=iso(datetime.now(UTC))
         write_report(report,args.data_dir)
         print(json.dumps(report["coverage"]))
         # Deliberately publish partial reports and queued work; the workflow
