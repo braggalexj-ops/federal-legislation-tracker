@@ -4,6 +4,12 @@ on:
     branches: [main]
     paths: ['.github/workflows/daily.yml', 'collector.py', 'tests/**']
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Daily monitoring or optional historical backfill"
+        type: choice
+        options: [daily, backfill]
+        default: daily
   schedule:
     - cron: '5 0 * * *'
       timezone: 'Europe/Prague'
@@ -35,7 +41,8 @@ jobs:
       - name: Collect updated legislative records
         env:
           CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
-        run: python collector.py
+          COLLECTION_MODE: ${{ github.event.inputs.mode || 'daily' }}
+        run: python collector.py --mode "$COLLECTION_MODE"
       - name: Commit data snapshot
         run: |
           git config user.name "github-actions[bot]"
@@ -55,10 +62,16 @@ jobs:
           n=active['identified_in_window']
           done=active['identified_with_complete_details']
           print(f"Current Congress detail coverage: {done}/{n}; current pending: {active['pending']}")
-          if not r['listing_complete_for_requested_queries'] or r['coverage']['pending_records']:
-              print('::warning::Partial collection. See data/latest.json for source and retry details.')
-          if not r['listing_complete_for_requested_queries'] or (n and done/n < .95):
-              print('::warning::Current-Congress trial readiness threshold not met; do not switch briefing.')
+          daily=r['daily_scope_coverage']
+          target=daily['target_records']
+          finished=daily['complete_records']
+          print(f"Daily target coverage: {finished}/{target}; daily pending: {daily['pending_records']}; historical backfill deferred/pending: {daily['historical_backfill_pending']}")
+          if not r['listing_complete_for_requested_queries'] or daily['pending_records']:
+              print('::warning::Daily collection incomplete. See data/latest.json for source and retry details.')
+          if not r['listing_complete_for_requested_queries'] or (target and finished/target < .95):
+              print('::warning::Daily scope trial readiness threshold not met; do not switch briefing.')
+          if n and done/n < .95:
+              print("Historical seven-day current-Congress detailed coverage below 95%; not a daily-scope failure.")
           if not any(x.get('ok') for x in r['sources']):
               raise SystemExit("All Congress.gov listing queries failed; partial snapshot committed for diagnosis.")
           PY
