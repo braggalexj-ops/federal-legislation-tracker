@@ -1,0 +1,52 @@
+name: Federal legislation data
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/daily.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '5 4 * * *'
+      timezone: 'Europe/Prague'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: federal-legislation-data
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 58
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Collect updated legislative records
+        env:
+          CONGRESS_API_KEY: ${{ secrets.CONGRESS_API_KEY }}
+        run: python collector.py
+      - name: Commit data snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/latest.md data/legislation.sqlite
+          if ! git diff --cached --quiet; then
+            git commit -m "Update legislative data"
+            git push origin HEAD
+          fi
+      - name: Report incomplete source coverage
+        run: |
+          python - <<'PY'
+          import json
+          with open('data/latest.json') as f:
+              r=json.load(f)
+          if not r['listing_complete_for_requested_queries'] or r['coverage']['pending_records']:
+              print('::warning::Partial collection. See data/latest.json for source and retry details.')
+          if not any(x.get('ok') for x in r['sources']):
+              raise SystemExit("All Congress.gov listing queries failed; partial snapshot committed for diagnosis.")
+          PY

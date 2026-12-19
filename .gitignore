@@ -1,0 +1,8 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+data/*.tmp
+data/*.sqlite-journal
+data/*.sqlite-wal
+data/*.sqlite-shm
