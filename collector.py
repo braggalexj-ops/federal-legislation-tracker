@@ -187,6 +187,7 @@ def db_open(path):
       discovered TEXT NOT NULL, reportable INTEGER NOT NULL);
     CREATE TABLE IF NOT EXISTS pending(id TEXT PRIMARY KEY, seed TEXT NOT NULL, reason TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS meta(k TEXT PRIMARY KEY, value TEXT NOT NULL);
+    CREATE TABLE IF NOT EXISTS daily_retry(id TEXT PRIMARY KEY);
     """)
     return db
 
@@ -335,7 +336,42 @@ def event_class(e, cutoff):
         return "undated_baseline"
     return "recent_date" if date[:10] >= cutoff else "historical_catchup"
 
-def run(api,db,now,lookback=7,workers=6):
+def update_since(seed, checkpoint):
+    if not checkpoint:
+        return False
+    for stamp in (seed.get("updateDate"),seed.get("updateDateIncludingText")):
+        if not stamp:
+            continue
+        try:
+            # Date-only timestamps cannot be ordered within the same day.
+            if len(stamp)==10:
+                if stamp >= checkpoint[:10]: return True
+            elif datetime.fromisoformat(stamp.replace("Z","+00:00")).astimezone(UTC) > datetime.fromisoformat(checkpoint.replace("Z","+00:00")).astimezone(UTC):
+                return True
+        except (ValueError,TypeError):
+            continue
+    return False
+
+def is_daily_target(seed, key, active, cutoff, checkpoint, prior):
+    recent_dates=[(seed.get("latestAction") or {}).get("actionDate") or "",seed.get("introducedDate") or ""]
+    if any(d[:10]>=cutoff for d in recent_dates):
+        return True
+    if update_since(seed,checkpoint):
+        return True
+    # A changed listing is evidence of a potentially late-published event.
+    if prior and seed_fingerprint(seed) and seed_fingerprint(prior) and seed_fingerprint(seed)!=seed_fingerprint(prior):
+        return True
+    # Missing action/date data in the active Congress must not be silently ignored.
+    if int(key.split("/")[0])==active and not any(recent_dates):
+        return True
+    # When first seeing an active measure after establishing a checkpoint,
+    # missing update metadata makes it impossible to rule out a late update.
+    if checkpoint and not prior and int(key.split("/")[0])==active and not seed_fingerprint(seed):
+        return True
+    return False
+
+def run(api,db,now,lookback=7,workers=6,mode="backfill"):
+    if mode not in ("daily","backfill"): raise ValueError("Unknown collection mode")
     stamp=iso(now)
     active=congress_for(now)
     last=db.execute("SELECT value FROM meta WHERE k='last_complete_listing'").fetchone()
@@ -348,6 +384,9 @@ def run(api,db,now,lookback=7,workers=6):
     pending={r["id"]:json.loads(r["seed"]) for r in db.execute("SELECT * FROM pending")}
     seeds=dict(pending)
     pending_before=len(seeds)
+    retry_ids={r["id"] for r in db.execute("SELECT id FROM daily_retry")}
+    checkpoint=last[0] if last else None
+    daily_cutoff=(now-timedelta(hours=48)).astimezone(EASTERN).date().isoformat()
     discovered=set()
     sources=[]
     for c in range(active,max(1,congress_for(since)-1)-1,-1):
@@ -362,6 +401,7 @@ def run(api,db,now,lookback=7,workers=6):
         except (FetchError,KeyError,ValueError,TypeError):
             sources.append({"congress":c,"ok":False,"error":"Listing incomplete or unavailable"})
     cached=set()
+    daily_targets=set()
     listing_records={}
     # Publish lightweight listing metadata for every discovered or queued record;
     # this is not equivalent to full detail or action-history coverage.
@@ -369,6 +409,10 @@ def run(api,db,now,lookback=7,workers=6):
         old_row=db.execute("SELECT body FROM bills WHERE id=?",(key,)).fetchone()
         old=json.loads(old_row[0]) if old_row else {}
         fp=seed_fingerprint(seed)
+        newly_listed=bool(checkpoint and key in discovered and key not in pending and not old)
+        changed_complete=bool(key not in pending and fp and old.get("seed_fingerprint") and old["seed_fingerprint"]!=fp)
+        if key in retry_ids or newly_listed or changed_complete or is_daily_target(seed,key,active,daily_cutoff,checkpoint,pending.get(key)):
+            daily_targets.add(key)
         if key not in pending and fp and old.get("seed_fingerprint")==fp and not old.get("errors") and not old.get("warnings"):
             cached.add(key)
         else:
@@ -391,9 +435,10 @@ def run(api,db,now,lookback=7,workers=6):
             date=seed["introducedDate"]
             event(db,key,"introduction",date,date,{"title":seed.get("title"),"observed_from":"listing"},
                   stamp,local_cutoff,bool(old))
+    db.executemany("INSERT OR IGNORE INTO daily_retry VALUES(?)",((k,) for k in daily_targets-cached))
     db.commit()
-    work=sorted(((k,s) for k,s in seeds.items() if k not in cached),
-                key=lambda x:queue_priority(x[0],x[1],active,recent_cutoff,discovered))
+    work=sorted(((k,s) for k,s in seeds.items() if k not in cached and (mode=="backfill" or k in daily_targets)),
+                key=lambda x:(x[0] not in daily_targets,queue_priority(x[0],x[1],active,recent_cutoff,discovered)))
     processed=[]
     # Bounded batches keep the latest priority records ahead of historical work.
     # Only the main thread writes snapshots/events; requests share one budget.
@@ -408,6 +453,8 @@ def run(api,db,now,lookback=7,workers=6):
                 except FetchError:
                     continue
                 processed.append(collect_bill(api,key,seed,db,stamp,local_cutoff,fetched=fetched))
+    done={b["id"] for b in processed if not b["errors"] and not b["warnings"]}|cached
+    db.executemany("DELETE FROM daily_retry WHERE id=?",((k,) for k in done))
     complete=all(s["ok"] for s in sources)
     if complete:
         db.execute("INSERT OR REPLACE INTO meta VALUES('last_complete_listing',?)",(stamp,))
@@ -419,10 +466,10 @@ def run(api,db,now,lookback=7,workers=6):
         (iso(now-timedelta(days=7)),))]
     latest=[e | {"reporting_class":event_class(e,recent_cutoff)} for e in latest]
     recent=[e | {"reporting_class":event_class(e,recent_cutoff)} for e in recent]
-    waiting=[{"id":r["id"],"reason":r["reason"],"seed_title":json.loads(r["seed"]).get("title")}
+    waiting=[{"id":r["id"],"reason":r["reason"],"seed_title":json.loads(r["seed"]).get("title"),
+              "collection_scope":"daily" if r["id"] in daily_targets else "historical_backfill"}
              for r in db.execute("SELECT * FROM pending ORDER BY id")]
     waiting_keys={r["id"] for r in waiting}
-    done={b["id"] for b in processed if not b["errors"] and not b["warnings"]}|cached
     keys={e["bill_id"] for e in recent}|set(seeds)
     bills={}
     for key in sorted(keys):
@@ -431,6 +478,7 @@ def run(api,db,now,lookback=7,workers=6):
         listing=listing_records.get(key)
         if listing:
             listing["detail_status"]="complete" if key in done else "pending"
+            listing["collection_scope"]="daily" if key in daily_targets else "historical_backfill"
             if key in waiting_keys:
                 # Never imply an older cached action or summary is up to date.
                 if listing["latest_action"]:
@@ -454,7 +502,16 @@ def run(api,db,now,lookback=7,workers=6):
              "cached_complete":len(all_work&cached),"pending":len(queued),
              "recent_action_date_identified":sum(seed_action_date(seeds[k])>=recent_cutoff for k in relevant),
              "recent_action_date_complete":sum(seed_action_date(seeds[k])>=recent_cutoff for k in relevant&done)}
-    return {"schema_version":2,"generated_at":stamp,"window_start":iso(since),
+    return {"schema_version":3,"generated_at":stamp,"window_start":iso(since),
+            "collection_mode":mode,"daily_action_date_cutoff_eastern":daily_cutoff,
+            "previous_listing_checkpoint":checkpoint,
+            "daily_scope_coverage":{
+                "target_records":len(daily_targets),
+                "complete_records":len(daily_targets&done),
+                "pending_records":len(daily_targets-done),
+                "cached_records":len(daily_targets&cached),
+                "historical_backfill_pending":len(waiting_keys-daily_targets),
+                "definition":"Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."},
             "recent_action_date_cutoff_eastern":recent_cutoff,"active_congress":active,
             "listing_complete_for_requested_queries":complete,"sources":sources,
             "coverage":{"unique_updated_bills_identified":len(discovered),
@@ -477,6 +534,7 @@ def run(api,db,now,lookback=7,workers=6):
                 "house_schedule":"https://www.majorityleader.gov/schedule/",
                 "senate_schedule":"https://www.senate.gov/legislative/schedule.htm"},
             "limitations":["Counts reflect retrieved records, not a denominator for all congressional activity.",
+                "Daily mode defers older detail enrichment; a complete daily target does not establish complete seven-day or congressional coverage. Late publication and independent source gaps remain possible.",
                 "Listing-level latest action is not full action history. Pending detail is not verified current; cached records reuse unchanged API update fingerprints.",
                 "Recent-date grouping includes the previous Eastern calendar date; dates without times cannot prove an exact 24-hour window.",
                 "Bill-level actions, metadata and amendment listings only; independently reconcile official floor activity, votes and calendars before reporting.",
@@ -495,6 +553,8 @@ def write_report(report,out):
            f"Listing complete for requested queries: {report['listing_complete_for_requested_queries']}","",
            "## Coverage"]
     lines += [f"- {k.replace('_',' ')}: {v}" for k,v in report["coverage"].items()]
+    lines += ["","## Daily scope coverage"]
+    lines += [f"- {k.replace('_',' ')}: {v}" for k,v in report.get("daily_scope_coverage",{}).items()]
     lines += ["","## Coverage by Congress"]
     for c,metrics in report.get("coverage_by_congress",{}).items():
         lines.append(f"- Congress {c}: {metrics['identified_with_complete_details']}/{metrics['identified_in_window']} identified records with complete details; {metrics['listed_latest_actions']} listing actions; {metrics['pending']} pending.")
@@ -526,7 +586,7 @@ def write_report(report,out):
                 action=e["version"].get("type") or "Text version"
             lines.append(f"- {e['date'] or 'Unknown date'} | {e['kind']} | {e.get('reporting_class','unclassified')} | {action or e['kind']} | event {e['id'][:12]}")
         lines.append("")
-    lines += ["","## Unresolved records"]+[f"- {p['id']}: {p['reason']}" for p in report["unresolved"]]
+    lines += ["","## Unresolved records"]+[f"- {p['id']}: {p.get('collection_scope','unclassified')} — {p['reason']}" for p in report["unresolved"]]
     lines += ["","## Independent verification (not automatically reconciled)"]
     lines += [f"- {name}: {url}" for name,url in report.get("independent_verification_sources",{}).items()]
     lines += ["","## Limitations"]+["- "+l for l in report["limitations"]]
@@ -538,6 +598,7 @@ def main():
     p.add_argument("--lookback",type=int,default=7)
     p.add_argument("--budget",type=int,default=3400)
     p.add_argument("--workers",type=int,default=6)
+    p.add_argument("--mode",choices=("daily","backfill"),default="daily")
     args=p.parse_args()
     if not (1<=args.lookback<=60 and 1<=args.budget<=3400):
         p.error("lookback must be 1–60 and budget 1–3400")
@@ -547,7 +608,7 @@ def main():
     args.data_dir.mkdir(parents=True,exist_ok=True)
     db=db_open(args.data_dir/"legislation.sqlite")
     try:
-        report=run(API(secret,args.budget),db,datetime.now(UTC),args.lookback,args.workers)
+        report=run(API(secret,args.budget),db,datetime.now(UTC),args.lookback,args.workers,args.mode)
         report["completed_at"]=iso(datetime.now(UTC))
         write_report(report,args.data_dir)
         print(json.dumps(report["coverage"]))
