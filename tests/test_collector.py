@@ -4,7 +4,7 @@ import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
-from collector import API, FetchError, bill_id, congress_for, db_open, parse_govinfo, redact, run, source_url, write_report
+from collector import API, FetchError, bill_id, congress_for, db_open, parse_govinfo, redact, run, source_url, write_report, seed_fingerprint
 
 NOW = datetime(2026,12,19,6,tzinfo=timezone.utc)
 BILL = {"congress":119,"type":"HR","number":"42","title":"Synthetic test bill",
@@ -112,5 +112,82 @@ class Tests(unittest.TestCase):
     def test_redaction(self):
         self.assertEqual(redact({"url":"?api_key=secret&x=1","api_key":"secret","s":"secret"},"secret"),
                          {"url":"?api_key=REDACTED&x=1","s":"REDACTED"})
+
+class PriorityAPI:
+    def __init__(self,budget=100):
+        self.requests=0
+        self.budget=budget
+        self.calls=[]
+        self.rows=[
+            {"congress":118,"type":"HR","number":"1","title":"Old Congress","updateDate":"2026-12-19","latestAction":{"actionDate":"2024-12-18","text":"Old action"}},
+            {"congress":119,"type":"HR","number":"1","title":"Older active measure","updateDate":"2026-12-19","latestAction":{"actionDate":"2026-12-12","text":"Earlier action"}},
+            {"congress":119,"type":"S","number":"2","title":"Newer active measure","updateDate":"2026-12-19","introducedDate":"2026-12-18","latestAction":{"actionDate":"2026-12-19","text":"New action"}}]
+    def request(self,path):
+        if self.requests>=self.budget: raise FetchError("budget")
+        self.requests+=1
+        self.calls.append(path)
+    def get(self,path,**kwargs):
+        self.request(path)
+        return {"bill":next(r for r in self.rows if bill_id(r)==path[5:])}
+    def pages(self,path,field,**kwargs):
+        self.request(path)
+        if field=="bills":
+            return [r for r in self.rows if str(r["congress"])==path.split("/")[-1]],[]
+        if field=="actions":
+            return [next(r for r in self.rows if bill_id(r)==path[5:].rsplit("/",1)[0])["latestAction"]],[]
+        return [],[]
+
+class PriorityTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory()
+        self.db=db_open(Path(self.temp.name)/"test.sqlite")
+    def tearDown(self):
+        self.db.close()
+        self.temp.cleanup()
+    def test_priority_and_listing_coverage_under_budget(self):
+        api=PriorityAPI(budget=7)
+        r=run(api,self.db,NOW,workers=1)
+        self.assertEqual(api.calls[:3],["bill/119","bill/118","bill/119/s/2"])
+        self.assertEqual(r["coverage_by_congress"]["119"]["identified_in_window"],2)
+        self.assertEqual(r["coverage_by_congress"]["119"]["identified_with_complete_details"],1)
+        self.assertEqual(r["coverage_by_congress"]["119"]["listed_latest_actions"],2)
+        self.assertEqual(r["coverage"]["pending_records"],2)
+        self.assertEqual(r["bills"]["119/hr/1"]["detail_status"],"pending")
+        self.assertTrue(r["bills"]["119/hr/1"]["listing_only"])
+        self.assertEqual(r["coverage"]["new_introductions_detected"],1)
+        self.assertEqual({e["reporting_class"] for e in r["new_events"]},{"recent_date","historical_catchup"})
+    def test_cache_and_changed_record(self):
+        first=PriorityAPI()
+        r=run(first,self.db,NOW,workers=1)
+        self.assertEqual(r["coverage"]["complete_endpoint_sets"],3)
+        second=PriorityAPI()
+        r=run(second,self.db,NOW+timedelta(days=1),workers=1)
+        self.assertEqual(second.calls,["bill/119","bill/118"])
+        self.assertEqual(r["coverage"]["cached_complete_records"],3)
+        self.assertEqual(r["coverage"]["identified_with_complete_details"],3)
+        self.assertEqual(r["new_events"],[])
+        third=PriorityAPI()
+        third.rows[-1]["updateDate"]="2026-12-20"
+        third.rows[-1]["latestAction"]={"actionDate":"2026-12-20","text":"Passed Senate"}
+        r=run(third,self.db,NOW+timedelta(days=2),workers=1)
+        self.assertEqual(r["coverage"]["cached_complete_records"],2)
+        self.assertEqual(r["coverage"]["complete_endpoint_sets"],1)
+        self.assertEqual(r["bills"]["119/s/2"]["previous_observed_action"]["text"],"New action")
+        self.assertEqual(len(r["new_events"]),1)
+    def test_pending_not_lost_and_retried(self):
+        run(PriorityAPI(budget=7),self.db,NOW,workers=1)
+        api=PriorityAPI()
+        r=run(api,self.db,NOW+timedelta(days=1),workers=1)
+        self.assertEqual(r["coverage"]["pending_at_start"],2)
+        self.assertEqual(r["coverage"]["pending_records"],0)
+        self.assertEqual(r["coverage"]["cached_complete_records"],1)
+        self.assertEqual(r["new_events"],[])
+    def test_no_cache_without_timestamp(self):
+        self.assertIsNone(seed_fingerprint({"latestAction":{}}))
+    def test_parallel_network_single_writer(self):
+        r=run(PriorityAPI(),self.db,NOW,workers=3)
+        self.assertEqual(r["coverage"]["complete_endpoint_sets"],3)
+        self.assertEqual(r["coverage"]["pending_records"],0)
+        self.assertEqual(len({e["id"] for e in r["new_events"]}),len(r["new_events"]))
 
 if __name__=="__main__": unittest.main()
