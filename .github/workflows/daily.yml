@@ -2,9 +2,13 @@ name: Federal legislation data
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/daily.yml']
+    paths: ['.github/workflows/daily.yml', 'collector.py', 'tests/**']
   workflow_dispatch:
   schedule:
+    - cron: '5 0 * * *'
+      timezone: 'Europe/Prague'
+    - cron: '5 2 * * *'
+      timezone: 'Europe/Prague'
     - cron: '5 4 * * *'
       timezone: 'Europe/Prague'
 
@@ -21,6 +25,8 @@ jobs:
     timeout-minutes: 58
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -45,8 +51,14 @@ jobs:
           import json
           with open('data/latest.json') as f:
               r=json.load(f)
+          active=r['coverage_by_congress'][str(r['active_congress'])]
+          n=active['identified_in_window']
+          done=active['identified_with_complete_details']
+          print(f"Current Congress detail coverage: {done}/{n}; current pending: {active['pending']}")
           if not r['listing_complete_for_requested_queries'] or r['coverage']['pending_records']:
               print('::warning::Partial collection. See data/latest.json for source and retry details.')
+          if not r['listing_complete_for_requested_queries'] or (n and done/n < .95):
+              print('::warning::Current-Congress trial readiness threshold not met; do not switch briefing.')
           if not any(x.get('ok') for x in r['sources']):
               raise SystemExit("All Congress.gov listing queries failed; partial snapshot committed for diagnosis.")
           PY
