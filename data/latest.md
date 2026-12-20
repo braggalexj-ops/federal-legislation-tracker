@@ -1,81 +1,42 @@
 # Legislative data feed
 
-Generated: 2026-12-20T01:42:52Z
-Collection completed: 2026-12-20T01:46:31Z
-Lookback start: 2026-12-13T01:42:52Z
+Generated: 2026-12-20T03:35:32Z
+Collection completed: 2026-12-20T03:36:58Z
+Lookback start: 2026-12-13T03:35:32Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 2593
+- unique updated bills identified: 2271
 - pending at start: 1603
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 720
-- identified with complete details: 1042
-- titles available: 322
-- official summaries available: 236
-- latest actions available: 322
-- new discovery events: 11
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 858
+- identified with complete details: 858
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1603
-- api requests: 1629
+- api requests: 10
 
 ## Daily scope coverage
-- target records: 682
-- complete records: 682
+- target records: 427
+- complete records: 427
 - pending records: 0
-- cached records: 360
+- cached records: 427
 - historical backfill pending: 1603
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1042/2069 identified records with complete details; 2069 listing actions; 1079 pending.
+- Congress 119: 858/1747 identified records with complete details; 1747 listing actions; 1079 pending.
 - Congress 118: 0/524 identified records with complete details; 524 listing actions; 524 pending.
 
 ## Source queries
-- Congress 119: 2069 records; complete=True
+- Congress 119: 1747 records; complete=True
 - Congress 118: 524 records; complete=True
 
 ## Newly detected events
-
-### 119/s/1353 — A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1353
-Policy area: Armed Forces and National Security
-Current action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-04-08): This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.
-- Unknown date | amendment_record | undated_baseline | SAMDT 7138 —  | event 467e49a778a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 7139 —  | event 8324f8b09050
-- Unknown date | amendment_record | undated_baseline | SAMDT 7137 —  | event bff81515e451
-- Unknown date | amendment_record | undated_baseline | SAMDT 7134 —  | event c3eef8b9ab13
-- Unknown date | amendment_record | undated_baseline | SAMDT 7135 —  | event d666a8fcfb7e
-- Unknown date | amendment_record | undated_baseline | SAMDT 7136 —  | event ff3c2a741c3c
-
-### 119/s/3798 — Safe Access to Cash Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3798
-Policy area: Crime and Law Enforcement
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-30): Safe Access to Cash Act of 2026 This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM. A violation is punishable by a fine, a prison term of up to 20 years, or both. The bill also makes it unlawful to (1) tamper with, damage, remove, or steal an ATM without authorization and remove money or property from the ATM with the intent to steal it; or (2) receive, possess, conceal, store, barter, sell, or dispose of any money or property stolen from the ATM. …
-- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. | event 229fa65e3aeb
-
-### 119/s/4009 — Falun Gong and Victims of Forced Organ Harvesting Protection Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4009
-Policy area: International Affairs
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-29): Falun Gong and Victims of Forced Organ Harvesting Protection Act This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance. The Department of State must report on the organ transplant poli…
-- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. | event c0b8cf0bfa5b
-
-### 119/s/4668 — Protect College Sports Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4668
-Policy area: Sports and Recreation
-Current action: Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-29): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate. Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black C…
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. | event 89de2114a3df
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. | event bf747381ea87
-- 2026-12-17 | action | historical_catchup | Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. | event e1226981d90e
 
 
 ## Unresolved records
