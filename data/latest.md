@@ -1,30 +1,30 @@
 # Legislative data feed
 
-Generated: 2026-12-21T02:12:46Z
-Collection completed: 2026-12-21T02:19:04Z
-Lookback start: 2026-12-14T02:12:46Z
+Generated: 2026-12-21T03:50:46Z
+Collection completed: 2026-12-21T03:52:53Z
+Lookback start: 2026-12-14T03:50:46Z
 Listing complete for requested queries: True
 
 ## Coverage
 - unique updated bills identified: 2613
 - pending at start: 1599
-- bills attempted: 331
-- complete endpoint sets: 331
-- cached complete records: 743
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 1074
 - identified with complete details: 1074
-- titles available: 331
-- official summaries available: 239
-- latest actions available: 331
-- new discovery events: 1
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1599
-- api requests: 1674
+- api requests: 12
 
 ## Daily scope coverage
-- target records: 538
-- complete records: 538
+- target records: 519
+- complete records: 519
 - pending records: 0
-- cached records: 207
+- cached records: 519
 - historical backfill pending: 1599
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
@@ -37,14 +37,6 @@ Listing complete for requested queries: True
 - Congress 118: 522 records; complete=True
 
 ## Newly detected events
-
-### 119/sres/1003 — A resolution recognizing Sakada Day and commemorating the 120th anniversary of the arrival of the first Filipino plantation workers in Hawaii.
-Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/1003
-Policy area: Unverified
-Current action: Referred to the Committee on the Judiciary.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event ed3faa04179f
 
 
 ## Unresolved records
