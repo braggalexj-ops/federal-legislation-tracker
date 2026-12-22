@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T01:57:04Z",
-  "window_start": "2026-12-15T01:57:04Z",
+  "generated_at": "2026-12-22T03:45:02Z",
+  "window_start": "2026-12-15T03:45:02Z",
   "collection_mode": "daily",
   "daily_action_date_cutoff_eastern": "2026-12-19",
-  "previous_listing_checkpoint": "2026-12-21T23:29:36Z",
+  "previous_listing_checkpoint": "2026-12-22T01:57:04Z",
   "daily_scope_coverage": {
-    "target_records": 567,
-    "complete_records": 567,
+    "target_records": 359,
+    "complete_records": 359,
     "pending_records": 0,
-    "cached_records": 243,
+    "cached_records": 359,
     "historical_backfill_pending": 1578,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
@@ -33,17 +33,17 @@
   "coverage": {
     "unique_updated_bills_identified": 2533,
     "pending_at_start": 1578,
-    "bills_attempted": 324,
-    "complete_endpoint_sets": 324,
-    "cached_complete_records": 863,
+    "bills_attempted": 0,
+    "complete_endpoint_sets": 0,
+    "cached_complete_records": 1187,
     "identified_with_complete_details": 1187,
-    "titles_available": 324,
-    "official_summaries_available": 241,
-    "latest_actions_available": 324,
-    "new_discovery_events": 39,
+    "titles_available": 0,
+    "official_summaries_available": 0,
+    "latest_actions_available": 0,
+    "new_discovery_events": 0,
     "new_introductions_detected": 0,
     "pending_records": 1578,
-    "api_requests": 1638
+    "api_requests": 11
   },
   "coverage_by_congress": {
     "119": {
@@ -51,7 +51,7 @@
       "listed_titles": 2073,
       "listed_latest_actions": 2073,
       "identified_with_complete_details": 1174,
-      "cached_complete": 850,
+      "cached_complete": 1174,
       "pending": 1054,
       "recent_action_date_identified": 34,
       "recent_action_date_complete": 34
@@ -85,778 +85,7 @@
     "CRS summaries may lag, and may describe an earlier version. Text version publication is not proof of substantive changes.",
     "GovInfo XML fallback enriches already identified bills; it does not independently enumerate the universe."
   ],
-  "new_events": [
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/197",
-      "date": "2026-12-17",
-      "id": "4e58d6cb4dda624832466ce92374dc7d8621d5ed21bb95f34a566fd18c6f5428",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "text": "Message on Senate action sent to the House."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6638-6639)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/2290",
-      "date": "2026-12-17",
-      "id": "623ef063c0093d609bf57d65ea570e8c6c8ad59f01ce74bedcf2fb7d7ebaad60",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/2290",
-      "date": "2026-12-17",
-      "id": "6519d916fb6cf62ea5cbb1997d74a226e4c5409ca8c253aded0a1ef643012297",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate. (CR S6638)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/2290",
-      "date": "2026-12-17",
-      "id": "8b733cdbc1108c3030dc898b4f3ef6b1fa8b85ee34234e379976656f9c36733d",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "committees": [
-          {
-            "name": "Energy and Natural Resources Committee",
-            "systemCode": "sseg00",
-            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
-          }
-        ],
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate. (CR S6639)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/2290",
-      "date": "2026-12-17",
-      "id": "b1b85e37f598d541e9b9927d484f7552ed21083fa83a8c613edb2abb05150deb",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate. (CR S6638)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/2290",
-      "date": "2026-12-17",
-      "id": "f90eef37bbe0f58d66e5be31e1a42cd5658b61d076141c52264a9c71518274b1",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632)",
-        "type": "Floor"
-      },
-      "bill_id": "119/hr/3187",
-      "date": "2026-12-17",
-      "id": "3e78d754f12ac6294b25eac4b34aecf3f1c0314a8793036ebeb4489d6fc8cdb3",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "text": "Message on Senate action sent to the House."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H40140",
-        "actionDate": "2026-12-16",
-        "actionTime": "17:48:31",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Mr. Graves moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7308-7327, H7506-7507)",
-        "type": "ResolvingDifferences"
-      },
-      "bill_id": "119/hr/7613",
-      "date": "2026-12-16",
-      "id": "dca4b78786723fccd88229e9dfd194c5419c1f1d5ba31edf8bbcbcb6248f168f",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-16",
-        "actionTime": "22:42:07",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H41610",
-        "actionDate": "2026-12-16",
-        "actionTime": "22:42:05",
-        "recordedVotes": [
-          {
-            "chamber": "House",
-            "congress": 119,
-            "date": "2026-12-17T03:42:05Z",
-            "rollNumber": 367,
-            "sessionNumber": 2,
-            "url": "https://clerk.house.gov/evs/2026/roll367.xml"
-          }
-        ],
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324)",
-        "type": "ResolvingDifferences"
-      },
-      "bill_id": "119/hr/7613",
-      "date": "2026-12-16",
-      "id": "f05a2e18f61f13acbdd7074aaea8338f92c638b606b5a053bb5ed77c742de0cc",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-16",
-        "actionTime": "22:42:07",
-        "text": "Motion to reconsider laid on the table Agreed to without objection."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/s/1350",
-      "date": "2026-12-21T15:26:49Z",
-      "id": "06728d6e56cbcea6b817dd78fe893306d47e4bc229bc5359379e8d04c541f151",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-10-27",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "action": {
-        "actionCode": "H37300",
-        "actionDate": "2026-12-16",
-        "actionTime": "22:32:01",
-        "recordedVotes": [
-          {
-            "chamber": "House",
-            "congress": 119,
-            "date": "2026-12-17T03:32:01Z",
-            "rollNumber": 365,
-            "sessionNumber": 2,
-            "url": "https://clerk.house.gov/evs/2026/roll365.xml"
-          }
-        ],
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-16",
-      "id": "12e2ce5a72627f1ead9feff2b5833e2ca2550e04ec466b5207e3de4eccf8b88a",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "committees": [
-          {
-            "name": "Energy and Natural Resources Committee",
-            "systemCode": "sseg00",
-            "url": "https://api.congress.gov/v3/committee/senate/sseg00?format=json"
-          }
-        ],
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate. (CR S6635)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-17",
-      "id": "27ee6cd6296a761bd73b90a9cbf510c10df0e68e431feb8509a254dd7b527e2b",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate. (CR S6635)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-17",
-      "id": "3d3c57bafce2dda33e6e39e5b218a69954f87005942e214d7778f4599951c509",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6635)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-17",
-      "id": "569efcc5632d3a11d09d1cb6a591dc7237ba3e64b7b39025fcc2f3675a98dd34",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate. (CR S6635)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-17",
-      "id": "b1fb5950cb8bc423b56113eb240ac5682e5ff1721d913232bc285a4af266dac4",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H30000",
-        "actionDate": "2026-12-16",
-        "actionTime": "21:21:26",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Considered under suspension of the rules. (consideration: CR H7500-7505)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-16",
-      "id": "be45c3694068926de494ab94cb0c8f7016c21f7f224664962de15155bd9e45a4",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate. (CR S6635)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1353",
-      "date": "2026-12-17",
-      "id": "c5423bfcef7601165b4c16e28295a60a3ed498985c4e5776ebd7e877c28b29d5",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/s/1680",
-      "date": "2026-12-21T15:35:17Z",
-      "id": "79da6747d9973a6fcb4ee356cd14c613a2435a813b992ea858ba949f6de62169",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-10-27",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "action": {
-        "actionCode": "H37300",
-        "actionDate": "2026-12-16",
-        "actionTime": "15:59:12",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7290-7291)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1744",
-      "date": "2026-12-16",
-      "id": "2b8cbaaf6c947748323f55a5f2ea1a86beb0da8bf98bb0c4b9c256dfbffad0e4",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H30000",
-        "actionDate": "2026-12-16",
-        "actionTime": "15:44:14",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Considered under suspension of the rules. (consideration: CR H7290-7292)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/1744",
-      "date": "2026-12-16",
-      "id": "7c1fb2e9ac6c5c94438b05e2a6f178fdd232c3ea9ed9cfcd3e721c30b644c95b",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H37300",
-        "actionDate": "2026-12-16",
-        "actionTime": "16:56:40",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7300-7301)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/2437",
-      "date": "2026-12-16",
-      "id": "3d546de36ef8405ec808e8555d9ee2744fef0dfc5f9a8fe27375495c21d602bb",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H30000",
-        "actionDate": "2026-12-16",
-        "actionTime": "16:50:09",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Considered under suspension of the rules. (consideration: CR H7300-7302)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/2437",
-      "date": "2026-12-16",
-      "id": "4222aed7c39fa5ed0df7f4bcb9cd08d77031ae0b005ed9a40f4ffea2933c7d67",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6633-6634)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/2440",
-      "date": "2026-12-17",
-      "id": "3c183100e6ad9aa24e16c294715a35d325bbc24273bcf3ebecc6c64480ed0a6d",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "actionTime": "11:22:19",
-        "text": "Held at the desk."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "The committee substitute as amended agreed to by Unanimous Consent. (text: CR S6633-6634)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/2440",
-      "date": "2026-12-17",
-      "id": "cb535ae2cb811cd6f5f3776dc8695f2bcef011190dc808712054d99505608e5d",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "actionTime": "11:22:19",
-        "text": "Held at the desk."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Passed Senate with an amendment by Unanimous Consent. (text: CR S6634)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/2440",
-      "date": "2026-12-17",
-      "id": "dde55c46d7bddf70d914341eab41cd0548d5fffa6d36f64602640f635aa5b2a8",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "actionTime": "11:22:19",
-        "text": "Held at the desk."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/s/2440",
-      "date": "2026-12-21T16:32:40Z",
-      "id": "eaa905a6d86913f34c58d9a2354bae86b5e7a64a8116b58bd01d39cac3aa38bf",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-10-27",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/s/3004",
-      "date": "2026-12-21T15:46:25Z",
-      "id": "ac51d9b511c1f42d3a6c82ecb79cc28a634befad3962e0c22b57cf3be9968f52",
-      "kind": "summary_publication",
-      "summary_action_date": "2026-07-23",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "action": {
-        "actionCode": "H37300",
-        "actionDate": "2026-12-16",
-        "actionTime": "15:05:34",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7281)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/3798",
-      "date": "2026-12-16",
-      "id": "e569cbfbabc1ef8894e353b8b5e52f7ef8a3d41c4b0d1d44c3dbbdb396ea30e7",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H30000",
-        "actionDate": "2026-12-16",
-        "actionTime": "14:48:26",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Considered under suspension of the rules. (consideration: CR H7281-7283)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/3798",
-      "date": "2026-12-16",
-      "id": "ed2a0bfe19540de754b6c77a95fbc365d31c2b43f0e7400189a6dc1877c05f8b",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/s/3923",
-      "date": "2026-12-21T21:01:00Z",
-      "id": "c31e92ff0bd1a99381926fe517b796bfbd0d6e974fd7f30f8d504b568135e8f1",
-      "kind": "summary_publication",
-      "summary_action_date": "2026-11-11",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "action": {
-        "actionCode": "H37300",
-        "actionDate": "2026-12-16",
-        "actionTime": "16:10:52",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7292-7293)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4009",
-      "date": "2026-12-16",
-      "id": "262431463a47845a4c33e9165a127354879649df6dfe09fefd22abc9d9192c04",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H30000",
-        "actionDate": "2026-12-16",
-        "actionTime": "15:59:34",
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Considered under suspension of the rules. (consideration: CR H7292-7295)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4009",
-      "date": "2026-12-16",
-      "id": "86c78823b15408949f364c19365ad792a49b8508a8dd7498e0b19c4d4b40298b",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "committees": [
-          {
-            "name": "Commerce, Science, and Transportation Committee",
-            "systemCode": "sscm00",
-            "url": "https://api.congress.gov/v3/committee/senate/sscm00?format=json"
-          }
-        ],
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate. (CR S6629-6630)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4668",
-      "date": "2026-12-17",
-      "id": "209c16737d8185e4d5eb54438a0a7ffdfa3a7702a798e0e881eb09c02f91d37c",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. (CR S6629)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4668",
-      "date": "2026-12-17",
-      "id": "456fb49c20685938ff1452fa91f7966013c5f8c7e17d2ff3ccc1b756c70a6226",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6629-6630)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4668",
-      "date": "2026-12-17",
-      "id": "95d65c8d9f208eeb668f833d7eb686b5d4ab4438bcf272fdc758ce4348bd9f73",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. (CR S6629)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4668",
-      "date": "2026-12-17",
-      "id": "ad08d0866e75b0645d3b79bc89de1bb465eec956c5be79c2177996fb31ce9050",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. (CR S6629)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/4668",
-      "date": "2026-12-17",
-      "id": "f39564d19527b0ff348b8759ef12c7fcb74314778d7575220a1841ec80bc1718",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-20",
-        "text": "Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-17",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632; text: CR S6632)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/638",
-      "date": "2026-12-17",
-      "id": "a2a5bb8f7f69a1f5cbd3ea8f922e09e0bdb9c54471b57311ec7c90c883a106e8",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-17",
-        "actionTime": "11:22:06",
-        "text": "Held at the desk."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-16",
-        "sourceSystem": {
-          "name": "Senate"
-        },
-        "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602)",
-        "type": "Floor"
-      },
-      "bill_id": "119/s/855",
-      "date": "2026-12-16",
-      "id": "1829b0167a31e5473ed9333c7dc5485944a1f63d614381794444fbb5b864768a",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-12-16",
-        "actionTime": "19:14:13",
-        "text": "Held at the desk."
-      },
-      "reporting_class": "historical_catchup"
-    }
-  ],
+  "new_events": [],
   "recent_events": [
     {
       "bill_id": "118/hr/4984",
@@ -262135,7 +261364,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/47": {
       "id": "119/hres/47",
@@ -262151,7 +261380,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sconres/6": {
       "id": "119/sconres/6",
@@ -262231,7 +261460,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/742": {
       "id": "119/s/742",
@@ -262247,7 +261476,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/300": {
       "id": "119/s/300",
@@ -262295,7 +261524,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/875": {
       "id": "119/s/875",
@@ -263486,7 +262715,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/162": {
       "id": "119/s/162",
@@ -263634,7 +262863,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/277": {
       "id": "119/s/277",
@@ -263668,7 +262897,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/831": {
       "id": "119/hr/831",
@@ -263684,7 +262913,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/900": {
       "id": "119/hr/900",
@@ -263700,7 +262929,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1045": {
       "id": "119/hr/1045",
@@ -263716,7 +262945,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1729": {
       "id": "119/hr/1729",
@@ -263732,7 +262961,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/855": {
       "id": "119/s/855",
@@ -263781,7 +263010,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1144": {
       "id": "119/hr/1144",
@@ -263797,7 +263026,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/638": {
       "id": "119/s/638",
@@ -263990,7 +263219,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/494": {
       "id": "119/s/494",
@@ -264342,7 +263571,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/184": {
       "id": "119/sres/184",
@@ -264358,7 +263587,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1563": {
       "id": "119/s/1563",
@@ -264743,7 +263972,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2312": {
       "id": "119/hr/2312",
@@ -265243,7 +264472,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1116": {
       "id": "119/s/1116",
@@ -265275,7 +264504,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1350": {
       "id": "119/s/1350",
@@ -265308,7 +264537,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3286": {
       "id": "119/hr/3286",
@@ -265324,7 +264553,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1680": {
       "id": "119/s/1680",
@@ -265358,7 +264587,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2332": {
       "id": "119/hr/2332",
@@ -265374,7 +264603,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2625": {
       "id": "119/hr/2625",
@@ -265390,7 +264619,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2768": {
       "id": "119/hr/2768",
@@ -265406,7 +264635,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3187": {
       "id": "119/hr/3187",
@@ -265438,7 +264667,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1993": {
       "id": "119/hr/1993",
@@ -265662,7 +264891,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2466": {
       "id": "119/hr/2466",
@@ -265726,7 +264955,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2785": {
       "id": "119/hr/2785",
@@ -265902,7 +265131,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1892": {
       "id": "119/s/1892",
@@ -265982,7 +265211,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1731": {
       "id": "119/s/1731",
@@ -266046,7 +265275,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3379": {
       "id": "119/hr/3379",
@@ -266094,7 +265323,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3645": {
       "id": "119/hr/3645",
@@ -266673,7 +265902,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4122": {
       "id": "119/hr/4122",
@@ -266786,7 +266015,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1787": {
       "id": "119/s/1787",
@@ -266834,7 +266063,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1939": {
       "id": "119/s/1939",
@@ -266850,7 +266079,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3937": {
       "id": "119/hr/3937",
@@ -266994,7 +266223,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2395": {
       "id": "119/s/2395",
@@ -267010,7 +266239,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/333": {
       "id": "119/sres/333",
@@ -267026,7 +266255,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2301": {
       "id": "119/s/2301",
@@ -267058,7 +266287,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2913": {
       "id": "119/s/2913",
@@ -267106,7 +266335,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5614": {
       "id": "119/hr/5614",
@@ -267122,7 +266351,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2955": {
       "id": "119/s/2955",
@@ -267154,7 +266383,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2319": {
       "id": "119/s/2319",
@@ -267346,7 +266575,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2296": {
       "id": "119/s/2296",
@@ -267395,7 +266624,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/895": {
       "id": "119/hres/895",
@@ -267411,7 +266640,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/504": {
       "id": "119/sres/504",
@@ -267427,7 +266656,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4423": {
       "id": "119/hr/4423",
@@ -267475,7 +266704,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2950": {
       "id": "119/s/2950",
@@ -267508,7 +266737,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3394": {
       "id": "119/s/3394",
@@ -267524,7 +266753,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3442": {
       "id": "119/s/3442",
@@ -267572,7 +266801,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2878": {
       "id": "119/s/2878",
@@ -267604,7 +266833,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5184": {
       "id": "119/hr/5184",
@@ -268037,7 +267266,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5366": {
       "id": "119/hr/5366",
@@ -268101,7 +267330,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2398": {
       "id": "119/s/2398",
@@ -268150,7 +267379,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4930": {
       "id": "119/hr/4930",
@@ -268166,7 +267395,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5267": {
       "id": "119/hr/5267",
@@ -268198,7 +267427,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3542": {
       "id": "119/s/3542",
@@ -268295,7 +267524,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3467": {
       "id": "119/s/3467",
@@ -268312,7 +267541,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2765": {
       "id": "119/s/2765",
@@ -268393,7 +267622,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2511": {
       "id": "119/s/2511",
@@ -268410,7 +267639,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2548": {
       "id": "119/s/2548",
@@ -268444,7 +267673,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4931": {
       "id": "119/hr/4931",
@@ -268461,7 +267690,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2732": {
       "id": "119/s/2732",
@@ -268493,7 +267722,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6207": {
       "id": "119/hr/6207",
@@ -268509,7 +267738,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6365": {
       "id": "119/hr/6365",
@@ -268525,7 +267754,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4490": {
       "id": "119/hr/4490",
@@ -268541,7 +267770,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2440": {
       "id": "119/s/2440",
@@ -268575,7 +267804,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6685": {
       "id": "119/hr/6685",
@@ -268591,7 +267820,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2273": {
       "id": "119/s/2273",
@@ -268607,7 +267836,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4463": {
       "id": "119/hr/4463",
@@ -268847,7 +268076,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2934": {
       "id": "119/s/2934",
@@ -269023,7 +268252,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3257": {
       "id": "119/s/3257",
@@ -269167,7 +268396,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6808": {
       "id": "119/hr/6808",
@@ -269391,7 +268620,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3841": {
       "id": "119/s/3841",
@@ -269407,7 +268636,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1103": {
       "id": "119/hres/1103",
@@ -269423,7 +268652,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/626": {
       "id": "119/sres/626",
@@ -269439,7 +268668,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3747": {
       "id": "119/s/3747",
@@ -269503,7 +268732,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7677": {
       "id": "119/hr/7677",
@@ -269631,7 +268860,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4318": {
       "id": "119/s/4318",
@@ -269663,7 +268892,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1209": {
       "id": "119/hres/1209",
@@ -269679,7 +268908,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6956": {
       "id": "119/hr/6956",
@@ -269727,7 +268956,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1296": {
       "id": "119/hres/1296",
@@ -269743,7 +268972,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7567": {
       "id": "119/hr/7567",
@@ -269888,7 +269117,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7396": {
       "id": "119/hr/7396",
@@ -270451,7 +269680,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4238": {
       "id": "119/s/4238",
@@ -270598,7 +269827,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8674": {
       "id": "119/hr/8674",
@@ -270614,7 +269843,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8735": {
       "id": "119/hr/8735",
@@ -270630,7 +269859,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9148": {
       "id": "119/hr/9148",
@@ -270663,7 +269892,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3791": {
       "id": "119/s/3791",
@@ -270746,7 +269975,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3618": {
       "id": "119/s/3618",
@@ -270779,7 +270008,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7613": {
       "id": "119/hr/7613",
@@ -270813,7 +270042,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8195": {
       "id": "119/hr/8195",
@@ -270829,7 +270058,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8770": {
       "id": "119/hr/8770",
@@ -270845,7 +270074,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9237": {
       "id": "119/hr/9237",
@@ -270862,7 +270091,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9250": {
       "id": "119/hr/9250",
@@ -270911,7 +270140,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8730": {
       "id": "119/hr/8730",
@@ -270928,7 +270157,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9342": {
       "id": "119/hr/9342",
@@ -270944,7 +270173,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6963": {
       "id": "119/hr/6963",
@@ -270992,7 +270221,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7365": {
       "id": "119/hr/7365",
@@ -271504,7 +270733,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5076": {
       "id": "119/s/5076",
@@ -271616,7 +270845,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5542": {
       "id": "119/s/5542",
@@ -271648,7 +270877,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1628": {
       "id": "119/hres/1628",
@@ -271664,7 +270893,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11048": {
       "id": "119/hr/11048",
@@ -271680,7 +270909,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5728": {
       "id": "119/s/5728",
@@ -271696,7 +270925,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11067": {
       "id": "119/hr/11067",
@@ -271712,7 +270941,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1668": {
       "id": "119/hres/1668",
@@ -271728,7 +270957,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11076": {
       "id": "119/hr/11076",
@@ -271744,7 +270973,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5751": {
       "id": "119/s/5751",
@@ -271760,7 +270989,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9640": {
       "id": "119/hr/9640",
@@ -271808,7 +271037,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11085": {
       "id": "119/hr/11085",
@@ -271824,7 +271053,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11102": {
       "id": "119/hr/11102",
@@ -271840,7 +271069,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5807": {
       "id": "119/s/5807",
@@ -271856,7 +271085,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5790": {
       "id": "119/s/5790",
@@ -271872,7 +271101,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/969": {
       "id": "119/sres/969",
@@ -271904,7 +271133,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11150": {
       "id": "119/hr/11150",
@@ -271920,7 +271149,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5830": {
       "id": "119/s/5830",
@@ -271936,7 +271165,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5823": {
       "id": "119/s/5823",
@@ -271952,7 +271181,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11220": {
       "id": "119/hr/11220",
@@ -271968,7 +271197,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11225": {
       "id": "119/hr/11225",
@@ -272000,7 +271229,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9849": {
       "id": "119/hr/9849",
@@ -272016,7 +271245,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5608": {
       "id": "119/s/5608",
@@ -272049,7 +271278,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11004": {
       "id": "119/hr/11004",
@@ -272082,7 +271311,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hconres/126": {
       "id": "119/hconres/126",
@@ -272195,7 +271424,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11115": {
       "id": "119/hr/11115",
@@ -272212,7 +271441,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11158": {
       "id": "119/hr/11158",
@@ -272229,7 +271458,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9606": {
       "id": "119/hr/9606",
@@ -272261,7 +271490,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9489": {
       "id": "119/hr/9489",
@@ -272549,7 +271778,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11262": {
       "id": "119/hr/11262",
@@ -272565,7 +271794,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11248": {
       "id": "119/hr/11248",
@@ -272581,7 +271810,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11256": {
       "id": "119/hr/11256",
@@ -272597,7 +271826,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5867": {
       "id": "119/s/5867",
@@ -272613,7 +271842,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/20": {
       "id": "119/s/20",
@@ -272629,7 +271858,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5875": {
       "id": "119/s/5875",
@@ -272645,7 +271874,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11278": {
       "id": "119/hr/11278",
@@ -272661,7 +271890,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11276": {
       "id": "119/hr/11276",
@@ -272693,7 +271922,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11293": {
       "id": "119/hr/11293",
@@ -272709,7 +271938,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11307": {
       "id": "119/hr/11307",
@@ -272725,7 +271954,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11273": {
       "id": "119/hr/11273",
@@ -272741,7 +271970,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11312": {
       "id": "119/hr/11312",
@@ -272757,7 +271986,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11295": {
       "id": "119/hr/11295",
@@ -272789,7 +272018,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11282": {
       "id": "119/hr/11282",
@@ -272805,7 +272034,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11311": {
       "id": "119/hr/11311",
@@ -272821,7 +272050,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11288": {
       "id": "119/hr/11288",
@@ -272837,7 +272066,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11277": {
       "id": "119/hr/11277",
@@ -272853,7 +272082,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11292": {
       "id": "119/hr/11292",
@@ -272869,7 +272098,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11283": {
       "id": "119/hr/11283",
@@ -272885,7 +272114,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11285": {
       "id": "119/hr/11285",
@@ -272901,7 +272130,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11281": {
       "id": "119/hr/11281",
@@ -272917,7 +272146,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11287": {
       "id": "119/hr/11287",
@@ -272933,7 +272162,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11290": {
       "id": "119/hr/11290",
@@ -272949,7 +272178,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11274": {
       "id": "119/hr/11274",
@@ -272965,7 +272194,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11279": {
       "id": "119/hr/11279",
@@ -272981,7 +272210,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1690": {
       "id": "119/hres/1690",
@@ -272998,7 +272227,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11286": {
       "id": "119/hr/11286",
@@ -273014,7 +272243,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11306": {
       "id": "119/hr/11306",
@@ -273030,7 +272259,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11297": {
       "id": "119/hr/11297",
@@ -273046,7 +272275,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11294": {
       "id": "119/hr/11294",
@@ -273078,7 +272307,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11289": {
       "id": "119/hr/11289",
@@ -273094,7 +272323,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5884": {
       "id": "119/s/5884",
@@ -273110,7 +272339,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5878": {
       "id": "119/s/5878",
@@ -273126,7 +272355,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5882": {
       "id": "119/s/5882",
@@ -273142,7 +272371,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5883": {
       "id": "119/s/5883",
@@ -273158,7 +272387,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5886": {
       "id": "119/s/5886",
@@ -273174,7 +272403,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1691": {
       "id": "119/hres/1691",
@@ -273337,7 +272566,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11337": {
       "id": "119/hr/11337",
@@ -273401,7 +272630,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11349": {
       "id": "119/hr/11349",
@@ -273529,7 +272758,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11366": {
       "id": "119/hr/11366",
@@ -273769,7 +272998,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11336": {
       "id": "119/hr/11336",
@@ -273833,7 +273062,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11360": {
       "id": "119/hr/11360",
@@ -274025,7 +273254,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11359": {
       "id": "119/hr/11359",
@@ -274057,7 +273286,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11357": {
       "id": "119/hr/11357",
@@ -274329,7 +273558,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5915": {
       "id": "119/s/5915",
@@ -274601,7 +273830,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11383": {
       "id": "119/hr/11383",
@@ -274633,7 +273862,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11382": {
       "id": "119/hr/11382",
@@ -275001,7 +274230,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5930": {
       "id": "119/s/5930",
@@ -275435,7 +274664,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11397": {
       "id": "119/hr/11397",
@@ -275611,7 +274840,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1001": {
       "id": "119/sres/1001",
@@ -275743,7 +274972,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11346": {
       "id": "119/hr/11346",
@@ -275760,7 +274989,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11373": {
       "id": "119/hr/11373",
@@ -275776,7 +275005,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11270": {
       "id": "119/hr/11270",
@@ -275792,7 +275021,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5948": {
       "id": "119/s/5948",
@@ -275872,7 +275101,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11440": {
       "id": "119/hr/11440",
@@ -275984,7 +275213,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11461": {
       "id": "119/hr/11461",
@@ -276192,7 +275421,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11448": {
       "id": "119/hr/11448",
@@ -276496,7 +275725,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11459": {
       "id": "119/hr/11459",
@@ -277729,7 +276958,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1002": {
       "id": "119/sres/1002",
@@ -277745,7 +276974,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11521": {
       "id": "119/hr/11521",
@@ -277857,7 +277086,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11528": {
       "id": "119/hr/11528",
@@ -277890,7 +277119,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11493": {
       "id": "119/hr/11493",
@@ -278371,7 +277600,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11527": {
       "id": "119/hr/11527",
@@ -278867,7 +278096,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11560": {
       "id": "119/hr/11560",
@@ -279779,7 +279008,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5985": {
       "id": "119/s/5985",
@@ -279795,7 +279024,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11424": {
       "id": "119/hr/11424",
@@ -280115,7 +279344,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/6058": {
       "id": "119/s/6058",
@@ -280995,7 +280224,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/4313": {
       "id": "118/hr/4313",
@@ -281011,7 +280240,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/4349": {
       "id": "118/hr/4349",
@@ -281027,7 +280256,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/2630": {
       "id": "118/s/2630",
@@ -281043,7 +280272,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/2670": {
       "id": "118/hr/2670",
@@ -281059,7 +280288,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/2142": {
       "id": "118/s/2142",
@@ -281075,7 +280304,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/5202": {
       "id": "118/hr/5202",
@@ -281091,7 +280320,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/6329": {
       "id": "118/hr/6329",
@@ -281107,7 +280336,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/5069": {
       "id": "118/s/5069",
@@ -281123,7 +280352,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/5155": {
       "id": "118/s/5155",
@@ -281139,7 +280368,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/10090": {
       "id": "118/hr/10090",
@@ -281155,7 +280384,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hres/1593": {
       "id": "118/hres/1593",
@@ -281171,7 +280400,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/5595": {
       "id": "118/s/5595",
@@ -281188,7 +280417,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     }
   },
   "unresolved": [
@@ -290661,5 +289890,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2026-12-22T02:00:12Z"
+  "completed_at": "2026-12-22T03:47:01Z"
 }

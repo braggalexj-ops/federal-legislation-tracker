@@ -1,30 +1,30 @@
 # Legislative data feed
 
-Generated: 2026-12-22T01:57:04Z
-Collection completed: 2026-12-22T02:00:12Z
-Lookback start: 2026-12-15T01:57:04Z
+Generated: 2026-12-22T03:45:02Z
+Collection completed: 2026-12-22T03:47:01Z
+Lookback start: 2026-12-15T03:45:02Z
 Listing complete for requested queries: True
 
 ## Coverage
 - unique updated bills identified: 2533
 - pending at start: 1578
-- bills attempted: 324
-- complete endpoint sets: 324
-- cached complete records: 863
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 1187
 - identified with complete details: 1187
-- titles available: 324
-- official summaries available: 241
-- latest actions available: 324
-- new discovery events: 39
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1578
-- api requests: 1638
+- api requests: 11
 
 ## Daily scope coverage
-- target records: 567
-- complete records: 567
+- target records: 359
+- complete records: 359
 - pending records: 0
-- cached records: 243
+- cached records: 359
 - historical backfill pending: 1578
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
@@ -37,164 +37,6 @@ Listing complete for requested queries: True
 - Congress 118: 460 records; complete=True
 
 ## Newly detected events
-
-### 119/hr/197 — Lake Winnibigoshish Land Exchange Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/197
-Policy area: Public Lands and Natural Resources
-Current action: Message on Senate action sent to the House.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-01-03): Lake Winnibigoshish Land Exchange Act of 2025 This bill directs the Forest Service to exchange specified land along the shoreline of Lake Winnibigoshish (commonly known as Lake Winnie) in the Chippewa National Forest in Minnesota for specified land owned by Big Winnie Land and Timber, LLC (BWLT), if BWLT offers to make the exchange. The land acquired by the Forest Service must be added to and managed as part of Chippewa National Forest. The bill outlines requirements and conditions for the exchange. For example, the Forest Service must reserve an easement for road access to certain land in the forest. The bill also conditions the exchange on …
-- 2026-12-17 | action | historical_catchup | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632) | event 4e58d6cb4dda
-
-### 119/hr/2290 — World War II Women's Memorial Location Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2290
-Policy area: Public Lands and Natural Resources
-Current action: Senate agreed to the House amendments to Senate amendments 1 and 3 to H.R. 2290 by Voice Vote.
-Previous observed action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate.
-CRS summary excerpt (action date 2026-12-10): World War II Women's Memorial Location Act This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial. (The Reserve is shown in red on this map .) The Department of the Interior and the General Services Administration may not issue a construction permit for the commemorative work, and site preparation or construction may not begin, until Congress approves the final site and design.
-- 2026-12-17 | action | historical_catchup | Measure laid before Senate by unanimous consent. (consideration: CR S6638-6639) | event 623ef063c009
-- 2026-12-17 | action | historical_catchup | Cloture motion on the motion to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 presented in Senate. (CR S6638) | event 6519d916fb6c
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 made in Senate. (CR S6638) | event 8b733cdbc110
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany H.R. 2290 with instructions to report back forthwith with the following amendment (SA 7127) made in Senate. (CR S6639) | event b1b85e37f598
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to Senate amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made in Senate. (CR S6638) | event f90eef37bbe0
-
-### 119/hr/3187 — To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/3187
-Policy area: Public Lands and Natural Resources
-Current action: Message on Senate action sent to the House.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-09-15): This bill directs the Forest Service to convey approximately one acre of land to Perry County, Arkansas, upon the request of the county. The county must use the land for public purposes, such as supporting education and youth development. If it ceases to be used for such purposes, then the property must, at the discretion of the Forest Service, revert to the United States. The exact acreage of land to be conveyed must be determined by a survey satisfactory to the Forest Service. The conveyance must be subject to valid existing rights, made without consideration, made by quitclaim deed, and subject to other terms and conditions that the Forest…
-- 2026-12-17 | action | historical_catchup | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632) | event 3e78d754f12a
-
-### 119/hr/7613 — ROTOR Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/7613
-Policy area: Transportation and Public Works
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-12-11): Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight. As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC). The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement to require the use of ADS-B Out as the default practice for DOD helico…
-- 2026-12-16 | action | historical_catchup | Mr. Graves moved that the House suspend the rules and agree to the Senate amendment. (consideration: CR H7308-7327, H7506-7507) | event dca4b7878672
-- 2026-12-16 | action | historical_catchup | On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324) | event f05a2e18f61f
-
-### 119/s/1350 — A bill to modify the boundaries of the Talladega National Forest, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1350
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-10-27): This bill expands the boundaries of the Talladega National Forest to include approximately 50,000 acres within Talladega, Clay, and Coosa Counties in Alabama. The Forest Service may acquire land, waters, and property interests within the expanded boundaries. The Forest Service may only acquire land from a willing seller by donation, exchange, or purchase using donated or appropriated funds.
-- 2026-12-21T15:26:49Z | summary_publication | administrative_summary_update | summary_publication | event 06728d6e56cb
-
-### 119/s/1353 — A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1353
-Policy area: Armed Forces and National Security
-Current action: Senate agreed, under the order of 12/20/2026, having achieved 60 votes in the affirmative, to the House amendment to S. 1353 by Yea-Nay Vote. 73 - 25. Record Vote Number: 339.
-Previous observed action: Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate.
-CRS summary excerpt (action date 2025-04-08): This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.
-- 2026-12-16 | action | historical_catchup | On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501) | event 12e2ce5a7262
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to refer to Senate Committee on Energy and Natural Resources the House message to accompany S. 1353 with instructions to report back forthwith with the following amendment (SA 7122) made in Senate. (CR S6635) | event 27ee6cd6296a
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendment to S. 1353 made in Senate. (CR S6635) | event 3d3c57bafce2
-- 2026-12-17 | action | historical_catchup | Measure laid before Senate by unanimous consent. (consideration: CR S6635) | event 569efcc5632d
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendment to S. 1353 with an amendment (SA 7120) made in Senate. (CR S6635) | event b1fb5950cb8b
-- 2026-12-16 | action | historical_catchup | Considered under suspension of the rules. (consideration: CR H7500-7505) | event be45c3694068
-- 2026-12-17 | action | historical_catchup | Cloture motion on the motion to concur in the House amendment to S. 1353 presented in Senate. (CR S6635) | event c5423bfcef76
-
-### 119/s/1680 — Virginia Wilderness Additions Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1680
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-10-27): Virginia Wilderness Additions Act of 2025 This bill adds approximately 1,000 acres in the George Washington and Jefferson National Forest to the Rough Mountain Wilderness and designates approximately 4,600 acres in the forest as a potential wilderness area for incorporation into the Rich Hole Wilderness. The added acres and the designated acres are located in Bath County, Virginia. The Forest Service may use motorized equipment and mechanized transport in the potential wilderness area until it is incorporated into the Rich Hole Wilderness in order to enhance natural ecosystems by implementing certain activities to improve water quality and aq…
-- 2026-12-21T15:35:17Z | summary_publication | administrative_summary_update | summary_publication | event 79da6747d997
-
-### 119/s/1744 — PORCUPINE Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1744
-Policy area: International Affairs
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-11): Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products. The bill also authorizes the reduction of charges for the nonrecurring costs of major defense equipment that would significantly advance U.S. interests in standardization with the armed forces of Taiwan. Among other elements, the bill provides that the consent of the President is not needed for the tra…
-- 2026-12-16 | action | historical_catchup | On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7290-7291) | event 2b8cbaaf6c94
-- 2026-12-16 | action | historical_catchup | Considered under suspension of the rules. (consideration: CR H7290-7292) | event 7c1fb2e9ac6c
-
-### 119/s/2437 — Snow Water Supply Forecasting Program Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2437
-Policy area: Water Resources Development
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-10-01): Snow Water Supply Forecasting Reauthorization Act of 2026 This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states. The bill directs Reclamation to incorporate, to the greatest extent practicable, information from technologies that provide complete integration of accurate, timely, and spatially complete snowpack measurements and models when determining water supply forecasts or allocations to federal water contractors. Addition…
-- 2026-12-16 | action | historical_catchup | On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7300-7301) | event 3d546de36ef8
-- 2026-12-16 | action | historical_catchup | Considered under suspension of the rules. (consideration: CR H7300-7302) | event 4222aed7c39f
-
-### 119/s/2440 — A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2440
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-10-27): This bill directs the Forest Service to convey approximately 310.7 acres of land within the Homochitto National Forest in Franklin County, Mississippi, to the Scenic Rivers Development Alliance, an instrumentality of the State of Mississippi. The alliance must use the land for public recreation and fish and wildlife habitat. The alliance must pay for the land in cash in an amount equal to the fair market value of the land. The alliance must also pay at closing any reasonable appraisal, survey, and closing costs. The alliance may not subsequently convey the land to a nonpublic entity, nor subdivide the land into residential lots. The conveyanc…
-- 2026-12-17 | action | historical_catchup | Measure laid before Senate by unanimous consent. (consideration: CR S6633-6634) | event 3c183100e6ad
-- 2026-12-17 | action | historical_catchup | The committee substitute as amended agreed to by Unanimous Consent. (text: CR S6633-6634) | event cb535ae2cb81
-- 2026-12-17 | action | historical_catchup | Passed Senate with an amendment by Unanimous Consent. (text: CR S6634) | event dde55c46d7bd
-- 2026-12-21T16:32:40Z | summary_publication | administrative_summary_update | summary_publication | event eaa905a6d869
-
-### 119/s/3004 — Upper Price River Watershed Project Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3004
-Policy area: Public Lands and Natural Resources
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 487.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-07-23): Upper Price River Watershed Project Act of 2026 This bill directs the Bureau of Land Management to convey approximately 124.23 acres of land to the City of Price, Utah. The city must use the land for public purposes, such as the construction of a reservoir and related infrastructure.
-- 2026-12-21T15:46:25Z | summary_publication | administrative_summary_update | summary_publication | event ac51d9b511c1
-
-### 119/s/3798 — Safe Access to Cash Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3798
-Policy area: Crime and Law Enforcement
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-30): Safe Access to Cash Act of 2026 This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM. A violation is punishable by a fine, a prison term of up to 20 years, or both. The bill also makes it unlawful to (1) tamper with, damage, remove, or steal an ATM without authorization and remove money or property from the ATM with the intent to steal it; or (2) receive, possess, conceal, store, barter, sell, or dispose of any money or property stolen from the ATM. …
-- 2026-12-16 | action | historical_catchup | On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7281) | event e569cbfbabc1
-- 2026-12-16 | action | historical_catchup | Considered under suspension of the rules. (consideration: CR H7281-7283) | event ed2a0bfe1954
-
-### 119/s/3923 — Weather Research and Forecasting Innovation Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3923
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-11-11): Weather Research and Forecasting Innovation Reauthorization Act of 2026 This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA). The bill also requires NOAA to establish programs that support weather forecasting technology, includ…
-- 2026-12-21T21:01:00Z | summary_publication | administrative_summary_update | summary_publication | event c31e92ff0bd1
-
-### 119/s/4009 — Falun Gong and Victims of Forced Organ Harvesting Protection Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4009
-Policy area: International Affairs
-Current action: Presented to President.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-29): Falun Gong and Victims of Forced Organ Harvesting Protection Act This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance. The Department of State must report on the organ transplant poli…
-- 2026-12-16 | action | historical_catchup | On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H7292-7293) | event 262431463a47
-- 2026-12-16 | action | historical_catchup | Considered under suspension of the rules. (consideration: CR H7292-7295) | event 86c78823b154
-
-### 119/s/4668 — Protect College Sports Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4668
-Policy area: Sports and Recreation
-Current action: Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.
-Previous observed action: Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate.
-CRS summary excerpt (action date 2026-09-29): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as passed by the Senate. Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black C…
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to refer to Senate Committee on Commerce, Science, and Transportation the House message to accompany S. 4668 with instructions to report back forthwith with the following amendment (SA 7117) made in Senate. (CR S6629-6630) | event 209c16737d81
-- 2026-12-17 | action | historical_catchup | Cloture motion on the motion to concur in the House amendments to S. 4668 presented in Senate. (CR S6629) | event 456fb49c2068
-- 2026-12-17 | action | historical_catchup | Measure laid before Senate by unanimous consent. (consideration: CR S6629-6630) | event 95d65c8d9f20
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to S. 4668 made in Senate. (CR S6629) | event ad08d0866e75
-- 2026-12-17 | action | historical_catchup | Motion by Senator Thune to concur in the House amendments to S. 4668 with an amendment (SA 7115) made in Senate. (CR S6629) | event f39564d19527
-
-### 119/s/638 — A bill to amend the Act of June 22, 1948.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/638
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-10-27): This bill prevents decreases in annual payments provided to Cook, Lake, and Saint Louis Counties in Minnesota for national forest lands in the Boundary Waters Canoe Area Wilderness. Specifically, the bill modifies the formula created under the Thye-Blatnik Act that the Department of the Treasury uses to determine the amount of the payments. Treasury must base the payments on the highest fair appraised value, including historical fair appraised values, rather than on the fair appraised value of the land.
-- 2026-12-17 | action | historical_catchup | Passed Senate without amendment by Unanimous Consent. (consideration: CR S6632; text: CR S6632) | event a2a5bb8f7f69
-
-### 119/s/855 — Royalty Transparency Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/855
-Policy area: Government Operations and Politics
-Current action: Held at the desk.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-16 | action | historical_catchup | Measure laid before Senate by unanimous consent. (consideration: CR S6601-6602) | event 1829b0167a31
 
 
 ## Unresolved records
