@@ -1,441 +1,1182 @@
 # Legislative data feed
 
-Generated: 2026-12-23T03:44:59Z
-Collection completed: 2026-12-23T03:48:54Z
-Lookback start: 2026-12-16T03:44:59Z
+Generated: 2026-12-23T23:30:46Z
+Collection completed: 2026-12-23T23:40:13Z
+Lookback start: 2026-12-16T23:30:46Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 2275
-- pending at start: 1528
-- bills attempted: 94
-- complete endpoint sets: 94
-- cached complete records: 1429
-- identified with complete details: 1523
-- titles available: 94
-- official summaries available: 47
-- latest actions available: 94
-- new discovery events: 378
+- unique updated bills identified: 2397
+- pending at start: 1525
+- bills attempted: 390
+- complete endpoint sets: 390
+- cached complete records: 1371
+- identified with complete details: 1761
+- titles available: 390
+- official summaries available: 268
+- latest actions available: 390
+- new discovery events: 174
 - new introductions detected: 0
-- pending records: 1525
-- api requests: 481
+- pending records: 1501
+- api requests: 1961
 
 ## Daily scope coverage
-- target records: 550
-- complete records: 550
+- target records: 862
+- complete records: 862
 - pending records: 0
-- cached records: 456
-- historical backfill pending: 1525
+- cached records: 472
+- historical backfill pending: 1501
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1498/2050 identified records with complete details; 2050 listing actions; 1001 pending.
-- Congress 118: 25/225 identified records with complete details; 225 listing actions; 524 pending.
+- Congress 119: 1599/2057 identified records with complete details; 2057 listing actions; 1001 pending.
+- Congress 118: 162/340 identified records with complete details; 340 listing actions; 500 pending.
 
 ## Source queries
-- Congress 119: 2050 records; complete=True
-- Congress 118: 225 records; complete=True
+- Congress 119: 2057 records; complete=True
+- Congress 118: 340 records; complete=True
 
 ## Newly detected events
 
-### 119/s/1383 — Veterans Accessibility Advisory Committee Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1383
+### 119/hjres/223 — Providing for the appointment of Christine Udvar-Hazy as a citizen regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/223
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7515) | event 1b280992c5cc
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 4d631d7e2694
+- 2026-12-22 | action | recent_date | Presented to President. | event 537902d90684
+
+### 119/hjres/224 — Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/224
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-22 | action | recent_date | Presented to President. | event 47568c520618
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7515) | event f73db0a1129f
+
+### 119/hjres/225 — Providing for the appointment of James Dicke II as a citizen regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/225
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 37b4d8612482
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7515) | event 9c16bc14d924
+- 2026-12-22 | action | recent_date | Presented to President. | event bf6c57b2652f
+
+### 119/hjres/226 — Providing for the appointment of Hope Eccles as a citizen regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/226
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 6421e2701696
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7515) | event 87fc7b36b0d3
+- 2026-12-22 | action | recent_date | Presented to President. | event ae330c62ed1e
+
+### 119/hjres/227 — Providing for the reappointment of Franklin D. Raines as a citizen Regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/227
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7515-7516) | event 426fb49f260f
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event d531bb030f85
+- 2026-12-22 | action | recent_date | Presented to President. | event d7f76f028884
+
+### 119/hjres/228 — Providing for the reappointment of Denise O’Leary as a citizen Regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/228
+Policy area: Arts, Culture, Religion
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 1151dc218068
+- 2026-12-22 | action | recent_date | Presented to President. | event 1cfaef7bb963
+- 2026-12-16 | action | historical_catchup | Passed House: On passage Passed without objection. (text: CR H7516) | event bd7e278a6581
+
+### 119/hr/10136 — Crossett Experimental Forest Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10136
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-10-29): Crossett Experimental Forest Act of 2026 This bill directs the Forest Service, upon the request of the State of Arkansas, to convey the Crossett Experimental Forest, the R.R. Reynolds Research Natural Area, and associated facilities to the state. Upon the conveyance, Arkansas must designate the land as the Crossett Experimental State Forest. In order to retain the land, Arkansas must use the land for forest research, education, and demonstration purposes in a manner consistent with the historic research mission of the forest; and use the forest in coordination with the University of Arkansas at Monticello and the University of Arkansas Divisi…
+- 2026-12-22 | action | recent_date | Presented to President. | event e475e9265090
+
+### 119/hr/10159 — To authorize the Secretary of the Army to convey to the State of North Carolina a certain parcel of real property located at Fort Bragg, North Carolina, on which the State shall construct a veterans’ State home, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10159
+Policy area: Armed Forces and National Security
+Current action: Became Public Law No: 119-146.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-20): This act authorizes the Department of the Army to transfer, without compensation or other consideration, all right, title, and interest to a specified 20-acre parcel of land on Fort Bragg to the State of North Carolina for the purpose of constructing a state home under the jurisdiction of the North Carolina Department of Military and Veterans Affairs. (A state home is a home established by a state for veterans who are disabled by age, disease, or otherwise and are incapable of earning a living because of such disability. The term also includes a home that furnishes nursing home care for veterans.) Specifically, the act authorizes the conveyan…
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event c244bfaee2aa
+- 2026-12-23T17:58:09Z | summary_publication | administrative_summary_update | summary_publication | event fa0eb81e386b
+
+### 119/hr/1045 — Utah Wildfire Research Institute Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1045
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-15): Utah Wildfire Research Institute Act of 2025 This bill requires the establishment of a Southwest Ecological Restoration Institute in Utah. Such institutes currently exist in Arizona, New Mexico, and Colorado and promote the use of adaptive ecosystem management to reduce the risk of wildfires and restore the health of forest and woodland ecosystems.
+- 2026-12-22 | action | recent_date | Presented to President. | event 51c2f759553c
+
+### 119/hr/11270 — Farm, Food, and National Security Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11270
+Policy area: Agriculture and Food
+Current action: Presented to President.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-12-09): Farm, Food, and National Security Act of 2026 This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other animals, and foreign investments in U.S. agricultural land. The bill also delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment err…
+- 2026-12-18 | action | historical_catchup | Considered by Senate. | event 8a47c628c54d
+- 2026-12-17 | action | historical_catchup | Considered by Senate. (consideration: CR S6637) | event 92b223e1aacc
+
+### 119/hr/11373 — To amend the Internal Revenue Code of 1986 to make corrections and clarifications relating to the SECURE 2.0 Act of 2022.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11373
+Policy area: Taxation
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-13): The following analysis is based on draft bill text that was made available by the House of Representatives. This bill makes various changes to federal tax administration, services, and dispute resolution; extends the statute of limitations applicable to fraud claims involving certain unemployment insurance programs established during the COVID-19 pandemic; and makes technical corrections and other changes to various retirement plan provisions enacted in the SECURE 2.0 Act of 2022 (Division T of the Consolidated Appropriations Act, 2023). Specifically, the bill expands electronic federal tax return filing; requires the Internal Revenue Service…
+- 2026-12-22 | action | recent_date | Presented to President. | event d56316277930
+
+### 119/hr/11424 — Sam Graves Water Resources Development Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11424
+Policy area: Water Resources Development
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-15): Sam Graves Water Resources Development Act of 2026 This bill authorizes or modifies certain water resource infrastructure projects and programs of the U.S. Army Corps of Engineers and a variety of programs of the Environmental Protection Agency (EPA). It also addresses oversight of public buildings. The bill authorizes or modifies various water resources feasibility studies and projects of the Corps of Engineers, such as studies or projects to maintain harbors, make certain waterways more navigable, reduce flood and storm damage, support water supply and storage projects, support dam safety, restore ecosystems and conserve fish and wildlife, …
+- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 416 - 4 (Roll no. 368). (text: CR H7327-7390) | event 2786cde0b08c
+- 2026-12-22 | action | recent_date | Presented to President. | event a800702f5fff
+
+### 119/hr/11485 — Quantum-GUARD Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11485
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event f5d66670b2bb
+
+### 119/hr/11497 — Federal AI Regulator Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11497
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 8722a741c84d
+
+### 119/hr/11498 — Creating Positive College Campus Racial Climates Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11498
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 759be21be3b1
+
+### 119/hr/11499 — To amend title 5, United States Code, to allow certain individuals with a sudden, severe illness to continue life insurance under chapter 87 of such title in retirement, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11499
+Policy area: Unverified
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event ffe1f687f97e
+
+### 119/hr/11513 — Payments Modernization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11513
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 78f3db17de86
+
+### 119/hr/11514 — To prohibit the U.S. Army Corps of Engineers from excluding certain measures from consideration in carrying out the study for ecosystem restoration, Imperial Streams Salton Sea, California, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11514
+Policy area: Unverified
+Current action: Referred to the House Committee on Transportation and Infrastructure.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 72366d8fcd68
+
+### 119/hr/11518 — Medical Innovation Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11518
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 63b1a067b46c
+
+### 119/hr/11520 — Empty Cells to Community Assets Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11520
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 7891a00ee1fe
+
+### 119/hr/11524 — Advancing Grid Storage Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11524
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 968b5ddaa97f
+
+### 119/hr/11525 — S.T.O.R.A.G.E. Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11525
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 8ebecb3e46db
+
+### 119/hr/11526 — Protecting Access to Therapy for Higher Education Students Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11526
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event e21d0a17134c
+
+### 119/hr/11527 — EXIM Commercial Maritime Vessels Strategy Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11527
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 0fa8ba746557
+
+### 119/hr/11529 — No Russian Agriculture and Energy Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11529
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event ee255ee2ec79
+
+### 119/hr/11530 — Boosting EXIM In Sub-Saharan Africa Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11530
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event 615644344819
+
+### 119/hr/11531 — EXIM Bank Reauthorization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11531
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in House | event b5984e33b650
+
+### 119/hr/11552 — Tribal Family Fairness Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11552
+Policy area: Unverified
+Current action: Referred to the House Committee on Ways and Means.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event e08e79f1028b
+
+### 119/hr/11561 — Good Samaritan Health Professionals Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11561
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event d8f008898445
+
+### 119/hr/11562 — Coverage Reciprocity for Pediatric Oncology Services Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11562
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event a455421a6a49
+
+### 119/hr/131 — Finish the Arkansas Valley Conduit Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/131
+Policy area: Water Resources Development
+Current action: The Chair directed the Clerk to notify the Senate of the action of the House.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-01-03): Finish the Arkansas Valley Conduit Act This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 4ed876b12e94
+
+### 119/hr/1628 — 761st Tank Battalion Congressional Gold Medal Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1628
+Policy area: Finance and Financial Sector
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-02-26): 761st Tank Battalion Congressional Gold Medal Act This bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit. Following the award of the gold medal, the gold medal shall be given to the National Museum of African American History and Culture where it shall be available for display and research.
+- 2026-12-22 | action | recent_date | Presented to President. | event 31cb63f3297a
+
+### 119/hr/1669 — To amend the Public Health Service Act to reauthorize the Stop, Observe, Ask, and Respond to Health and Wellness Training Program.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1669
+Policy area: Health
+Current action: Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-30): This bill reauthorizes through FY2028 the Stop, Observe, Ask, and Respond (SOAR) to Health and Wellness Training Program, which is administered by the National Human Trafficking Training and Technical Assistance Center in the Department of Health and Human Services. The program provides training for health care and social service providers on how to identify and support those who have experienced or are at risk of experiencing human trafficking.
+- 2026-12-23T20:03:05Z | summary_publication | administrative_summary_update | summary_publication | event 867455084dc1
+
+### 119/hr/1729 — Bolts Ditch Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1729
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-02-27): Bolts Ditch Act This bill allows additional entities—the Eagle River Water and Sanitation District and the Upper Eagle Regional Water Authority—to access and use the Bolts Ditch and its headgate within the Holy Cross Wilderness in Colorado for the purposes of the diversion of water and use, maintenance, and repair of such ditch and headgate.
+- 2026-12-22 | action | recent_date | Presented to President. | event 157c8bd1e109
+
+### 119/hr/1964 — Las Cruces Bataan Memorial Clinic Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1964
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-03-06): Las Cruces Bataan Memorial Clinic Act This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Las Cruces, New Mexico, as the Las Cruces Bataan Memorial Clinic.
+- 2026-12-22 | action | recent_date | Presented to President. | event 32e139206c76
+
+### 119/hr/197 — Lake Winnibigoshish Land Exchange Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/197
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-01-03): Lake Winnibigoshish Land Exchange Act of 2025 This bill directs the Forest Service to exchange specified land along the shoreline of Lake Winnibigoshish (commonly known as Lake Winnie) in the Chippewa National Forest in Minnesota for specified land owned by Big Winnie Land and Timber, LLC (BWLT), if BWLT offers to make the exchange. The land acquired by the Forest Service must be added to and managed as part of Chippewa National Forest. The bill outlines requirements and conditions for the exchange. For example, the Forest Service must reserve an easement for road access to certain land in the forest. The bill also conditions the exchange on …
+- 2026-12-22 | action | recent_date | Presented to President. | event ec541af69060
+
+### 119/hr/2071 — Save Our Shrimpers Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2071
+Policy area: Foreign Trade and International Finance
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-03-11): Save Our Shrimpers Act This bill prohibits federal funds from being made available to international financial institutions (e.g., the International Monetary Fund) for financing activities related to foreign shrimp farms. The bill also requires an annual report on compliance by U.S. leadership of international financial institutions with policies to oppose financing for certain commodities or minerals. Specifically, the bill requires the Department of the Treasury to condition any provision of federal funds to an international financial institution on the requirement that the funds not be used to finance any activity related to shrimp farming,…
+- 2026-12-22 | action | recent_date | Presented to President. | event ac3ad99a8889
+
+### 119/hr/2159 — Count the Crimes to Cut Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2159
+Policy area: Crime and Law Enforcement
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-03-14): Count the Crimes to Cut Act of 2025 This bill establishes public databases of federal criminal offenses. Specifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses. Additionally, the bill requires federal agencies to report on and create public databases of criminal regulatory offenses that they enforce.
+- 2026-12-22 | action | recent_date | Presented to President. | event 0bbb0fb01ec0
+
+### 119/hr/2290 — World War II Women's Memorial Location Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2290
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-10): World War II Women's Memorial Location Act This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial. (The Reserve is shown in red on this map .) The Department of the Interior and the General Services Administration may not issue a construction permit for the commemorative work, and site preparation or construction may not begin, until Congress approves the final site and design.
+- 2026-12-22 | action | recent_date | Presented to President. | event 8754392ffb49
+
+### 119/hr/2295 — WING Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2295
+Policy area: Science, Technology, Communications
+Current action: Referred to the House Committee on Science, Space, and Technology.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-24): Weather Innovation for the Next Generation Act of 2025 or the WING Act of 2025 This bill requires the National Weather Service (NWS) to carry out a program to develop and evaluate technologies to mitigate the impact of physical obstructions on weather radar. Under the bill, obstructions include wind turbines and buildings that disrupt or limit the effectiveness of weather radar systems. The NWS must coordinate with the Oceanic and Atmospheric Research division of the National Oceanic and Atmospheric Administration in establishing the program. In carrying out the program, the NWS must identify and test existing technologies and research and de…
+- 2026-12-23T18:37:21Z | summary_publication | administrative_summary_update | summary_publication | event a10daf381424
+
+### 119/hr/2296 — National Weather Service Communications Improvement Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2296
+Policy area: Science, Technology, Communications
+Current action: Referred to the House Committee on Science, Space, and Technology.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-24): National Weather Service Communications Improvement Act This bill requires the National Weather Service (NWS) to replace its NWSChat messaging system with a commercial off-the-shelf communications solution by October 1, 2027. (NWSChat is a messaging system used by NWS personnel to deliver information and support to government partners, emergency management and water resources management entities, and the media.) Among other requirements, the replacement system must be easy to use, similar to systems already in commercial use, and hosted on the public cloud.
+- 2026-12-23T17:26:09Z | summary_publication | administrative_summary_update | summary_publication | event 196df3c8f438
+
+### 119/hr/2306 — Adams Memorial-Great American Heroes Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2306
 Policy area: Government Operations and Politics
-Current action: Considered by Senate (Message from the House considered). (consideration: CR S1647)
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-02-11): Safeguard American Voter Eligibility Act or the SAVE America Act This bill requires individuals to provide documentary proof of U.S. citizenship when registering to vote, and requires photo identification to vote, in federal elections. Specifically, the bill prohibits states from accepting and processing an application to register to vote in a federal election unless the applicant presents documentary proof of U.S. citizenship. The bill specifies what documents are considered acceptable proof of U.S. citizenship, such as identification that complies with the REAL ID Act of 2005 that indicates U.S. citizenship, a valid U.S. passport, or a vali…
-- Unknown date | amendment_record | undated_baseline | SAMDT 4663 —  | event 004baa00bfdd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4467 —  | event 0098a3fd61f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4741 —  | event 00a0cab87f52
-- Unknown date | amendment_record | undated_baseline | SAMDT 4716 —  | event 00e174e0396f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4667 —  | event 019f8fdd7ac9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4406 —  | event 033b7d98e8c6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4769 —  | event 03faca33089d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4728 —  | event 058c15ecec4f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4630 —  | event 08b8b767d617
-- Unknown date | amendment_record | undated_baseline | SAMDT 4455 —  | event 09b97499f84b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4713 —  | event 0c8ac57ac6ce
-- Unknown date | amendment_record | undated_baseline | SAMDT 4635 —  | event 0e384025dc7a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4602 —  | event 0f1772f5789d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4666 —  | event 10164cc0a23a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4493 —  | event 10868927259f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4627 —  | event 116301a8a38c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4631 —  | event 11779118cfa7
-- Unknown date | amendment_record | undated_baseline | SAMDT 4529 —  | event 123d7d2033b5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4770 —  | event 128961034f38
-- Unknown date | amendment_record | undated_baseline | SAMDT 4402 —  | event 152bac0c3ac0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4572 —  | event 15791af8a257
-- Unknown date | amendment_record | undated_baseline | SAMDT 4628 —  | event 15c718e26adb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4491 —  | event 15cfe590147e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4591 —  | event 17183964aed0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4432 —  | event 17bd72536c32
-- Unknown date | amendment_record | undated_baseline | SAMDT 4544 —  | event 17ca7137a6aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 4753 —  | event 19f286ef4169
-- Unknown date | amendment_record | undated_baseline | SAMDT 4508 —  | event 1b29dddadd2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4607 —  | event 1bebe1738ddc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4514 —  | event 1c0930037438
-- Unknown date | amendment_record | undated_baseline | SAMDT 4717 —  | event 1c6f20ac28b2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4645 —  | event 1dedf5dc8ea8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4702 —  | event 1ecddc56af9e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4468 —  | event 1f422b8e7f26
-- Unknown date | amendment_record | undated_baseline | SAMDT 4515 —  | event 2008c2c68b8d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4401 —  | event 222be251599f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4721 —  | event 22b13da60ebf
-- Unknown date | amendment_record | undated_baseline | SAMDT 4675 —  | event 243922ca5b74
-- Unknown date | amendment_record | undated_baseline | SAMDT 4737 —  | event 26266c167ef8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4589 —  | event 27668bf582c0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4545 —  | event 2886846c5631
-- Unknown date | amendment_record | undated_baseline | SAMDT 4719 —  | event 2a54c2d26aeb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4532 —  | event 2b0729a26889
-- Unknown date | amendment_record | undated_baseline | SAMDT 4404 —  | event 2b56e09fc0fb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4600 —  | event 2b67335c87ea
-- Unknown date | amendment_record | undated_baseline | SAMDT 4411 —  | event 2c60d3d9c4c9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4549 —  | event 2f3b80059e62
-- Unknown date | amendment_record | undated_baseline | SAMDT 4650 —  | event 31d9d79acd6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4582 —  | event 3293589b6a09
-- Unknown date | amendment_record | undated_baseline | SAMDT 4409 —  | event 32f62492d61e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4693 —  | event 3333d11f7bd6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4759 —  | event 350705910ea8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4560 —  | event 362d57aa6e6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4573 —  | event 365c44d4825c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4460 —  | event 37459d644865
-- Unknown date | amendment_record | undated_baseline | SAMDT 4767 —  | event 379e22d35da2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4624 —  | event 390570e1c356
-- Unknown date | amendment_record | undated_baseline | SAMDT 4639 —  | event 393c22baec92
-- Unknown date | amendment_record | undated_baseline | SAMDT 4501 —  | event 39d07c8bdf94
-- Unknown date | amendment_record | undated_baseline | SAMDT 4546 —  | event 3b81725f7e97
-- Unknown date | amendment_record | undated_baseline | SAMDT 4483 —  | event 3b94535933f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4472 —  | event 3c009cf2a639
-- Unknown date | amendment_record | undated_baseline | SAMDT 4413 —  | event 3ca60d036c01
-- Unknown date | amendment_record | undated_baseline | SAMDT 4709 —  | event 3cfb8a5154a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4701 —  | event 3d787ccd3d76
-- Unknown date | amendment_record | undated_baseline | SAMDT 4497 —  | event 3e05396ef120
-- Unknown date | amendment_record | undated_baseline | SAMDT 4777 —  | event 40b9d0081eb8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4686 —  | event 40e4c0ae94d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4644 —  | event 413d542c8872
-- Unknown date | amendment_record | undated_baseline | SAMDT 4740 —  | event 41649fd44890
-- Unknown date | amendment_record | undated_baseline | SAMDT 4534 —  | event 418154ae7fb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4554 —  | event 41cf8ac32ac9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4646 —  | event 41d00cb3972e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4615 —  | event 42b88aa46f46
-- Unknown date | amendment_record | undated_baseline | SAMDT 4618 —  | event 4416734cc134
-- Unknown date | amendment_record | undated_baseline | SAMDT 4520 —  | event 443449b1c50a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4434 —  | event 4439f2629807
-- Unknown date | amendment_record | undated_baseline | SAMDT 4454 —  | event 443dafac736f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4677 —  | event 44f6ffb0fb96
-- Unknown date | amendment_record | undated_baseline | SAMDT 4638 —  | event 44fd3b7bfc65
-- Unknown date | amendment_record | undated_baseline | SAMDT 4461 —  | event 454198ebcbae
-- Unknown date | amendment_record | undated_baseline | SAMDT 4540 —  | event 45dcfafcb1b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4403 —  | event 46d072b3e889
-- Unknown date | amendment_record | undated_baseline | SAMDT 4498 —  | event 48151134a500
-- Unknown date | amendment_record | undated_baseline | SAMDT 4551 —  | event 48ce2d1123b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4451 —  | event 498d76e0a955
-- Unknown date | amendment_record | undated_baseline | SAMDT 4556 —  | event 4a0cb7a0e816
-- Unknown date | amendment_record | undated_baseline | SAMDT 4435 —  | event 4a0dd276497b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4648 —  | event 4a2bb1ee93e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4584 —  | event 4ae42865efe8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4672 —  | event 4bdb8ad24629
-- Unknown date | amendment_record | undated_baseline | SAMDT 4656 —  | event 4c1a11817ddc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4748 —  | event 4c501420e16c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4592 —  | event 4d1273a71209
-- Unknown date | amendment_record | undated_baseline | SAMDT 4617 —  | event 4dff004db051
-- Unknown date | amendment_record | undated_baseline | SAMDT 4706 —  | event 4e7d78ab963a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4513 —  | event 4eaf4ad16fa6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4511 —  | event 4f253bec2ab1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4708 —  | event 4f64eb24f0e2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4470 —  | event 4f861258bd4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4658 —  | event 4fa9e872b6a3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4538 —  | event 4fdc3d3fcecf
-- Unknown date | amendment_record | undated_baseline | SAMDT 4496 —  | event 4feaa65a8cb8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4561 —  | event 4ffeb54b64bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4768 —  | event 501970e9660f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4459 —  | event 504db990a5dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4771 —  | event 51806edfadbb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4509 —  | event 51f7dde24510
-- Unknown date | amendment_record | undated_baseline | SAMDT 4754 —  | event 526fc86f35ed
-- Unknown date | amendment_record | undated_baseline | SAMDT 4669 —  | event 53a5d51496ba
-- Unknown date | amendment_record | undated_baseline | SAMDT 4510 —  | event 53aaa905eadd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4446 —  | event 550263cbcc92
-- Unknown date | amendment_record | undated_baseline | SAMDT 4786 —  | event 560df5692c99
-- Unknown date | amendment_record | undated_baseline | SAMDT 4417 —  | event 5807ea1b0d73
-- Unknown date | amendment_record | undated_baseline | SAMDT 4476 —  | event 581ed6683902
-- Unknown date | amendment_record | undated_baseline | SAMDT 4565 —  | event 58c73a886f60
-- Unknown date | amendment_record | undated_baseline | SAMDT 4651 —  | event 58da5afdde06
-- Unknown date | amendment_record | undated_baseline | SAMDT 4758 —  | event 594d4e7faaaa
-- Unknown date | amendment_record | undated_baseline | SAMDT 4399 —  | event 595c45f80f93
-- Unknown date | amendment_record | undated_baseline | SAMDT 4437 —  | event 5a14b392b602
-- Unknown date | amendment_record | undated_baseline | SAMDT 4536 —  | event 5c0fa1477a9a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4616 —  | event 5c22a6a246dc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4530 —  | event 5cb2c5f380c2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4637 —  | event 5d5dff59df2b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4438 —  | event 5dc1d9507715
-- Unknown date | amendment_record | undated_baseline | SAMDT 4757 —  | event 5dfafef39c6b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4576 —  | event 5f2faa083fa2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4559 —  | event 5fa07ddea836
-- Unknown date | amendment_record | undated_baseline | SAMDT 4471 —  | event 5fd03de01379
-- Unknown date | amendment_record | undated_baseline | SAMDT 4739 —  | event 6043ae70b64f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4410 —  | event 60d2dc69b4a9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4613 —  | event 611888a7f1d8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4673 —  | event 613bdb7645f6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4727 —  | event 613db62b7525
-- Unknown date | amendment_record | undated_baseline | SAMDT 4548 —  | event 6153ff2d269a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4457 —  | event 619b32267da9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4581 —  | event 62837af4350a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4558 —  | event 629163279922
-- Unknown date | amendment_record | undated_baseline | SAMDT 4620 —  | event 62de1683fdf1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4475 —  | event 631b193a05cf
-- Unknown date | amendment_record | undated_baseline | SAMDT 4453 —  | event 6366fda88d8c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4506 —  | event 63c69cceff14
-- Unknown date | amendment_record | undated_baseline | SAMDT 4692 —  | event 63e7880bb0f5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4443 —  | event 640def713a82
-- Unknown date | amendment_record | undated_baseline | SAMDT 4687 —  | event 6420d62d91de
-- Unknown date | amendment_record | undated_baseline | SAMDT 4553 —  | event 64f0d17233d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4418 —  | event 6511c6e62532
-- Unknown date | amendment_record | undated_baseline | SAMDT 4456 —  | event 652b488b7ce1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4683 —  | event 66cffa9882bd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4533 —  | event 6759e27a12d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4595 —  | event 67d34aaf51c8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4507 —  | event 680ecf02e235
-- Unknown date | amendment_record | undated_baseline | SAMDT 4442 —  | event 6890319d8146
-- Unknown date | amendment_record | undated_baseline | SAMDT 4541 —  | event 69924e493925
-- Unknown date | amendment_record | undated_baseline | SAMDT 4760 —  | event 69cac06d4583
-- Unknown date | amendment_record | undated_baseline | SAMDT 4512 —  | event 6b31e79df3d1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4695 —  | event 6b66148ac623
-- Unknown date | amendment_record | undated_baseline | SAMDT 4697 —  | event 6c8eb30c730f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4599 —  | event 6e03e9d866b3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4743 —  | event 6e0a6a58d906
-- Unknown date | amendment_record | undated_baseline | SAMDT 4575 —  | event 71cf07d0e75f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4609 —  | event 723f3355e1b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4505 —  | event 72bf8e5d28d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4765 —  | event 7406fc003759
-- Unknown date | amendment_record | undated_baseline | SAMDT 4596 —  | event 744dffafac26
-- Unknown date | amendment_record | undated_baseline | SAMDT 4622 —  | event 7485721f58f4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4429 —  | event 74c2f133e530
-- Unknown date | amendment_record | undated_baseline | SAMDT 4655 —  | event 75d9378a55ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 4641 —  | event 76254fe54fb9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4751 —  | event 77d3561c1e9a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4487 —  | event 7812ff3435a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4590 —  | event 7932062a57f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4715 —  | event 7952279f43f3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4694 —  | event 7977be2826aa
-- Unknown date | amendment_record | undated_baseline | SAMDT 4712 —  | event 79c8ae6e7f1e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4776 —  | event 7a93051ebc86
-- Unknown date | amendment_record | undated_baseline | SAMDT 4734 —  | event 7ab77aaf22ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 4679 —  | event 7ad5912800a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4747 —  | event 7aea63508d7b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4736 —  | event 7c8c2578811d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4539 —  | event 7ca14d8031d6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4755 —  | event 7d0b4d276f11
-- Unknown date | amendment_record | undated_baseline | SAMDT 4580 —  | event 7d94b7510b98
-- Unknown date | amendment_record | undated_baseline | SAMDT 4594 —  | event 7da2076b14e3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4726 —  | event 7ded0593529a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4634 —  | event 7f2c5910912c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4562 —  | event 7f3480dd1352
-- Unknown date | amendment_record | undated_baseline | SAMDT 4537 —  | event 7fc7944db46c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4614 —  | event 82dff6a32c96
-- Unknown date | amendment_record | undated_baseline | SAMDT 4415 —  | event 8334c3a0c818
-- Unknown date | amendment_record | undated_baseline | SAMDT 4731 —  | event 838eace3dd22
-- Unknown date | amendment_record | undated_baseline | SAMDT 4657 —  | event 854154e4ac0a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4579 —  | event 861696a28f91
-- Unknown date | amendment_record | undated_baseline | SAMDT 4605 —  | event 86b0ec01d604
-- Unknown date | amendment_record | undated_baseline | SAMDT 4502 —  | event 8755940c2896
-- Unknown date | amendment_record | undated_baseline | SAMDT 4571 —  | event 87dd62bfae76
-- Unknown date | amendment_record | undated_baseline | SAMDT 4535 —  | event 882321ea43a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4428 —  | event 8872f38b6fdd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4444 —  | event 88b63d7e0e80
-- Unknown date | amendment_record | undated_baseline | SAMDT 4604 —  | event 8a97bd12b5ca
-- Unknown date | amendment_record | undated_baseline | SAMDT 4583 —  | event 8b19f816cf06
-- Unknown date | amendment_record | undated_baseline | SAMDT 4598 —  | event 8bc13a9cb452
-- Unknown date | amendment_record | undated_baseline | SAMDT 4660 —  | event 8c24df573b50
-- Unknown date | amendment_record | undated_baseline | SAMDT 4670 —  | event 8c54b0c7b319
-- Unknown date | amendment_record | undated_baseline | SAMDT 4412 —  | event 8c755aa6eef5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4752 —  | event 8c8ab2e723cd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4477 —  | event 8d80b4d6818d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4629 —  | event 8ef49329d701
-- Unknown date | amendment_record | undated_baseline | SAMDT 4738 —  | event 8f9cada90844
-- Unknown date | amendment_record | undated_baseline | SAMDT 4469 —  | event 903602d77222
-- Unknown date | amendment_record | undated_baseline | SAMDT 4730 —  | event 91582ae26503
-- Unknown date | amendment_record | undated_baseline | SAMDT 4688 —  | event 925ff44a6464
-- Unknown date | amendment_record | undated_baseline | SAMDT 4593 —  | event 934f15af9b5d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4481 —  | event 93f9126c13eb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4756 —  | event 953658f734cf
-- Unknown date | amendment_record | undated_baseline | SAMDT 4733 —  | event 96c35ffc9f2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4710 —  | event 96fcb057c600
-- Unknown date | amendment_record | undated_baseline | SAMDT 4474 —  | event 98333d108df5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4570 —  | event 9932957416ab
-- Unknown date | amendment_record | undated_baseline | SAMDT 4449 —  | event 99ce625300d0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4440 —  | event 9a0d06bf4d29
-- Unknown date | amendment_record | undated_baseline | SAMDT 4724 —  | event 9b9a6f8a4661
-- Unknown date | amendment_record | undated_baseline | SAMDT 4779 —  | event 9ba8b3bb1bb1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4564 —  | event 9c889aa38800
-- Unknown date | amendment_record | undated_baseline | SAMDT 4649 —  | event 9d77160cb85b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4782 —  | event 9dd55808b48b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4684 —  | event 9e188c6b9104
-- Unknown date | amendment_record | undated_baseline | SAMDT 4778 —  | event 9e557a8150d4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4439 —  | event 9e9c94962e04
-- Unknown date | amendment_record | undated_baseline | SAMDT 4705 —  | event 9ee0708e42bc
-- Unknown date | amendment_record | undated_baseline | SAMDT 4574 —  | event 9ef970a1e771
-- Unknown date | amendment_record | undated_baseline | SAMDT 4653 —  | event 9fcc6653a884
-- Unknown date | amendment_record | undated_baseline | SAMDT 4621 —  | event a09696ca1a27
-- Unknown date | amendment_record | undated_baseline | SAMDT 4518 —  | event a0e9445d7406
-- Unknown date | amendment_record | undated_baseline | SAMDT 4431 —  | event a0febca9d586
-- Unknown date | amendment_record | undated_baseline | SAMDT 4463 —  | event a51c2c126d82
-- Unknown date | amendment_record | undated_baseline | SAMDT 4700 —  | event a60ccea38576
-- Unknown date | amendment_record | undated_baseline | SAMDT 4787 —  | event a660645a20be
-- Unknown date | amendment_record | undated_baseline | SAMDT 4488 —  | event a714d49388c9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4425 —  | event a717dc4ffe97
-- Unknown date | amendment_record | undated_baseline | SAMDT 4680 —  | event a988d4584c85
-- Unknown date | amendment_record | undated_baseline | SAMDT 4678 —  | event a9c6c9a6d5d3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4473 —  | event aa221e7a6680
-- Unknown date | amendment_record | undated_baseline | SAMDT 4761 —  | event aa81e8bbb061
-- Unknown date | amendment_record | undated_baseline | SAMDT 4718 —  | event aaf2e405aac5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4611 —  | event ab2dc22e7633
-- Unknown date | amendment_record | undated_baseline | SAMDT 4479 —  | event ab35aac87ba8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4419 —  | event ab86a578fa9d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4524 —  | event abaf01940507
-- Unknown date | amendment_record | undated_baseline | SAMDT 4462 —  | event abd5b37c007a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4568 —  | event abd78cc769a4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4711 —  | event acb480d59242
-- Unknown date | amendment_record | undated_baseline | SAMDT 4735 —  | event ad817f4b922a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4661 —  | event adf1050655a2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4606 —  | event ae021ff1069d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4433 —  | event ae27b74891a8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4400 —  | event aed80b6e456c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4720 —  | event af94a26978c4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4569 —  | event afddfaf76a2a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4640 —  | event b05d916a14a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4714 —  | event b1ce24081243
-- Unknown date | amendment_record | undated_baseline | SAMDT 4610 —  | event b1ffafe1854e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4659 —  | event b432f6e9b81e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4676 —  | event b4cf1752ab39
-- Unknown date | amendment_record | undated_baseline | SAMDT 4745 —  | event b54509eaa38d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4436 —  | event b56733211a5c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4484 —  | event b654a221b468
-- Unknown date | amendment_record | undated_baseline | SAMDT 4729 —  | event b7bce53bd6b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4531 —  | event b7ca7040f722
-- Unknown date | amendment_record | undated_baseline | SAMDT 4441 —  | event b8921a00d051
-- Unknown date | amendment_record | undated_baseline | SAMDT 4681 —  | event b8a129570e67
-- Unknown date | amendment_record | undated_baseline | SAMDT 4516 —  | event b8ef65cd045c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4762 —  | event b9f998e14640
-- Unknown date | amendment_record | undated_baseline | SAMDT 4426 —  | event bb4f79c9c69e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4642 —  | event bb8f1cfb1032
-- Unknown date | amendment_record | undated_baseline | SAMDT 4450 —  | event bd146bd34d12
-- Unknown date | amendment_record | undated_baseline | SAMDT 4597 —  | event bd3f2b332170
-- Unknown date | amendment_record | undated_baseline | SAMDT 4485 —  | event bd5fbeff71ff
-- Unknown date | amendment_record | undated_baseline | SAMDT 4665 —  | event bd996ef7d4c7
-- Unknown date | amendment_record | undated_baseline | SAMDT 4528 —  | event bdc2bc2d5d1b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4452 —  | event be16e6786da2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4699 —  | event bf638497c54c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4586 —  | event c044408c53f9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4632 —  | event c0c596521915
-- Unknown date | amendment_record | undated_baseline | SAMDT 4525 —  | event c11b38527626
-- Unknown date | amendment_record | undated_baseline | SAMDT 4636 —  | event c1d96094f8a5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4526 —  | event c321f13b813c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4519 —  | event c3b5bea34af9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4499 —  | event c423f2b86d48
-- Unknown date | amendment_record | undated_baseline | SAMDT 4619 —  | event c45c54b45c4b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4643 —  | event c462b155a518
-- Unknown date | amendment_record | undated_baseline | SAMDT 4690 —  | event c71a09c6f4dd
-- Unknown date | amendment_record | undated_baseline | SAMDT 4458 —  | event c758248bc812
-- Unknown date | amendment_record | undated_baseline | SAMDT 4750 —  | event c8b1f5de9c71
-- Unknown date | amendment_record | undated_baseline | SAMDT 4503 —  | event c8cc74e53e0c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4647 —  | event c8de79d5ceaa
-- Unknown date | amendment_record | undated_baseline | SAMDT 4788 —  | event ca54104f2eb7
-- Unknown date | amendment_record | undated_baseline | SAMDT 4722 —  | event cb848c761d2c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4482 —  | event cbb915562e1a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4427 —  | event cbc7d9ca5ebb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4522 —  | event cd8de1f60961
-- Unknown date | amendment_record | undated_baseline | SAMDT 4662 —  | event cf34a7de998d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4527 —  | event cf720d6403db
-- Unknown date | amendment_record | undated_baseline | SAMDT 4682 —  | event cf72f993a5f2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4523 —  | event cf779cab5123
-- Unknown date | amendment_record | undated_baseline | SAMDT 4445 —  | event cfd3411db295
-- Unknown date | amendment_record | undated_baseline | SAMDT 4703 —  | event d0ad74e12b20
-- Unknown date | amendment_record | undated_baseline | SAMDT 4696 —  | event d0d3ccbaddeb
-- Unknown date | amendment_record | undated_baseline | SAMDT 4783 —  | event d33bbba5b136
-- Unknown date | amendment_record | undated_baseline | SAMDT 4555 —  | event d3a906cc66e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4566 —  | event d3be743efed0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4608 —  | event d4e52a5b5e88
-- Unknown date | amendment_record | undated_baseline | SAMDT 4781 —  | event d56774e29f48
-- Unknown date | amendment_record | undated_baseline | SAMDT 4685 —  | event d685d6b7a442
-- Unknown date | amendment_record | undated_baseline | SAMDT 4671 —  | event d6b3e189b2ec
-- Unknown date | amendment_record | undated_baseline | SAMDT 4698 —  | event d71ecd352ae1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4543 —  | event d7db589c75d9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4414 —  | event d87fc346394b
-- Unknown date | amendment_record | undated_baseline | SAMDT 4489 —  | event da30fa20cdf0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4466 —  | event db54883de019
-- Unknown date | amendment_record | undated_baseline | SAMDT 4603 —  | event dc66e40867bf
-- Unknown date | amendment_record | undated_baseline | SAMDT 4416 —  | event dcf48434faf1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4704 —  | event dd19ac7afe6e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4567 —  | event ddbbe0323292
-- Unknown date | amendment_record | undated_baseline | SAMDT 4766 —  | event dde3303f672f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4407 —  | event def89b279e75
-- Unknown date | amendment_record | undated_baseline | SAMDT 4587 —  | event df23a60e4de6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4557 —  | event df6d5e8ea097
-- Unknown date | amendment_record | undated_baseline | SAMDT 4490 —  | event e0bc60423b05
-- Unknown date | amendment_record | undated_baseline | SAMDT 4689 —  | event e33d7fa60bb7
-- Unknown date | amendment_record | undated_baseline | SAMDT 4447 —  | event e3825e4fa367
-- Unknown date | amendment_record | undated_baseline | SAMDT 4664 —  | event e3bf32e5162a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4746 —  | event e5f86ee4a983
-- Unknown date | amendment_record | undated_baseline | SAMDT 4764 —  | event e67fc7d256af
-- Unknown date | amendment_record | undated_baseline | SAMDT 4480 —  | event e76dd2040279
-- Unknown date | amendment_record | undated_baseline | SAMDT 4601 —  | event e77040429ace
-- Unknown date | amendment_record | undated_baseline | SAMDT 4547 —  | event e9277a9d06a1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4723 —  | event e9fde57f4dd7
-- Unknown date | amendment_record | undated_baseline | SAMDT 4749 —  | event ea66983bfa4c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4585 —  | event ea9233959cd4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4552 —  | event eb377fc10964
-- Unknown date | amendment_record | undated_baseline | SAMDT 4478 —  | event eb6d8ecb221d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4500 —  | event ebccc79762c3
-- Unknown date | amendment_record | undated_baseline | SAMDT 4405 —  | event ec961a9304e8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4633 —  | event eca1028a8923
-- Unknown date | amendment_record | undated_baseline | SAMDT 4652 —  | event edbce3c553e1
-- Unknown date | amendment_record | undated_baseline | SAMDT 4465 —  | event eec9cfd9c254
-- Unknown date | amendment_record | undated_baseline | SAMDT 4780 —  | event eecbad74ac84
-- Unknown date | amendment_record | undated_baseline | SAMDT 4430 —  | event ef0b7ff557e4
-- Unknown date | amendment_record | undated_baseline | SAMDT 4408 —  | event ef67ce90b914
-- Unknown date | amendment_record | undated_baseline | SAMDT 4763 —  | event efb36a4a60a6
-- Unknown date | amendment_record | undated_baseline | SAMDT 4674 —  | event f012e28a4f87
-- Unknown date | amendment_record | undated_baseline | SAMDT 4668 —  | event f06d668420fa
-- Unknown date | amendment_record | undated_baseline | SAMDT 4464 —  | event f0e761755b29
-- Unknown date | amendment_record | undated_baseline | SAMDT 4626 —  | event f138af7da24d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4691 —  | event f1a1816552a0
-- Unknown date | amendment_record | undated_baseline | SAMDT 4495 —  | event f721f4c836d8
-- Unknown date | amendment_record | undated_baseline | SAMDT 4725 —  | event f72da2a4aec5
-- Unknown date | amendment_record | undated_baseline | SAMDT 4623 —  | event f7e08db1f70f
-- Unknown date | amendment_record | undated_baseline | SAMDT 4492 —  | event f7f70a76b4b9
-- Unknown date | amendment_record | undated_baseline | SAMDT 4521 —  | event f7fcc572b9d2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4550 —  | event f85ea10c33db
-- Unknown date | amendment_record | undated_baseline | SAMDT 4563 —  | event f8c53b6dcaba
-- Unknown date | amendment_record | undated_baseline | SAMDT 4494 —  | event f9262f15a03e
-- Unknown date | amendment_record | undated_baseline | SAMDT 4588 —  | event f940d238eb5a
-- Unknown date | amendment_record | undated_baseline | SAMDT 4612 —  | event f9ecb488d553
-- Unknown date | amendment_record | undated_baseline | SAMDT 4654 —  | event f9f752bc6200
-- Unknown date | amendment_record | undated_baseline | SAMDT 4578 —  | event fa43c6000278
-- Unknown date | amendment_record | undated_baseline | SAMDT 4517 —  | event fa64eea58141
-- Unknown date | amendment_record | undated_baseline | SAMDT 4577 —  | event fa847bcd160d
-- Unknown date | amendment_record | undated_baseline | SAMDT 4448 —  | event fad4163e0fa2
-- Unknown date | amendment_record | undated_baseline | SAMDT 4486 —  | event fc3b1401a322
-- Unknown date | amendment_record | undated_baseline | SAMDT 4625 —  | event fd06def35839
-- Unknown date | amendment_record | undated_baseline | SAMDT 4742 —  | event fe1bf0df623c
-- Unknown date | amendment_record | undated_baseline | SAMDT 4504 —  | event ff574f681790
-- Unknown date | amendment_record | undated_baseline | SAMDT 4542 —  | event ffc67ed792cc
+Current action: Presented to President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-12-10): The Adams Memorial-Great American Heroes Act This bill extends through 2033 the Adams Memorial Commission, whose purpose is to establish a permanent memorial in Washington, DC, to honor John Adams and his legacy. The bill specifies that the Adams Memorial shall be located within the area specified by the Adams Memorial Commission in a February 25, 2025, map (i.e., south of the White House, adjacent to Ellipse Road and near Pennsylvania Avenue and 15th Street, Northwest). The bill requires the Commission to submit a report to Congress containing the final design of the Adams Memorial. The design shall not be authorized unless approved by a maj…
+- 2026-12-16 | action | historical_catchup | Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H7302-7303) | event 6f11741ad600
+- 2026-12-22 | action | recent_date | Presented to President. | event 8cb3d906ca31
 
-### 119/s/3723 — Western South Dakota Water Supply Project Feasibility Study Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3723
-Policy area: Water Resources Development
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 648.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Western South Dakota Water Supply Project Feasibility Study Act This bill directs the Bureau of Reclamation to study the feasibility of the Western South Dakota Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Western Dakota Regional Water System.
-- 2026-12-22T16:57:28Z | summary_publication | administrative_summary_update | summary_publication | event b5d1ddf1c6aa
+### 119/hr/2317 — Northern Nevada Economic Development and Conservation Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2317
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-04): Northern Nevada Economic Development and Conservation Act of 2026 This bill provides for the designation, conveyance, exchange, sale, or disposal of certain federal lands in Nevada. Additionally, federal land in Utah must be conveyed upon request to the city of St. George or the Washington County Water Conservancy District. Specifically, the bill provides for the transfer of federal lands in Nevada to the State of Nevada, counties (Douglas, Clark, Pershing, Elko, Storey, and Washoe Counties), cities (Carson City, City of Elko, the City of Fernley, the City of Sparks, the City of Reno, and the City of North Las Vegas), the Washoe County School…
+- 2026-12-22 | action | recent_date | Presented to President. | event 182acf51ec9e
 
-### 119/s/3736 — Dakota Mainstem Water Supply Project Feasibility Study Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3736
-Policy area: Water Resources Development
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 651.
+### 119/hr/2332 — SHARE Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2332
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-09-28): States Handling Access to Reciprocity for Employment Act of 2026 or the SHARE Act of 2026 This bill requires the Federal Bureau of Investigation to provide criminal history record information to a state occupational or professional licensing authority for the purpose of conducting background checks on individuals seeking a license to practice in an interstate compact member state. (Such interstate compacts are agreements between states that streamline the process for someone with an occupational or professional license in one state to practice within other compact states.) A state licensing authority may not share criminal history record info…
+- 2026-12-22 | action | recent_date | Presented to President. | event e78ce4d74dd0
+
+### 119/hr/2385 — CREATE AI Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2385
+Policy area: Science, Technology, Communications
+Current action: Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Project Feasibility Study Act This bill directs the Bureau of Reclamation to study the feasibility of constructing the Dakota Mainstem Water Supply Project, which proposes to supply municipal, rural, and industrial water from the Missouri River to the Dakota Mainstem Regional Water System service area in South Dakota, Iowa, Nebraska, and Minnesota.
-- 2026-12-22T17:07:00Z | summary_publication | administrative_summary_update | summary_publication | event 223d0055bc67
+CRS summary excerpt (action date 2026-12-14): Creating Resources for Every American To Experiment with Artificial Intelligence Act of 2026 or the CREATE AI Act of 2026 This bill formally authorizes the National Science Foundation (NSF) to make permanent an existing pilot program that shares artificial intelligence (AI) resources with researchers and educators. This program is known as the National Artificial Intelligence Research Resource (NAIRR). Specifically, if NSF determines that the NAIRR pilot program is successful, it must permanently establish the program in coordination with the National AI Initiative interagency committee. Under the bill, the NAIRR must connect U.S. researchers…
+- 2026-12-23T17:50:32Z | summary_publication | administrative_summary_update | summary_publication | event f7e380459711
+
+### 119/hr/2405 — The White Oak Resilience Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2405
+Policy area: Public Lands and Natural Resources
+Current action: Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-434, Part I.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-01-08): The White Oak Resilience Act This bill provides support for activities to restore white oak trees and certain forests that are in decline. Specifically, the bill provides statutory authority for the White Oak Restoration Initiative Coalition, currently known as the White Oak Initiative. The bill enumerates the duties of the coalition, which is a group of federal, state, tribal, local, private, and nongovernmental organizations that collaborate to improve the growth of white oak. The bill allows certain private funding to support the coalition's work. The bill also directs the Forest Service to establish a pilot program to restore white oak in…
+- 2026-12-23T15:53:25Z | summary_publication | administrative_summary_update | summary_publication | event eeec455376c5
+
+### 119/hr/2488 — To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2488
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-03-31): This bill designates the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the "Grantland Johnson Post Office".
+- 2026-12-22 | action | recent_date | Presented to President. | event 557c7ef3e37a
+
+### 119/hr/255 — To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the "Lieutenant General Bernie Mittemeyer VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/255
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-01-09): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.
+- 2026-12-22 | action | recent_date | Presented to President. | event 54facc6652bd
+
+### 119/hr/2625 — VERY Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2625
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-04-03): Veterans Employment Readiness Yield Act of 2025 or the VERY Act of 2025 This bill revises terminology used under the Veteran Readiness and Employment program, specifically by replacing the use of employment handicap with employment barrier .
+- 2026-12-22 | action | recent_date | Presented to President. | event ade20bfd6749
+
+### 119/hr/2709 — Save Our Sequoias Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2709
+Policy area: Environmental Protection
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-04-08): Save Our Sequoias Act This bill provides for the conservation of giant sequoia trees ( Sequoiadendron giganteum ) in California. Specifically, it provides statutory authority for the Giant Sequoia Lands Coalition and outlines the coalition's duties. The coalition must submit a Giant Sequoia Health and Resiliency Assessment and annually update it. The information from the assessment must be made available so the information can be integrated into certain other plans. The coalition must also create and maintain a website that contains the assessment, educational materials, searchable information about individual giant sequoia groves, and a sear…
+- 2026-12-22 | action | recent_date | Presented to President. | event 3e548cadb1ea
+
+### 119/hr/2768 — Benton MacKaye National Scenic Trail Feasibility Study Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2768
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-02): Benton MacKaye National Scenic Trail Feasibility Study Act of 2026 This bill requires the Department of Agriculture to study the feasibility of designating the Benton MacKaye Trail (located in Georgia, Tennessee, and North Carolina) as a national scenic trail.
+- 2026-12-22 | action | recent_date | Presented to President. | event 6b232dd0e1e0
+
+### 119/hr/2805 — PLAN for Broadband Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2805
+Policy area: Science, Technology, Communications
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-14): Proper Leadership to Align Networks for Broadband Act or the PLAN for Broadband Act This bill requires the National Telecommunications and Information Administration (NTIA) to develop and implement a national strategy to improve the coordination and management of federal broadband programs to meet the goal of providing high-speed, affordable broadband service across the United States. The strategy must also address barriers, costs, and administrative burdens for state, local, and tribal governments participating in these programs. The NTIA must also develop and publish for public comment a plan for the implementation of the national strategy.…
+- 2026-12-22 | action | recent_date | Presented to President. | event 6fb5995bc64e
+- 2026-12-23T17:29:39Z | summary_publication | administrative_summary_update | summary_publication | event 98cb56f0a954
+
+### 119/hr/3100 — CHILD Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3100
+Policy area: Crime and Law Enforcement
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-11-05): Comprehensive Health and Integrity in Licensing and Documentation Act of 2026 or the CHILD Act of 2026 This bill restores the authority for businesses and organizations that provide care or care placement services for children, the elderly, or individuals with disabilities (care-providing businesses and organizations) to request national criminal history background checks for contractors and for individuals they certify or license. Federal law authorizes care-providing businesses and organizations to request national criminal history background checks for certain covered individuals . A 2018 law narrowed the scope of covered individuals to tw…
+- 2026-12-22 | action | recent_date | Presented to President. | event 4a424277cfea
+
+### 119/hr/3187 — To require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3187
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-15): This bill directs the Forest Service to convey approximately one acre of land to Perry County, Arkansas, upon the request of the county. The county must use the land for public purposes, such as supporting education and youth development. If it ceases to be used for such purposes, then the property must, at the discretion of the Forest Service, revert to the United States. The exact acreage of land to be conveyed must be determined by a survey satisfactory to the Forest Service. The conveyance must be subject to valid existing rights, made without consideration, made by quitclaim deed, and subject to other terms and conditions that the Forest…
+- 2026-12-22 | action | recent_date | Presented to President. | event 46291a1282cd
+
+### 119/hr/3286 — Mammoth Cave National Park Boundary Adjustment Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3286
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-10): Mammoth Cave National Park Boundary Adjustment Act of 2026 This bill authorizes the National Park Service (NPS) to expand the boundary of Mammoth Cave National Park in Kentucky. Specifically, the bill authorizes the NPS to acquire approximately 551.14 acres of land and land interests for the park. The NPS may only obtain such land and interests from a willing seller, donation, or exchange.
+- 2026-12-22 | action | recent_date | Presented to President. | event 92c69617199d
+- 2026-12-23T16:16:21Z | summary_publication | administrative_summary_update | summary_publication | event f0cb916daaad
+
+### 119/hr/3307 — Eastern Mediterranean Gateway Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3307
+Policy area: International Affairs
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-05-08): Eastern Mediterranean Gateway Act This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region. It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has a bilateral strategic dialogue, including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel. Additionally, the bill requires the State Depa…
+- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7287-7288) | event 39e99f1caea2
+- 2026-12-22 | action | recent_date | Presented to President. | event 5dc116f17826
+
+### 119/hr/331 — To amend the Aquifer Recharge Flexibility Act to clarify a provision relating to conveyances for aquifer recharge purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/331
+Policy area: Water Resources Development
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-01-13): This bill modifies the Aquifer Recharge Flexibility Act to expand provisions concerning authorizations (e.g., rights-of-way) to transport water across public land administered by the Bureau of Land Management (BLM) for aquifer recharge purposes. Under the Aquifer Recharge Flexibility Act, the holder of existing rights-of-way, easements, permits, or other authorizations to transport water across BLM land may transport the water for aquifer recharge purposes without additional authorization from the Department of the Interior so long as the use does not expand or modify the operation of such authorizations across public land. The bill allows th…
+- 2026-12-22 | action | recent_date | Presented to President. | event 437918d30943
+
+### 119/hr/3360 — Driver Technology and Pedestrian Safety Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3360
+Policy area: Transportation and Public Works
+Current action: Forwarded by Subcommittee to Full Committee (Amended) by Voice Vote.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-05-13): Driver Technology and Pedestrian Safety Act of 2025 This bill directs the Department of Transportation (DOT) to seek to enter into an agreement with the National Academies of Sciences, Engineering, and Medicine to study the effect of driver-controlled technology (e.g., touch screen-based systems) on severe traffic injuries and traffic fatalities. Among other things, the study must address (1) the prevalence and characteristics of touch screen-based systems; and (2) the impact on driver distraction, property damage, severe traffic injuries, and traffic fatalities. DOT must submit a report to Congress that includes the findings of the study and…
+- 2026-12-23T16:34:48Z | summary_publication | administrative_summary_update | summary_publication | event 6f9408f8d713
+
+### 119/hr/375 — Continued Rapid Ohia Death Response Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/375
+Policy area: Environmental Protection
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-01-13): Continued Rapid Ohia Death Response Act of 2025 This bill establishes requirements to research and control Rapid Ohia Death, which is the disease caused by the fungal pathogen known as Ceratocystis fimbriata that affects the tree of the species Metrosideros polymorpha . Specifically, the Department of the Interior must partner with the Department of Agriculture (USDA) and Hawaii to control and address Rapid Ohia Death. In addition, the U.S. Geological Survey and the Forest Service Institute of Pacific Islands Forestry must continue to research Rapid Ohia Death vectors and transmission. The U.S. Fish and Wildlife Service must continue to partn…
+- 2026-12-22 | action | recent_date | Presented to President. | event 7282315601ee
+
+### 119/hr/3922 — Cross-Boundary Wildfire Solutions Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3922
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-06-11): Cross-Boundary Wildfire Solutions Act This bill directs the Government Accountability Office to study wildfire mitigation across land ownership boundaries and make recommendations to simplify cross-boundary wildfire mitigation between federal land management agencies and state, local, and Indian tribal governments.
+- 2026-12-22 | action | recent_date | Presented to President. | event 7d8eee5fc0ac
+
+### 119/hr/4283 — To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the "Captain E. Royce Williams Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4283
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-02): This bill designates the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the "Captain E. Royce Williams Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event ff624e050583
+
+### 119/hr/4288 — To name the Department of Veterans Affairs community-based outpatient clinic in San Jose, California, as the "Corporal Patrick D. Tillman VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4288
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-02): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in San Jose, California, as the Corporal Patrick D. Tillman Department of Veterans Affairs Clinic or the Pat Tillman VA Clinic.
+- 2026-12-22 | action | recent_date | Presented to President. | event a40fff47e416
+
+### 119/hr/4465 — To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4465
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-16): This bill amends Chapter 4 (Inspectors General), Chapter 10 (Federal Advisory Committees), and Chapter 131 (Ethics in Government) of Title 5 of the U.S. Code . The amendments (1) incorporate laws enacted after October 19, 2021, that amend or repeal provisions of those chapters, and (2) make related technical corrections.
+- 2026-12-22 | action | recent_date | Presented to President. | event 10fa64317e15
+
+### 119/hr/4490 — PARTNER Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4490
+Policy area: International Affairs
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-17): Providing Appropriate Recognition and Treatment Needed to Enhance Relations Act or the PARTNER Act This bill authorizes the President to extend diplomatic immunities and privileges provided by the International Organizations Immunities Act, including immunity from certain lawsuits and exemption from property taxes, to specified international regional and research organizations. Specifically, the bill authorizes the President to extend these immunities and privileges to the Association of Southeast Asian Nations (ASEAN), a regional organization with 10 members including Brunei, Indonesia, Singapore, and Vietnam; the Pacific Islands Forum, a re…
+- 2026-12-22 | action | recent_date | Presented to President. | event e20163cb41f8
+
+### 119/hr/4499 — To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4499
+Policy area: Crime and Law Enforcement
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-17): This bill makes technical amendments to the U.S. Code to revise references to statutory provisions reclassified to Title 34 (Crime Control and Law Enforcement).
+- 2026-12-22 | action | recent_date | Presented to President. | event 51cba1e951b8
+
+### 119/hr/4523 — To make technical amendments to title 49, United States Code, as necessary to improve the Code.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4523
+Policy area: Transportation and Public Works
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-17): This bill makes technical amendments to Title 49 (Transportation) of the U.S. Code , including amendments related to the Railroad Rehabilitation and Improvement Financing program.
+- 2026-12-22 | action | recent_date | Presented to President. | event 65da6f0e8a68
+
+### 119/hr/4584 — To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4584
+Policy area: Native Americans
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-07-22): This bill updates references in the U.S. Code to certain provisions in Title 25 (Indians). In 2016, Congress transferred certain provisions in Chapter 14 (Miscellaneous) and Chapter 19 (Indian Land Claims Settlements) of Title 25 to new chapters at the end of the title as part of an effort to reclassify the code. To reflect the reclassification of the code, this bill updates references to Title 25.
+- 2026-12-22 | action | recent_date | Presented to President. | event 096bc3de00b5
+
+### 119/hr/4684 — Star-Spangled Summit Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4684
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-02): Star-Spangled Summit Act of 2026 This bill directs the Forest Service to issue a special use permit to maintain a flagpole bearing the American flag at Kyhv Peak Lookout Point in the Uinta National Forest, which is in Utah. The Forest Service must issue the special use permit for a 10-year period and renew the permit as required by the bill. The Forest Service may impose terms and conditions on a permit holder to ensure the proper care and maintenance of the flagpole. The bill prohibits the Forest Service from charging a land use fee for the special use permit. The bill also exempts such permit from environmental review requirements under the…
+- 2026-12-22 | action | recent_date | Presented to President. | event fccf1be5d66b
+
+### 119/hr/5174 — To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5174
+Policy area: Science, Technology, Communications
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-08): This bill restates current law concerning specified U.S. space programs and related activities. Those provisions are consolidated into title 51 of the United States Code (National and Commercial Space Programs).
+- 2026-12-22 | action | recent_date | Presented to President. | event cac09054ec66
+
+### 119/hr/5182 — To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5182
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-08): This bill makes technical corrections and other modifications to Title 54 of the U.S. Code and related laws. (Title 54 addresses the National Park Service .)
+- 2026-12-22 | action | recent_date | Presented to President. | event 7e5fb1a59171
+
+### 119/hr/5210 — To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5210
+Policy area: Congress
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-08): This bill makes technical amendments to various titles of the U.S. Code to reflect reclassification of provisions of Title 2 (The Congress), Title 50 (War And National Defense), and Title 52 (Voting And Elections). (Reclassification is the transfer of provisions from one place in the code to another.)
+- 2026-12-22 | action | recent_date | Presented to President. | event 222e47e1ce6c
+
+### 119/hr/5645 — Pray Safe Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5645
+Policy area: Emergency Management
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-10): Pray Safe Act of 2025 This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters, terrorist attacks, and other threats or incidents. DHS must annually update the clearinghouse and periodically report these updates to Congress. Additionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and othe…
+- 2026-12-22 | action | recent_date | Presented to President. | event 5b8691af0e8a
+- 2026-12-23T21:17:26Z | summary_publication | administrative_summary_update | summary_publication | event 887a811ae478
+
+### 119/hr/5688 — Dalilah’s Law
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5688
+Policy area: Transportation and Public Works
+Current action: Placed on the Union Calendar, Calendar No. 822.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Reported in House | event be15be37bd90
+
+### 119/hr/5729 — North Rim Restoration Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5729
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-03-02): North Rim Restoration Act This bill allows the National Park Service (NPS) to expedite the approval of contracts to restore forests, structures, and assets within areas of the Grand Canyon National Park impacted by the Dragon Bravo Fire in Arizona. Specifically, the bill authorizes the NPS to use emergency acquisition flexibilities without a presidential emergency or disaster declaration to contract for the following services in such impacted areas: managing or restoring forests, rebuilding structures affected by the fire, improving grounds and structures, conducting recovery efforts, or other specified activities. This authority expires on t…
+- 2026-12-22 | action | recent_date | Presented to President. | event 019456bd6766
+
+### 119/hr/6006 — To designate the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the "Tuskegee Airmen Memorial Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6006
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-11-10): This bill designates the facility of the United States Postal Service located at 401 North Elm Street in Tuskegee, Alabama, as the "Tuskegee Airmen Memorial Post Office".
+- 2026-12-22 | action | recent_date | Presented to President. | event 68c27a8edc7d
+
+### 119/hr/6099 — To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the "Wallie Howard Jr. Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6099
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-11-18): This bill designates the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the "Wallie Howard Jr. Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event 86db9a3750c8
+
+### 119/hr/6207 — Chip EQUIP Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6207
+Policy area: Foreign Trade and International Finance
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-11-20): Chip Equipment Quality, Usefulness, and Integrity Protection Act of 2025 or the Chip EQUIP Act This bill prohibits companies that receive certain federal funds from purchasing specified semiconductor manufacturing equipment made by foreign entities of concern (e.g., companies owned or controlled by China, Iran, North Korea, or Russia) or their subsidiaries for the federally funded project. The CHIPS Act of 2022, which became law in August 2022, appropriated funding for the Department of Commerce to carry out the CHIPS for America provisions enacted in the National Defense Authorization Act for Fiscal Year 2021. These provisions included appro…
+- 2026-12-22 | action | recent_date | Presented to President. | event 333f08fc0bda
+
+### 119/hr/6365 — Wintergreen Emergency Egress Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6365
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-02-23): Wintergreen Emergency Egress Act This bill directs the Department of the Interior to issue a right-of-way through the Blue Ridge Parkway for an additional emergency exit from Wintergreen in Nelson County, Virginia, once certain requirements have been met. Specifically, Interior must grant the right-of-way if it reports to specified congressional committees that the following have been completed: (1) an evaluation of alternatives to the right-of-way for exiting Wintergreen that do not cross federal land, including an evaluation of whether existing trails can be converted to roads; (2) an analysis of expected fire ecology behavior in the event …
+- 2026-12-22 | action | recent_date | Presented to President. | event 472ad11d862d
+
+### 119/hr/6470 — Increasing Baseline Updates Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6470
+Policy area: Economics and Public Finance
+Current action: Placed on the Union Calendar, Calendar No. 825.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-12-04): Increasing Baseline Updates Act This bill requires the Congressional Budget Office (CBO) to submit to Congress at least two updates to its annual baseline unless CBO is otherwise directed by the chairs of the congressional budget committees. At least one of the updates must include the economic data used by CBO to calculate the update. (A baseline is a projection of federal spending and receipts during a fiscal year under current law. Under current law, CBO is required to publish the baseline by February 15 of each year. While there is no statutory requirement for specific updates, CBO generally provides an update with its analysis of the Pre…
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Reported in House | event b73b19c59c33
+
+### 119/hr/6685 — To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6685
+Policy area: Taxation
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-08): This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements. Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan). Exceptions apply for defined contribution plans maintained by government entities and …
+- 2026-12-22 | action | recent_date | Presented to President. | event c1f6f8a88fd8
+
+### 119/hr/6703 — America the Beautiful Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6703
+Policy area: Health
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-15): America the Beautiful Act This bill extends the National Parks and Public Land Legacy Restoration Fund, addresses entrance fees at national parks, increases the micro-purchase threshold, and provides for mineral leasing in Carlsbad, New Mexico, among other provisions. Specifically, bill reauthorizes through FY2028 and revises the National Parks and Public Land Legacy Restoration Fund, which supports maintenance and repair projects in national parks and on public lands. The bill requires each applicable agency (e.g., the National Park Service) to use at least a specified percentage of funds for deferred maintenance projects that are not relate…
+- 2026-12-22 | action | recent_date | Presented to President. | event 89ca517122aa
+
+### 119/hr/6963 — To designate the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the "Rodney C. Hamilton Sr. VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6963
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-01-07): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lafayette, Louisiana, as the Rodney C. Hamilton Sr. VA Clinic.
+- 2026-12-22 | action | recent_date | Presented to President. | event c976cca15b68
+
+### 119/hr/7031 — Making National Parks Safer Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7031
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-10): Making National Parks Safer Act This bill directs the National Park Service (NPS) to assess the implementation status and estimated costs of Next Generation 911 (NG911) systems at existing emergency communications centers in NPS units. NG911 systems are certain interoperable, digital, and secure Internet Protocol-based systems for receiving 9-1-1 calls.
+- 2026-12-22 | action | recent_date | Presented to President. | event 74b645012d9a
+
+### 119/hr/7254 — To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7254
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-10-29): This bill requires the Department of the Interior to study the feasibility of designating the Bay Area Ridge Trail as a national scenic trail. The trail extends approximately 550 miles in the San Francisco Bay Area of California. Interior must complete the feasibility study no later than three years after this bill's enactment.
+- 2026-12-22 | action | recent_date | Presented to President. | event 67137b4132b7
+
+### 119/hr/7273 — NASA Authorization Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7273
+Policy area: Science, Technology, Communications
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-12-16): The following analysis is based on draft bill text that was made available by the House of Representatives and may differ from the bill text as introduced. NASA Authorization Act of 2026 This bill reauthorizes through FY2027 the programs and activities of the National Aeronautics and Space Administration (NASA). The bill also directs NASA to continue planning for the eventual deorbit of the International Space Station (ISS) and to continue lunar and Mars exploration missions. For example, the bill explicitly requires NASA to maintain the capability for a continuous U.S. human presence in low-Earth orbit through FY2032. ( Low-Earth orbit encom…
+- 2026-12-22 | action | recent_date | Presented to President. | event 0d321b3fe873
+- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 413 - 10 (Roll no. 377). (text: CR H7407-7436) | event 491733612869
+
+### 119/hr/7365 — To designate the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the "Colonel Edward Shames Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7365
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-02-04): This bill designates the facility of the United States Postal Service located at 1225 Kempsville Road in Virginia Beach, Virginia, as the "Colonel Edward Shames Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event 9dde25ec365c
+
+### 119/hr/7448 — Modernizing and Improving the National Terrorism Advisory System Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7448
+Policy area: Crime and Law Enforcement
+Current action: Placed on the Union Calendar, Calendar No. 826.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-02-09): Modernizing and Improving the National Terrorism Advisory System Act of 2026 This bill requires the Department of Homeland Security to submit to Congress a strategy to modernize the National Terrorism Advisory System (NTAS). The NTAS communicates information about terrorist threats by providing advisories to the American public. The bill also directs the Government Accountability Office to report on implementation of the strategy.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Reported in House | event 166216390ed9
+
+### 119/hr/7613 — ROTOR Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7613
+Policy area: Transportation and Public Works
+Current action: Presented to President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-12-11): Rotorcraft Operations Transparency and Oversight Reform Act or the ROTOR Act This bill strengthens aviation safety requirements for aircraft tracking and communication using Automatic Dependent Surveillance-Broadcast (ADS-B) technology and expands federal oversight. As background, ADS-B Out broadcasts aircraft information, such as location, while ADS-B In receives information, such as traffic and weather data, among aircraft and air traffic control (ATC). The bill requires the Department of Defense (DOD) and the Department of Transportation (DOT) to enter into an agreement to require the use of ADS-B Out as the default practice for DOD helico…
+- 2026-12-16 | action | historical_catchup | Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by the Yeas and Nays: (2/3 required): 413 - 9 (Roll no. 367). (text: CR H7308-7324) | event 9556eeef036a
+- 2026-12-22 | action | recent_date | Presented to President. | event a25d0d416237
+
+### 119/hr/8195 — Responsible Cormorant Management and Control Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8195
+Policy area: Animals
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-10-29): Responsible Cormorant Management and Control Act of 2026 This bill requires the U.S. Fish and Wildlife Service (FWS) to develop frameworks to manage regional populations of double-crested cormorants (a type of waterbird native to North America). Specifically, FWS must coordinate with the four Regional Flyway Councils to develop regional management frameworks for double-crested cormorants. Among other elements, each framework must (1) ensure the breeding population is managed at a sufficient level to ensure conservation, (2) include parameters regarding the taking (e.g., capturing or hunting) of double-crested cormorants, and (3) consider any …
+- 2026-12-22 | action | recent_date | Presented to President. | event cdca7c88c62f
+
+### 119/hr/8225 — To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8225
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-09): This bill designates the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the "Sorensen-Estrada Post Office".
+- 2026-12-22 | action | recent_date | Presented to President. | event bea40abd8af5
+
+### 119/hr/831 — Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/831
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-09-15): Lower Colorado River Multi-Species Conservation Program Amendment Act of 2025 This bill establishes an interest-bearing account for the nonfederal contributions for the Lower Colorado River Multi-Species Conservation Program, a cooperative effort between federal and nonfederal entities in Arizona, California, and Nevada. The program works to recover multiple species listed under the Endangered Species Act. Currently, the pace of funding exceeds the pace of work. The bill allows the nonfederal contributions deposited in the fund to be made available, without further appropriation, for the program in the future. However, amounts derived from in…
+- 2026-12-22 | action | recent_date | Presented to President. | event 958a5e048666
+
+### 119/hr/8326 — To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the "James A. Cotten Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8326
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-16): This bill designates the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the "James A. Cotten Post Office".
+- 2026-12-22 | action | recent_date | Presented to President. | event 245e2dfe4dfe
+
+### 119/hr/8409 — Post-Disaster Protection Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8409
+Policy area: Emergency Management
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-21): Post-Disaster Protection Act This bill extends from 60 days to 90 days the period during which an applicant for federal disaster assistance may appeal a decision relating to such assistance (e.g., eligibility or funding amounts). The period begins on the day the applicant receives notice of the decision. This administrative appeals process generally applies to public entities, individuals, households, and certain eligible nonprofits that apply for assistance from the Federal Emergency Management Agency (FEMA) pursuant to a major disaster or emergency declaration.
+- 2026-12-22 | action | recent_date | Presented to President. | event 39bde934a366
+
+### 119/hr/8419 — To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8419
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-04-21): This bill designates the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the "Nancy Metayer Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event cff94f470897
+
+### 119/hr/8730 — Connected Vehicle Security Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8730
+Policy area: Foreign Trade and International Finance
+Current action: Presented to President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-12-17): Connected Vehicle Security Act of 2026 This bill prohibits the importation, manufacture, sale, resale, or introduction into U.S. interstate commerce of motor vehicles and related software and vehicle connectivity system hardware components associated with China, Russia, Iran, or North Korea. Current regulations administered by the Department of Commerce's Bureau of Industry and Security (BIS) prohibit transactions involving vehicle connectivity system hardware and covered software designed, developed, manufactured, or supplied by persons owned by, controlled by, or subject to the jurisdiction or direction of China or Russia. The bill expands …
+- 2026-12-17 | action | historical_catchup | Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendments Agreed to by the Yeas and Nays: (2/3 required): 405 - 7, 1 Present (Roll no. 380). (consideration: CR H8040-8041) | event 2c1234c601e8
+- 2026-12-22 | action | recent_date | Presented to President. | event 8eb9c92994e7
+
+### 119/hr/8747 — K–12 AI Literacy and Readiness Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8747
+Policy area: Education
+Current action: Placed on the Union Calendar, Calendar No. 823.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-12): K-12 AI Literacy and Readiness Act of 2026 This bill authorizes states and local educational agencies (LEAs) to use Student Support and Academic Enrichment Grants for programs and activities that support instruction on the use of artificial intelligence (AI). For example, LEAs may use these grants to provide teachers, school librarians, administrators, and others with the knowledge and skills to use (and teach the use of) AI safely, effectively, and responsibly, including through professional development.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Reported in House | event 05e88e58f9c6
+
+### 119/hr/8770 — SAFEGUARDS Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8770
+Policy area: Transportation and Public Works
+Current action: Presented to President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-05-12): Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety Act of 2026 or the SAFEGUARDS Act of 2026 This bill allocates additional funding for the Transportation Security Administration (TSA) for aviation security, including checked baggage explosives detection equipment and security checkpoint technology. As background, TSA collects passenger civil aviation security service fees (often referred to as the 9/11 security fee or passenger security fee) on air carrier passengers originating at airports in the United States. In general, these fees are deposited into the Department of the Treasury general fu…
+- 2026-12-21 | action | historical_catchup | Resolving differences -- House actions: On motion that the House suspend the rules and agree to the Senate amendment Agreed to by voice vote. (text: CR H8071) | event 3c6f100cde34
+- 2026-12-22 | action | recent_date | Presented to President. | event a70a0241b71c
+
+### 119/hr/8945 — To designate the facility of the United States Postal Service located at 86–014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S. Representative Colleen Hanabusa Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8945
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-05-20): This bill designates the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the "U.S Representative Colleen Hanabusa Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event f923486b47fa
+
+### 119/hr/8999 — To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8999
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-05-21): This bill designates the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the "Ell Thomas Simantz Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event 1d7ee81d8072
+
+### 119/hr/900 — Sinkhole Mapping Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/900
+Policy area: Emergency Management
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-01-31): Sinkhole Mapping Act of 2025 This bill directs the U.S. Geological Survey (USGS) to establish a program to study the short-term and long-term mechanisms that cause sinkholes, including extreme storm events, prolonged droughts causing shifts in water management practices, aquifer depletion, and other major changes in water use; and develop maps, using three-dimensional elevation data, that depict zones that are at greater risk of forming sinkholes. The USGS must establish a public website that displays such maps and other relevant information critical for use by community planners and emergency managers.
+- 2026-12-22 | action | recent_date | Presented to President. | event 66ea4a1d1022
+
+### 119/hr/9026 — To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the "Detective Luis G. Alvarez Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9026
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-05-26): This bill designates the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the "Detective Luis G. Alvarez Post Office".
+- 2026-12-22 | action | recent_date | Presented to President. | event a3feb457f4dd
+
+### 119/hr/9342 — GPO Modernization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9342
+Policy area: Congress
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-06-18): GPO Modernization Act of 2026 This bill revises certain programs and operations of the Government Publishing Office (GPO). The bill also revises a Library of Congress (LOC) requirement related to the publication of the Constitution Annotated. Specifically, the bill revises the Federal Depository Library Program (FDLP) through which GPO provides long-term public access to federal publications. Among other changes to the FDLP, the bill (1) updates statutory references within the FDLP to include references to government public information in all formats, including digital; and (2) removes a requirement that a depository library must maintain a s…
+- 2026-12-22 | action | recent_date | Presented to President. | event c50b79eda2c8
+
+### 119/hr/9570 — To designate the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the "Francis C. Flaherty Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9570
+Policy area: Government Operations and Politics
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-07-02): This bill designates the facility of the United States Postal Service located at 117 West Lovett Street in Charlotte, Michigan, as the "Francis C. Flaherty Post Office Building".
+- 2026-12-22 | action | recent_date | Presented to President. | event 2bdef11ef627
+
+### 119/hr/9785 — South Dakota Water Feasibility Studies Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9785
+Policy area: Water Resources Development
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2026-10-29): South Dakota Water Feasibility Studies Act This bill directs the Department of the Interior to study the feasibility of constructing projects to supply municipal, rural, and industrial water from the Missouri River in Iowa, Minnesota, Nebraska, and South Dakota. Specifically, the bill requires studies on projects to supply water to the (1) Western Dakota Regional Water System; (2) Lewis and Clark Regional Water System, Inc.; and (3) Dakota Mainstem Regional Water System.
+- 2026-12-22 | action | recent_date | Presented to President. | event 3056db5afddc
+
+### 119/hres/1316 — Expressing the sense of the House of Representatives to reduce traffic fatalities to zero by 2050.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1316
+Policy area: Transportation and Public Works
+Current action: Referred to the House Committee on Transportation and Infrastructure.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-21): This resolution expresses the commitment of the House of Representatives to advancing policies that will end roadway fatalities by 2050 and calls on Congress and the Department of Transportation to commit to working together to achieve zero roadway fatalities by 2050.
+- 2026-12-23T16:22:21Z | summary_publication | administrative_summary_update | summary_publication | event 8100da776dca
+
+### 119/hres/1317 — Expressing support for the designation of May 24 as "National Aviation Maintenance Technician Day" or "National AMT Day" to commemorate the work of aviation maintenance professionals.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1317
+Policy area: Transportation and Public Works
+Current action: Referred to the House Committee on Transportation and Infrastructure.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-21): This resolution recognizes the contributions of aviation maintenance technicians.
+- 2026-12-23T16:24:17Z | summary_publication | administrative_summary_update | summary_publication | event d72db3348a66
+
+### 119/hres/1349 — Expressing support for the designation of the week of May 31 through June 6, 2026, as "Our Roads, Our Safety Week".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1349
+Policy area: Transportation and Public Works
+Current action: Referred to the House Committee on Transportation and Infrastructure.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-06-08): This resolution supports the designation of an Our Roads, Our Safety Week and recognizes the vital role of commercial motor vehicle drivers. The resolution also urges all road users to learn the Rules of the Road for sharing space with large trucks and buses.
+- 2026-12-23T16:03:40Z | summary_publication | administrative_summary_update | summary_publication | event e7e6c943e391
+
+### 119/hres/1493 — Declaring unconditional war on racism and invidious discrimination and providing for the establishment of a Cabinet-level Department of Reconciliation charged with eliminating racism and invidious discrimination.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1493
+Policy area: Civil Rights and Liberties, Minority Issues
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-08-27): This resolution condemns racism and invidious discrimination as evil and antithetical to the U.S. Constitution and declares unconditional war on racism and invidious discrimination in America. (Invidious discrimination generally refers to discrimination based on a classification that is arbitrary or irrational and not related to a legitimate purpose.) The resolution also expresses the intention of the House of Representatives to pass legislation establishing a Cabinet-level Department of Reconciliation. The department shall be charged with developing and coordinating the implementation of a comprehensive national strategy to eliminate racism …
+- 2026-12-23T15:48:14Z | summary_publication | administrative_summary_update | summary_publication | event 2d5c024cf883
+
+### 119/hres/1606 — Expressing support for the designation of the week of October 24, 2026, to October 31, 2026, as "Bat Week".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1606
+Policy area: Environmental Protection
+Current action: Referred to the House Committee on Agriculture.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-10-05): This resolution expresses support for the designation of Bat Week and acknowledges the important role bats play as pollinators and pest control for agriculture.
+- 2026-12-23T15:30:57Z | summary_publication | administrative_summary_update | summary_publication | event a5ef1dbcff9d
+
+### 119/hres/1660 — Expressing support for the goals of National Adoption Day and National Adoption Month by promoting national awareness of adoption and the children awaiting families, celebrating children and families involved in adoption, and encouraging the people of the United States to secure safety, permanency, and well-being for all children.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1660
+Policy area: Families
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-12): This resolution expresses support for National Adoption Month and National Adoption Day and encourages people to consider adoption.
+- 2026-12-23T15:43:07Z | summary_publication | administrative_summary_update | summary_publication | event 166284fef27e
+
+### 119/hres/1705 — Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1705
+Policy area: Arts, Culture, Religion
+Current action: The title of the measure was amended. Agreed to without objection.
+Previous observed action: Referred to the House Committee on Oversight and Government Reform.
+CRS summary excerpt (action date 2026-12-16): This resolution (1) calls on the executive branch and state and local leaders to educate the public on the contributions of the Indian American community and highlight its stories and voices; and (2) honors the contributions of Indian American servicemembers.
+- 2026-12-21 | action | historical_catchup | Agreed to in House: On motion to suspend the rules and agree to the resolution, as amended Agreed to by voice vote. (text: CR H8118) | event 79662b3821d6
+
+### 119/hres/1710 — Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1710
+Policy area: Unverified
+Current action: Referred to the House Committee on Science, Space, and Technology.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Introduced in House | event 2f0ffbc11e47
+
+### 119/s/1051 — Historic Greenwood District—Black Wall Street National Monument Establishment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1051
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-12-08): Historic Greenwood District—Black Wall Street National Monument Establishment Act This bill establishes the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, contingent on the acquisition of sufficient land by the Department of the Interior. The monument is established to preserve and interpret resources associated with Black Wall Street, the Historic Greenwood District, and the Tulsa Race Massacre of 1921. (The Tulsa Race Massacre of 1921 occurred in the neighborhood of Greenwood in Tulsa, Oklahoma, referred to as America's Black Wall Street. Racial violence resulted in the deaths of hundreds of Black reside…
+- 2026-12-23T19:51:59Z | summary_publication | administrative_summary_update | summary_publication | event 21d1e90b0de2
+
+### 119/s/1353 — A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1353
+Policy area: Armed Forces and National Security
+Current action: Presented to President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-04-08): This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.
+- 2026-12-16 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 333 - 88 (Roll no. 365). (text: CR H7500-7501) | event 2e9cce74e687
+- 2026-12-21 | action | historical_catchup | Presented to President. | event de1461298da7
+
+### 119/s/2801 — Canterbury Shaker Village National Heritage Area Study Authorization Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2801
+Policy area: Public Lands and Natural Resources
+Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 643.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-17): Canterbury Shaker Village National Heritage Area Study Authorization Act This bill directs the National Park Service to assess the suitability and feasibility of designating the boundaries of the Canterbury Shaker Village National Historic Landmark located in Merrimack County, New Hampshire, as the Canterbury Shaker Village National Heritage Area.
+- 2026-12-23T14:43:43Z | summary_publication | administrative_summary_update | summary_publication | event 6d0dcb3c763e
+
+### 119/s/282 — Katahdin Woods and Waters National Monument Access Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/282
+Policy area: Public Lands and Natural Resources
+Current action: Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2025-06-18): Katahdin Woods and Waters National Monument Access Act This bill permits the Department of the Interior to acquire specified land to expand the boundaries of the Katahdin Woods and Waters National Monument in Maine. Interior may not use eminent domain to acquire such land. Interior must allow hunting, fishing, and any other outdoor recreation activity on the newly acquired land provided the activity was in existence before the acquisition. Interior must also generally allow the gathering of fiddlehead ferns (Matteuccia struthiopteris) on the land for noncommercial use and consumption, but may impose limits if such gathering could adversely af…
+- 2026-12-22 | action | recent_date | Message on Senate action sent to the House. | event 286e7f8a7b29
+- 2026-12-22 | action | recent_date | Message on House action received in Senate and at desk: House amendment to Senate bill. | event 52a7ec274bf9
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Reported in House | event 5642e9c20223
+- 2026-12-22 | action | recent_date | Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent. | event 623aaed40115
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event b9ff5c6bdba2
+- 2026-12-22 | action | recent_date | Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent. | event bd943971598e
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H8138-8139) | event cc193c644b8c
+
+### 119/s/296 — Finish the Arkansas Valley Conduit Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/296
+Policy area: Water Resources Development
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Held at the desk.
+CRS summary excerpt (action date 2025-01-29): Finish the Arkansas Valley Conduit Act This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8135) | event 7a9315c7fe85
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event e0e09741a61d
+
+### 119/s/3467 — Virginia Graeme Baker Pool and Spa Safety Reauthorization Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3467
+Policy area: Commerce
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Held at the desk.
+CRS summary excerpt (action date 2026-12-12): Virginia Graeme Baker Pool and Spa Safety Reauthorization Act This bill reauthorizes through FY2030 and expands the Pool Safely Grant Program and related education and awareness activities. The grant program assists states and tribes that have enacted certain safety requirements for swimming pools and spas (e.g. barriers to prevent drowning and drain entrapment of small children). Specifically, the bill requires the Consumer Product Safety Commission to (1) prioritize awarding grants in areas with a high number of drowning or entrapment incidents, and (2) conduct outreach about the availability of the grants. Grant recipients must report to t…
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 43aa2760e793
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8114-8115) | event e3fa82b5bcc7
+
+### 119/s/3792 — Water Project Navigators Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3792
+Policy area: Water Resources Development
+Current action: Held at the desk.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-17): Water Project Navigators Act This bill directs the Bureau of Reclamation to establish a program that supports the development and implementation of multi-benefit water projects within certain western states, territories, Alaska, Hawaii, and Puerto Rico. The projects must (1) enhance the resilience of a community or region to climate-related impacts on water supplies, and (2) provide benefits to ecosystems and watersheds. In carrying out the program, Reclamation may award grants or cooperative agreements to states, local governments, Indian tribes, nonprofit conservation organizations, and certain other entities to support the creation or cont…
+- 2026-12-23T16:17:37Z | summary_publication | administrative_summary_update | summary_publication | event d13bd19e28fa
+
+### 119/s/4035 — DEATH BETS Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4035
+Policy area: Finance and Financial Sector
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Held at the desk.
+CRS summary excerpt (action date 2026-11-20): Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act or the DEATH BETS Act This bill prohibits entities registered with the Commodity Futures Trading Commission from listing or accepting an agreement, contract, transaction, or swap (1) that references terrorism, assassination, war, a U.S. Armed Forces military operation, or similar activity; or (2) in which the event for the contract at the time of listing is reasonably expected to resolve principally based on the death of an individual.
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 1458f7743f84
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8142) | event b54012800812
+
+### 119/s/432 — Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/432
+Policy area: Public Lands and Natural Resources
+Current action: Presented to President.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-12-10): Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act This bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario. Under the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access. Interior…
+- 2026-12-23T20:36:59Z | summary_publication | administrative_summary_update | summary_publication | event 7393243a4da1
+
+### 119/s/5291 — Small Business Cybersecurity Assistance Evaluation Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5291
+Policy area: Commerce
+Current action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-08-06): Small Business Cybersecurity Assistance Evaluation Act of 2026 This bill requires the Government Accountability Office to study current federal cybersecurity initiatives, programs, resources, tools, and services that assist small businesses to identify and prepare for cybersecurity threats and vulnerabilities. The study must include information about the most common cyberattacks affecting small businesses and recommendations for improving the effectiveness, awareness, and coordination of federal cybersecurity initiatives and programs.
+- 2026-12-23T16:00:05Z | summary_publication | administrative_summary_update | summary_publication | event 3bc3fee82a6e
+
+### 119/s/546 — Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/546
+Policy area: Native Americans
+Current action: Message on House action received in Senate and at desk: House amendment to Senate bill.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-12-08): Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025 This bill authorizes for FY2027-FY2033 deposit of an amount into the Shoshone-Paiute Tribes Water Rights Development Fund. This fund was established in 2009 under the water rights settlement agreement for the Shoshone-Paiute Tribes of the Duck Valley Reservation. (The reservation extends across the Idaho-Nevada state line.) Specifically, the bill authorizes the deposit of an amount not to exceed the amount of interest that would have accrued to the fund between March 30, 2009, and January 25, 2016, and compound interest calcul…
+- 2026-12-23T20:23:53Z | summary_publication | administrative_summary_update | summary_publication | event 9bd4b5ab3412
+
+### 119/s/5691 — Memorializing Peace Corps Service Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5691
+Policy area: International Affairs
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Held at the desk.
+CRS summary excerpt (action date 2026-12-09): Memorializing Peace Corps Service Act This bill authorizes the use of the Peace Corps name and logo on any death announcement, gravestone, plaque, or other grave marker for a person who served as a Peace Corps volunteer, officer, or employee.
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8134) | event 11d949f60fbd
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 4c23ff7f7f58
+
+### 119/s/5986 — First Brought Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5986
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event eea334849cc8
+
+### 119/s/5988 — Connecting Community Behavioral Health Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5988
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Finance.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 9db2c9e2e357
+
+### 119/s/5993 — Veterans Mental Health Continuity Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5993
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Veterans' Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 860ed5c601e8
+
+### 119/s/5997 — Beagle Liberation Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5997
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event b4113d577f6a
+
+### 119/s/6000 — Future of Water Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6000
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 3fad18f40fb0
+
+### 119/s/6013 — Fair Future Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6013
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 65235bb8f1f5
+
+### 119/s/6018 — Taxpayer Advocate Participation Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6018
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Finance.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 0cd6326c1fb3
+
+### 119/s/6020 — PAWS Reauthorization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6020
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 75615ad0c9d0
+
+### 119/s/6021 — A bill to amend the Food, Agriculture, Conservation, and Trade Act of 1990 to manage and eradicate invasive species.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6021
+Policy area: Unverified
+Current action: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-16T05:00:00Z | text_version | historical_catchup | Introduced in Senate | event 7422ed71f047
+
+### 119/s/6088 — Export Controls Modernization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6088
+Policy area: Foreign Trade and International Finance
+Current action: Presented to President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+Official summary not available; consult text versions in JSON.
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by the Yeas and Nays: (2/3 required): 331 - 0 (Roll no. 382). (text: CR H8119-8129) | event 3fa8e548acb3
+- 2026-12-21 | action | historical_catchup | Presented to President. | event 815c7fde6791
+
+### 119/s/620 — Veterinary Services to Improve Public Health in Rural Communities Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/620
+Policy area: Native Americans
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-02-18): Veterinary Services to Improve Public Health in Rural Communities Act This bill expands support for public health veterinary services (e.g., disease surveillance or vaccination) in tribal communities to address zoonotic infectious diseases (i.e., diseases that spread between humans and animals). Specifically, the bill authorizes the Department of Health and Human Services (HHS), acting through the Indian Health Service (IHS), to expend funds for public health veterinary services to prevent and control zoonotic disease infection and transmission in IHS areas where the risk for disease occurrence in humans and wildlife is endemic. HHS may assig…
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event dc531a040bfb
+
+### 119/s/71 — Baby Changing on Board Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/71
+Policy area: Transportation and Public Works
+Current action: Motion to reconsider laid on the table Agreed to without objection.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-01-13): Baby Changing on Board Act This bill requires Amtrak passenger rail trains to have a baby changing table in at least one restroom in each car, including in an Americans with Disabilities Act of 1990-compliant restroom. The bill applies to passenger rail trains that are (1) owned and operated by Amtrak, and (2) solicited for purchase after the bill's enactment for use by Amtrak.
+- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8117) | event 36c33f2228e9
+- Unknown date | text_version | undated_baseline | Enrolled Bill | event 571954a7ebfb
+
+### 119/sres/896 — A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/896
+Policy area: Civil Rights and Liberties, Minority Issues
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S4958; text: CR S4951)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-23): This resolution recognizes religious freedom as a bedrock and central constitutional liberty for every person.
+- 2026-12-23T15:26:54Z | summary_publication | administrative_summary_update | summary_publication | event 0552d4081fca
+
+### 119/sres/958 — A resolution recognizing the week of November 9 through November 13, 2026, as "National Veterans Small Business Week".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/958
+Policy area: Commerce
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5572-5573; text: CR S5576)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-11): This resolution recognizes National Veterans Small Business Week.
+- 2026-12-23T15:40:29Z | summary_publication | administrative_summary_update | summary_publication | event 24ccc45bd222
 
 
 ## Unresolved records
@@ -461,7 +1202,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/10493: historical_backfill — awaiting enrichment
 - 118/hr/10496: historical_backfill — awaiting enrichment
 - 118/hr/10508: historical_backfill — awaiting enrichment
-- 118/hr/1051: historical_backfill — awaiting enrichment
 - 118/hr/1058: historical_backfill — awaiting enrichment
 - 118/hr/1063: historical_backfill — awaiting enrichment
 - 118/hr/1067: historical_backfill — awaiting enrichment
@@ -561,7 +1301,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/3857: historical_backfill — awaiting enrichment
 - 118/hr/3863: historical_backfill — awaiting enrichment
 - 118/hr/387: historical_backfill — awaiting enrichment
-- 118/hr/3873: historical_backfill — awaiting enrichment
 - 118/hr/390: historical_backfill — awaiting enrichment
 - 118/hr/3913: historical_backfill — awaiting enrichment
 - 118/hr/3938: historical_backfill — awaiting enrichment
@@ -571,7 +1310,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/4020: historical_backfill — awaiting enrichment
 - 118/hr/4068: historical_backfill — awaiting enrichment
 - 118/hr/4074: historical_backfill — awaiting enrichment
-- 118/hr/4138: historical_backfill — awaiting enrichment
 - 118/hr/4159: historical_backfill — awaiting enrichment
 - 118/hr/4160: historical_backfill — awaiting enrichment
 - 118/hr/4184: historical_backfill — awaiting enrichment
@@ -599,7 +1337,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/4834: historical_backfill — awaiting enrichment
 - 118/hr/484: historical_backfill — awaiting enrichment
 - 118/hr/4866: historical_backfill — awaiting enrichment
-- 118/hr/4889: historical_backfill — awaiting enrichment
 - 118/hr/4897: historical_backfill — awaiting enrichment
 - 118/hr/4913: historical_backfill — awaiting enrichment
 - 118/hr/4966: historical_backfill — awaiting enrichment
@@ -709,7 +1446,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/836: historical_backfill — awaiting enrichment
 - 118/hr/8380: historical_backfill — awaiting enrichment
 - 118/hr/8388: historical_backfill — awaiting enrichment
-- 118/hr/8403: historical_backfill — awaiting enrichment
 - 118/hr/8420: historical_backfill — awaiting enrichment
 - 118/hr/8426: historical_backfill — awaiting enrichment
 - 118/hr/846: historical_backfill — awaiting enrichment
@@ -738,7 +1474,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/8991: historical_backfill — awaiting enrichment
 - 118/hr/9007: historical_backfill — awaiting enrichment
 - 118/hr/9013: historical_backfill — awaiting enrichment
-- 118/hr/9047: historical_backfill — awaiting enrichment
 - 118/hr/905: historical_backfill — awaiting enrichment
 - 118/hr/907: historical_backfill — awaiting enrichment
 - 118/hr/9075: historical_backfill — awaiting enrichment
@@ -767,14 +1502,8 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/hr/9971: historical_backfill — awaiting enrichment
 - 118/hr/9972: historical_backfill — awaiting enrichment
 - 118/hres/1075: historical_backfill — awaiting enrichment
-- 118/hres/110: historical_backfill — awaiting enrichment
-- 118/hres/1162: historical_backfill — awaiting enrichment
-- 118/hres/1423: historical_backfill — awaiting enrichment
 - 118/hres/230: historical_backfill — awaiting enrichment
-- 118/hres/312: historical_backfill — awaiting enrichment
-- 118/hres/688: historical_backfill — awaiting enrichment
 - 118/hres/972: historical_backfill — awaiting enrichment
-- 118/hres/993: historical_backfill — awaiting enrichment
 - 118/s/1085: historical_backfill — awaiting enrichment
 - 118/s/1144: historical_backfill — awaiting enrichment
 - 118/s/1179: historical_backfill — awaiting enrichment
@@ -796,7 +1525,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/s/162: historical_backfill — awaiting enrichment
 - 118/s/1642: historical_backfill — awaiting enrichment
 - 118/s/1657: historical_backfill — awaiting enrichment
-- 118/s/1806: historical_backfill — awaiting enrichment
 - 118/s/1808: historical_backfill — awaiting enrichment
 - 118/s/1819: historical_backfill — awaiting enrichment
 - 118/s/1824: historical_backfill — awaiting enrichment
@@ -809,10 +1537,8 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/s/2090: historical_backfill — awaiting enrichment
 - 118/s/2220: historical_backfill — awaiting enrichment
 - 118/s/2279: historical_backfill — awaiting enrichment
-- 118/s/2284: historical_backfill — awaiting enrichment
 - 118/s/2298: historical_backfill — awaiting enrichment
 - 118/s/247: historical_backfill — awaiting enrichment
-- 118/s/2488: historical_backfill — awaiting enrichment
 - 118/s/25: historical_backfill — awaiting enrichment
 - 118/s/2501: historical_backfill — awaiting enrichment
 - 118/s/2542: historical_backfill — awaiting enrichment
@@ -861,7 +1587,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/s/3985: historical_backfill — awaiting enrichment
 - 118/s/4016: historical_backfill — amendments unavailable; text unavailable
 - 118/s/4028: historical_backfill — awaiting enrichment
-- 118/s/404: historical_backfill — awaiting enrichment
 - 118/s/4158: historical_backfill — awaiting enrichment
 - 118/s/417: historical_backfill — awaiting enrichment
 - 118/s/4190: historical_backfill — awaiting enrichment
@@ -872,7 +1597,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/s/4247: historical_backfill — awaiting enrichment
 - 118/s/4271: historical_backfill — awaiting enrichment
 - 118/s/432: historical_backfill — awaiting enrichment
-- 118/s/4352: historical_backfill — awaiting enrichment
 - 118/s/4363: historical_backfill — awaiting enrichment
 - 118/s/4405: historical_backfill — awaiting enrichment
 - 118/s/454: historical_backfill — awaiting enrichment
@@ -882,7 +1606,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/s/459: historical_backfill — awaiting enrichment
 - 118/s/4619: historical_backfill — awaiting enrichment
 - 118/s/4680: historical_backfill — awaiting enrichment
-- 118/s/4708: historical_backfill — awaiting enrichment
 - 118/s/4710: historical_backfill — awaiting enrichment
 - 118/s/4715: historical_backfill — awaiting enrichment
 - 118/s/4837: historical_backfill — awaiting enrichment
@@ -926,7 +1649,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/sres/124: historical_backfill — awaiting enrichment
 - 118/sres/13: historical_backfill — awaiting enrichment
 - 118/sres/136: historical_backfill — awaiting enrichment
-- 118/sres/152: historical_backfill — awaiting enrichment
 - 118/sres/182: historical_backfill — awaiting enrichment
 - 118/sres/193: historical_backfill — awaiting enrichment
 - 118/sres/21: historical_backfill — awaiting enrichment
@@ -936,21 +1658,17 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/sres/296: historical_backfill — awaiting enrichment
 - 118/sres/301: historical_backfill — awaiting enrichment
 - 118/sres/325: historical_backfill — awaiting enrichment
-- 118/sres/353: historical_backfill — awaiting enrichment
 - 118/sres/386: historical_backfill — awaiting enrichment
 - 118/sres/396: historical_backfill — awaiting enrichment
 - 118/sres/472: historical_backfill — awaiting enrichment
 - 118/sres/528: historical_backfill — awaiting enrichment
 - 118/sres/541: historical_backfill — awaiting enrichment
-- 118/sres/550: historical_backfill — awaiting enrichment
 - 118/sres/564: historical_backfill — awaiting enrichment
 - 118/sres/595: historical_backfill — awaiting enrichment
 - 118/sres/60: historical_backfill — awaiting enrichment
-- 118/sres/603: historical_backfill — awaiting enrichment
 - 118/sres/621: historical_backfill — awaiting enrichment
 - 118/sres/652: historical_backfill — awaiting enrichment
 - 118/sres/656: historical_backfill — awaiting enrichment
-- 118/sres/67: historical_backfill — awaiting enrichment
 - 118/sres/672: historical_backfill — awaiting enrichment
 - 118/sres/731: historical_backfill — awaiting enrichment
 - 118/sres/736: historical_backfill — awaiting enrichment
@@ -958,7 +1676,6 @@ CRS summary excerpt (action date 2026-09-17): Dakota Mainstem Water Supply Proje
 - 118/sres/760: historical_backfill — awaiting enrichment
 - 118/sres/763: historical_backfill — awaiting enrichment
 - 118/sres/774: historical_backfill — awaiting enrichment
-- 118/sres/820: historical_backfill — awaiting enrichment
 - 118/sres/821: historical_backfill — awaiting enrichment
 - 118/sres/866: historical_backfill — awaiting enrichment
 - 118/sres/886: historical_backfill — awaiting enrichment
