@@ -1,30 +1,30 @@
 # Legislative data feed
 
-Generated: 2026-12-24T01:56:29Z
-Collection completed: 2026-12-24T02:02:14Z
-Lookback start: 2026-12-17T01:56:29Z
+Generated: 2026-12-24T03:45:10Z
+Collection completed: 2026-12-24T03:46:52Z
+Lookback start: 2026-12-17T03:45:10Z
 Listing complete for requested queries: True
 
 ## Coverage
 - unique updated bills identified: 2397
 - pending at start: 1501
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 1439
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 1761
 - identified with complete details: 1761
-- titles available: 322
-- official summaries available: 249
-- latest actions available: 322
-- new discovery events: 13
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1501
-- api requests: 1628
+- api requests: 11
 
 ## Daily scope coverage
-- target records: 862
-- complete records: 862
+- target records: 460
+- complete records: 460
 - pending records: 0
-- cached records: 540
+- cached records: 460
 - historical backfill pending: 1501
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
@@ -37,89 +37,6 @@ Listing complete for requested queries: True
 - Congress 118: 340 records; complete=True
 
 ## Newly detected events
-
-### 119/s/1262 — A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1262
-Policy area: Public Lands and Natural Resources
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Message on Senate action sent to the House.
-CRS summary excerpt (action date 2025-10-27): This bill directs the Forest Service to release its reversionary interest in approximately 31.83 acres in the Black River State Forest if the State of Wisconsin offers to exchange those acres for approximately 37.27 acres of land owned by Deli, Inc., a sphagnum moss production business located in Millston, Wisconsin. The Forest Service's reversionary interest requires the state forest land to be used for public purposes. After the release, the Forest Service must provide a quitclaim deed of the release as expeditiously as practicable.
-- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8147) | event d893c1c2471e
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event e2a4bbc436c7
-
-### 119/s/1514 — Quinault Indian Nation Land Transfer Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1514
-Policy area: Native Americans
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Held at the desk.
-CRS summary excerpt (action date 2025-04-29): Quinault Indian Nation Land Transfer Act This bill administratively transfers approximately 72 acres of specified lands in Washington from the U.S. Forest Service to the Department of the Interior. Interior must take this land into trust for the benefit of the Quinault Indian Nation. Land taken into trust shall be part of the tribe's reservation. The bill prohibits gaming on the land taken into trust. The bill requires Interior, for purposes of taking the land into trust, to meet the disclosure requirements for hazardous substances, pollutants, or contaminants, without otherwise being required to remediate or abate those hazardous substances,…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 19826d59f8be
-- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8140) | event 79608a0308cb
-
-### 119/s/1981 — Strategic Grazing to Reduce Risk of Wildfire Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1981
-Policy area: Public Lands and Natural Resources
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 495.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-07-23): Strategic Grazing to Reduce Risk of Wildfire Act This bill directs the Department of Agriculture and the Department of the Interior to develop and post online a strategy to utilize livestock grazing as a wildfire risk reduction tool.
-- 2026-12-23T14:05:52Z | summary_publication | administrative_summary_update | summary_publication | event 05908a47133f
-
-### 119/s/2548 — Shawnee National Forest Conservation Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2548
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-10-27): Shawnee National Forest Conservation Act of 2025 This bill establishes a wilderness area and several special management areas within the Shawnee National Forest in Illinois. Specifically, the bill designates approximately 750 acres in the forest as the Camp Hutchins Wilderness. The bill also designates approximately (1) 2,953 acres as the Camp Hutchins Special Management Area, (2) 3,445 acres as the Ripple Hollow Special Management Area, and (3) 6,310 acres as the Burke Branch Special Management Area. The bill directs the Forest Service to (1) manage the special management areas to conserve, protect, and enhance the land; and (2) develop a ma…
-- 2026-12-23T13:46:06Z | summary_publication | administrative_summary_update | summary_publication | event 183f8b7b1544
-
-### 119/s/277 — A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/277
-Policy area: Public Lands and Natural Resources
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Held at the desk.
-CRS summary excerpt (action date 2025-10-27): This bill provides for the transfer of the Forest Service's interest in the approximately 0.62-acre parcel of land within the Chickasaw State Forest to the state of Tennessee in order to resolve the encroachment of Bethel Baptist Church on that parcel. Both the parcel and the church are located in Chester County, Tennessee. On August 12, 1955, the Forest Service conveyed the parcel to the state but retained a reversionary interest in the land that takes effect if the state forest land ceases to be used for public purposes. The bill directs the Forest Service to release the reversionary interest to the state. Additionally, the Forest Service m…
-- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8148-8149) | event 7d585440679c
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event c5647292f323
-
-### 119/s/3194 — Monterey Bay National Heritage Area Study Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3194
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Monterey Bay National Heritage Area Study Act This bill directs the National Park Service to assess the suitability and feasibility of designating certain land along California's central coast as the Monterey Bay National Heritage Area. The land to be assessed includes (1) Monterey, San Mateo, Santa Cruz, and San Luis Obispo Counties; and (2) certain other nearby areas in California that have similar heritage aspects to such counties.
-- 2026-12-23T14:29:22Z | summary_publication | administrative_summary_update | summary_publication | event fb4e38d0220b
-
-### 119/s/3725 — Lewis and Clark Regional Water System Expansion Feasibility Study Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3725
-Policy area: Water Resources Development
-Current action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 649.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Lewis and Clark Regional Water System Expansion Feasibility Study Act This bill directs the Bureau of Reclamation to determine the feasibility of constructing a project to supply municipal, rural, and industrial water to expand the capacity and reach of the Lewis and Clark Regional Water System in Iowa, Minnesota, and South Dakota.
-- 2026-12-23T16:03:29Z | summary_publication | administrative_summary_update | summary_publication | event 20e70db574c4
-
-### 119/s/3923 — Weather Research and Forecasting Innovation Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3923
-Policy area: Public Lands and Natural Resources
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Held at the desk.
-CRS summary excerpt (action date 2026-11-11): Weather Research and Forecasting Innovation Reauthorization Act of 2026 This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA). The bill also requires NOAA to establish programs that support weather forecasting technology, includ…
-- 2026-12-21 | action | historical_catchup | Passed House: On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H8072-8111) | event 74844389de68
-
-### 119/s/4538 — Washington’s Trail—1753 National Historic Trail Feasibility Study Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4538
-Policy area: Public Lands and Natural Resources
-Current action: Held at the desk.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-09-17): Washington's Trail—1753 National Historic Trail Feasibility Study Act of 2026 This bill requires the Department of the Interior to study the feasibility of designating Washington's Trail—1753, in Pennsylvania, Maryland, West Virginia, and Virginia, as a national historic trail. The trail extends approximately 500 miles from Williamsburg, Virginia, to Waterford, Pennsylvania, and follows the route that George Washington took on a diplomatic mission to meet with French representatives in 1753-1754.
-- 2026-12-23T14:53:34Z | summary_publication | administrative_summary_update | summary_publication | event 4eb5b3d6b6fc
-
-### 119/s/4668 — Protect College Sports Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4668
-Policy area: Sports and Recreation
-Current action: Message on Senate action sent to the House.
-Previous observed action: Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.
-CRS summary excerpt (action date 2026-12-16): Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure. First, the bill statutorily prohibits institutions, conferen…
-- 2026-12-23T20:52:35Z | summary_publication | administrative_summary_update | summary_publication | event 2801cf1e9365
 
 
 ## Unresolved records
