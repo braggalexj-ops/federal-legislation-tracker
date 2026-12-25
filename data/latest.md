@@ -1,74 +1,106 @@
 # Legislative data feed
 
-Generated: 2026-12-25T01:55:50Z
-Collection completed: 2026-12-25T01:59:50Z
-Lookback start: 2026-12-18T01:55:50Z
+Generated: 2026-12-25T03:46:40Z
+Collection completed: 2026-12-25T03:48:36Z
+Lookback start: 2026-12-18T03:46:40Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1960
+- unique updated bills identified: 1965
 - pending at start: 1500
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 1408
-- identified with complete details: 1730
-- titles available: 322
-- official summaries available: 249
-- latest actions available: 322
-- new discovery events: 4
+- bills attempted: 29
+- complete endpoint sets: 29
+- cached complete records: 1706
+- identified with complete details: 1735
+- titles available: 29
+- official summaries available: 3
+- latest actions available: 29
+- new discovery events: 8
 - new introductions detected: 0
 - pending records: 1500
-- api requests: 1626
+- api requests: 154
 
 ## Daily scope coverage
-- target records: 441
-- complete records: 441
+- target records: 427
+- complete records: 427
 - pending records: 0
-- cached records: 119
+- cached records: 398
 - historical backfill pending: 1500
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1567/1751 identified records with complete details; 1751 listing actions; 1000 pending.
+- Congress 119: 1572/1756 identified records with complete details; 1756 listing actions; 1000 pending.
 - Congress 118: 163/209 identified records with complete details; 209 listing actions; 500 pending.
 
 ## Source queries
-- Congress 119: 1751 records; complete=True
+- Congress 119: 1756 records; complete=True
 - Congress 118: 209 records; complete=True
 
 ## Newly detected events
 
-### 119/hr/2159 — Count the Crimes to Cut Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2159
-Policy area: Crime and Law Enforcement
+### 119/hjres/224 — Providing for the appointment of Rachel Brand as a citizen regent of the Board of Regents of the Smithsonian Institution.
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/224
+Policy area: Arts, Culture, Religion
 Current action: Presented to President.
 Previous observed action: Message on Senate action sent to the House.
-CRS summary excerpt (action date 2025-03-14): Count the Crimes to Cut Act of 2025 This bill establishes public databases of federal criminal offenses. Specifically, the bill requires the Department of Justice to report on and create a public database of all criminal statutory offenses. Additionally, the bill requires federal agencies to report on and create public databases of criminal regulatory offenses that they enforce.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 7a6111451b3e
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 0b19b1cf215f
 
-### 119/hr/2290 — World War II Women's Memorial Location Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2290
-Policy area: Public Lands and Natural Resources
+### 119/hr/10334 — EFIN Verification Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10334
+Policy area: Taxation
+Current action: Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-10): EFIN Verification Act of 2026 This bill requires the Internal Revenue Service (IRS) or a specified validator (e.g., software provider or state agency) to validate that an electronic filing identification number (EFIN) is authorized and active before a federal tax return or other document may be electronically filed with the IRS. (As background, an EFIN is assigned by the IRS to an individual or entity who is authorized to file federal tax returns and other documents on behalf of other taxpayers.) Specifically, the bill requires (1) the IRS to develop a program to validate the status of an EFIN in real time, and (2) EFINs to be validated prior…
+- 2026-12-24T05:00:00Z | text_version | recent_date | Reported in House | event b9d806b33288
+
+### 119/hr/11534 — Combating Loneliness Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11534
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committees on Financial Services, Education and Workforce, and Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event a459475cc205
+
+### 119/hr/11545 — Future Framework Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11545
+Policy area: Unverified
+Current action: Referred to the Committee on Foreign Affairs, and in addition to the Committees on Armed Services, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event 253feb37d379
+
+### 119/hr/11577 — AI Wage Insurance and Worker Transition Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11577
+Policy area: Unverified
+Current action: Referred to the Committee on Ways and Means, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Introduced in House | event df893a314c90
+
+### 119/hr/11579 — Epstein Files Victim and Witness Protection Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11579
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Introduced in House | event 55e76e5fa34a
+
+### 119/hr/11592 — To make permanent the program titled "Assessing the Security and Quality of the U.S. Military Health System Pharmaceutical Supply Chain", to direct the Secretary of Defense to prioritize purchasing medicines with a National Drug Code categorized as low-risk on the Department Essential Medicine list, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11592
+Policy area: Unverified
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-21T05:00:00Z | text_version | historical_catchup | Introduced in House | event b43d3d9b95ae
+
+### 119/hr/3307 — Eastern Mediterranean Gateway Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3307
+Policy area: International Affairs
 Current action: Presented to President.
 Previous observed action: Message on Senate action sent to the House.
-CRS summary excerpt (action date 2026-12-10): World War II Women's Memorial Location Act This bill requires the commemorative work for women who worked on the home front during World War II to be located in the Reserve, an area that generally extends from the U. S. Capitol to the Lincoln Memorial and from the White House to the Jefferson Memorial. (The Reserve is shown in red on this map .) The Department of the Interior and the General Services Administration may not issue a construction permit for the commemorative work, and site preparation or construction may not begin, until Congress approves the final site and design.
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 24ebc947c8d6
-
-### 119/s/3923 — Weather Research and Forecasting Innovation Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3923
-Policy area: Public Lands and Natural Resources
-Current action: Motion to reconsider laid on the table Agreed to without objection.
-Previous observed action: Held at the desk.
-CRS summary excerpt (action date 2026-11-11): Weather Research and Forecasting Innovation Reauthorization Act of 2026 This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA). The bill also requires NOAA to establish programs that support weather forecasting technology, includ…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event 99d9c95aecba
-
-### 119/s/4668 — Protect College Sports Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4668
-Policy area: Sports and Recreation
-Current action: Message on Senate action sent to the House.
-Previous observed action: Senate agreed to the House amendments to S. 4668 by Yea-Nay Vote. 71 - 27. Record Vote Number: 333.
-CRS summary excerpt (action date 2026-12-16): Protect College Sports Act of 2026 This bill establishes requirements for name, image, or likeness (NIL) agreements for college student athletes and provides a limited antitrust exemption for schools and conferences to pool and sell certain college sports media rights. The requirements address elements of the court-approved agreement to settle In re College Athlete NIL Litigation (i.e., House settlement ). The bill also provides competitive grants to eligible Historically Black Colleges and Universities for improvements to broadband, information technology, and media infrastructure. First, the bill statutorily prohibits institutions, conferen…
-- Unknown date | text_version | undated_baseline | Enrolled Bill | event c5886f063759
+CRS summary excerpt (action date 2025-05-08): Eastern Mediterranean Gateway Act This bill requires the Department of State to prioritize the Eastern Mediterranean region in foreign policy, with a focus on energy security and defense cooperation with countries in that region. It also expressly authorizes the State Department to establish or expand multilateral strategic dialogues between the United States and countries in the India-Middle East-Europe Economic Corridor (IMEC) with which the United States has a bilateral strategic dialogue, including dedicated formats for the Eastern Mediterranean countries of Cyprus, Egypt, Greece, and Israel. Additionally, the bill requires the State Depa…
+- 2026-12-17T05:00:00Z | text_version | historical_catchup | Received in Senate | event 862847e9d85c
 
 
 ## Unresolved records
