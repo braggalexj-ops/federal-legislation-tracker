@@ -1,8 +1,8 @@
 # Legislative data feed
 
-Generated: 2026-12-26T03:39:56Z
-Collection completed: 2026-12-26T03:39:58Z
-Lookback start: 2026-12-19T03:39:56Z
+Generated: 2026-12-26T23:26:01Z
+Collection completed: 2026-12-26T23:26:21Z
+Lookback start: 2026-12-19T23:26:01Z
 Listing complete for requested queries: False
 
 ## Coverage
@@ -18,7 +18,7 @@ Listing complete for requested queries: False
 - new discovery events: 0
 - new introductions detected: 0
 - pending records: 1497
-- api requests: 2
+- api requests: 3
 
 ## Daily scope coverage
 - target records: 0
