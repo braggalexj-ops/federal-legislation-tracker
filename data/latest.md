@@ -1,211 +1,42 @@
 # Legislative data feed
 
-Generated: 2026-12-26T01:51:52Z
-Collection completed: 2026-12-26T02:02:14Z
-Lookback start: 2026-12-19T01:51:52Z
-Listing complete for requested queries: True
+Generated: 2026-12-26T03:39:56Z
+Collection completed: 2026-12-26T03:39:58Z
+Lookback start: 2026-12-19T03:39:56Z
+Listing complete for requested queries: False
 
 ## Coverage
-- unique updated bills identified: 1683
-- pending at start: 1500
-- bills attempted: 354
-- complete endpoint sets: 354
-- cached complete records: 1329
-- identified with complete details: 1683
-- titles available: 354
-- official summaries available: 259
-- latest actions available: 354
-- new discovery events: 50
-- new introductions detected: 13
+- unique updated bills identified: 163
+- pending at start: 1497
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 163
+- identified with complete details: 163
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
+- new introductions detected: 0
 - pending records: 1497
-- api requests: 1804
+- api requests: 2
 
 ## Daily scope coverage
-- target records: 385
-- complete records: 385
+- target records: 0
+- complete records: 0
 - pending records: 0
-- cached records: 31
+- cached records: 0
 - historical backfill pending: 1497
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1520/1520 identified records with complete details; 1520 listing actions; 997 pending.
+- Congress 119: 0/0 identified records with complete details; 0 listing actions; 997 pending.
 - Congress 118: 163/163 identified records with complete details; 163 listing actions; 500 pending.
 
 ## Source queries
-- Congress 119: 1520 records; complete=True
+- Congress 119: unavailable records; complete=False
 - Congress 118: 163 records; complete=True
 
 ## Newly detected events
-
-### 119/hr/10334 — EFIN Verification Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/10334
-Policy area: Taxation
-Current action: Placed on the Union Calendar, Calendar No. 828.
-Previous observed action: Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0.
-CRS summary excerpt (action date 2026-09-10): EFIN Verification Act of 2026 This bill requires the Internal Revenue Service (IRS) or a specified validator (e.g., software provider or state agency) to validate that an electronic filing identification number (EFIN) is authorized and active before a federal tax return or other document may be electronically filed with the IRS. (As background, an EFIN is assigned by the IRS to an individual or entity who is authorized to file federal tax returns and other documents on behalf of other taxpayers.) Specifically, the bill requires (1) the IRS to develop a program to validate the status of an EFIN in real time, and (2) EFINs to be validated prior…
-- 2026-12-24 | action | recent_date | Placed on the Union Calendar, Calendar No. 828. | event 10f4f667bb4d
-- 2026-12-24 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-949. | event 4554e1838845
-
-### 119/hr/11612 — To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11612
-Policy area: Unverified
-Current action: Referred to the House Committee on Veterans' Affairs.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Introduced in House | event 26ea8bd9d977
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Veterans' Affairs. | event 9bf933a2696b
-- 2026-12-24 | introduction | recent_date | introduction | event fd6173591aff
-
-### 119/hr/11613 — To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11613
-Policy area: Unverified
-Current action: Referred to the House Committee on Ways and Means.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | introduction | recent_date | introduction | event 45b86ee0037c
-- 2026-12-24 | action | recent_date | Introduced in House | event 91ded9e0ab2a
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Ways and Means. | event f78832f0656a
-
-### 119/hr/11614 — To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11614
-Policy area: Unverified
-Current action: Referred to the House Committee on Energy and Commerce.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Energy and Commerce. | event 0f4fe1a572be
-- 2026-12-24 | introduction | recent_date | introduction | event 59926f9850d1
-- 2026-12-24 | action | recent_date | Introduced in House | event 9f69318129ab
-
-### 119/hr/11615 — To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11615
-Policy area: Unverified
-Current action: Referred to the House Committee on Education and Workforce.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Introduced in House | event 0200515764ab
-- 2026-12-24 | introduction | recent_date | introduction | event 3e0beced71f5
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Education and Workforce. | event be50b49b9395
-
-### 119/hr/11616 — Drive Down Your Bill Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11616
-Policy area: Unverified
-Current action: Referred to the House Committee on Energy and Commerce.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | introduction | recent_date | introduction | event 85b089d3f71c
-- 2026-12-24 | action | recent_date | Introduced in House | event cde7237215bb
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Energy and Commerce. | event d8a74d04dcc8
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event f437dce57f6d
-
-### 119/hr/11617 — Mandatory Groundstop Transparency Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11617
-Policy area: Unverified
-Current action: Referred to the House Committee on Transportation and Infrastructure.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Transportation and Infrastructure. | event 2a2285cc764b
-- 2026-12-24 | introduction | recent_date | introduction | event 4e9d607340cc
-- 2026-12-24 | action | recent_date | Introduced in House | event 74cde0342047
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event b15fa7e7c7da
-
-### 119/hr/11618 — PLATE Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11618
-Policy area: Unverified
-Current action: Referred to the House Committee on the Judiciary.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event 04fd96441fcc
-- 2026-12-24 | introduction | recent_date | introduction | event 90dbcdb38f15
-- 2026-12-24 | action | recent_date | Introduced in House | event a9e518e6581c
-- 2026-12-24 | action | recent_date | Referred to the House Committee on the Judiciary. | event e55b3237d4e4
-
-### 119/hr/11619 — PAID Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11619
-Policy area: Unverified
-Current action: Referred to the House Committee on Financial Services.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Financial Services. | event 0477f19f035b
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event 8ac27a33a517
-- 2026-12-24 | action | recent_date | Introduced in House | event d18795fca9a3
-- 2026-12-24 | introduction | recent_date | introduction | event f41be40ebee8
-
-### 119/hr/11620 — To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11620
-Policy area: Unverified
-Current action: Referred to the House Committee on Ways and Means.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | introduction | recent_date | introduction | event 173f343da8cf
-- 2026-12-24 | action | recent_date | Introduced in House | event 1801b2c360b9
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Ways and Means. | event ebac0d48a5a0
-
-### 119/hr/11621 — To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11621
-Policy area: Unverified
-Current action: Referred to the House Committee on Natural Resources.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Introduced in House | event 82ed785cd3d0
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Natural Resources. | event d4e03feae5b6
-- 2026-12-24 | introduction | recent_date | introduction | event e8b78b7b7f92
-
-### 119/hr/11622 — Identifying Vulnerabilities in Surveillance Technologies Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11622
-Policy area: Unverified
-Current action: Referred to the House Permanent Select Committee on Intelligence.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Referred to the House Permanent Select Committee on Intelligence. | event 0fd0237bb5c8
-- 2026-12-24 | introduction | recent_date | introduction | event 5d4690b852be
-- 2026-12-24 | action | recent_date | Introduced in House | event b5d0142e8f5c
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event da2fff5928b6
-
-### 119/hr/11623 — To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11623
-Policy area: Unverified
-Current action: Referred to the House Committee on Veterans' Affairs.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Introduced in House | event 12886ef1978a
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Veterans' Affairs. | event 1a6ec35dc866
-- 2026-12-24 | introduction | recent_date | introduction | event 4e0de2c3f8da
-
-### 119/hr/3164 — Ensuring Community Access to Pharmacist Services Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/3164
-Policy area: Health
-Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I.
-Previous observed action: Ordered to be Reported in the Nature of a Substitute by Voice Vote.
-CRS summary excerpt (action date 2025-05-01): Ensuring Community Access to Pharmacist Services Act This bill provides for permanent coverage under Medicare of certain pharmacist services. Specifically, the bill provides for permanent coverage of testing and treatment services provided by pharmacists relating to (1) COVID-19, influenza, respiratory syncytial virus (RSV), and streptococcal pharyngitis (strep throat); and (2) other public health needs in relation to a declared public health emergency. (Similar authorities were temporarily granted during the COVID-19 public health emergency.) Such services must be provided in accordance with the applicable state laws governing pharmacists' s…
-- 2026-12-24 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I. | event c20b3d8f012d
-
-### 119/hr/4993 — Joe Fiandra Access to Home Infusion Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/4993
-Policy area: Health
-Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-08-19): Joe Fiandra Access to Home Infusion Act of 2025 This bill provides for Medicare coverage of certain home infusion drugs that are administered by health care professionals at a beneficiary’s home. Specifically, the bill provides for coverage of external infusion pumps and associated home infusion drugs for which (1) the prescription requires that the drug be administered by or under the supervision of a health care professional, (2) a qualified home infusion therapy supplier administers or supervises the administration of the drug at the beneficiary's home, and (3) the prescription requires that the drug be infused at least 12 times per year i…
-- 2026-12-24 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I. | event 3d83f66dad7f
-
-### 119/hr/8875 — Improving Home Dialysis Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/8875
-Policy area: Health
-Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-05-19): Improving Home Dialysis Act of 2026 This bill provides for Medicare coverage of staff-assisted home dialysis respite care and renal mental health services that are furnished at the home of a beneficiary with end-stage renal disease.
-- 2026-12-24 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I. | event 724a59eea20a
-
-### 119/hres/1711 — Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation's right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine's admission to the United Nations as a full member state with voting rights.
-Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1711
-Policy area: Unverified
-Current action: Referred to the House Committee on Foreign Affairs.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-24 | action | recent_date | Referred to the House Committee on Foreign Affairs. | event 19dcecfa6f25
-- 2026-12-24T05:00:00Z | text_version | recent_date | Introduced in House | event 4bd3ddb4dd69
-- 2026-12-24 | introduction | recent_date | introduction | event b3dcd56e579e
-- 2026-12-24 | action | recent_date | Submitted in House | event b61b5ad1255c
 
 
 ## Unresolved records
