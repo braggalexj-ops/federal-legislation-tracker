@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T01:51:43Z",
-  "window_start": "2026-12-20T01:51:43Z",
+  "generated_at": "2026-12-27T03:44:54Z",
+  "window_start": "2026-12-20T03:44:54Z",
   "collection_mode": "daily",
   "daily_action_date_cutoff_eastern": "2026-12-24",
-  "previous_listing_checkpoint": "2026-12-26T01:51:52Z",
+  "previous_listing_checkpoint": "2026-12-27T01:51:43Z",
   "daily_scope_coverage": {
     "target_records": 339,
     "complete_records": 339,
     "pending_records": 0,
-    "cached_records": 17,
+    "cached_records": 339,
     "historical_backfill_pending": 1497,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
@@ -33,17 +33,17 @@
   "coverage": {
     "unique_updated_bills_identified": 1529,
     "pending_at_start": 1497,
-    "bills_attempted": 322,
-    "complete_endpoint_sets": 322,
-    "cached_complete_records": 1207,
+    "bills_attempted": 0,
+    "complete_endpoint_sets": 0,
+    "cached_complete_records": 1529,
     "identified_with_complete_details": 1529,
-    "titles_available": 322,
-    "official_summaries_available": 249,
-    "latest_actions_available": 322,
+    "titles_available": 0,
+    "official_summaries_available": 0,
+    "latest_actions_available": 0,
     "new_discovery_events": 0,
     "new_introductions_detected": 0,
     "pending_records": 1497,
-    "api_requests": 1626
+    "api_requests": 7
   },
   "coverage_by_congress": {
     "119": {
@@ -51,7 +51,7 @@
       "listed_titles": 1366,
       "listed_latest_actions": 1366,
       "identified_with_complete_details": 1366,
-      "cached_complete": 1044,
+      "cached_complete": 1366,
       "pending": 997,
       "recent_action_date_identified": 0,
       "recent_action_date_complete": 0
@@ -269829,5 +269829,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2026-12-27T01:57:22Z"
+  "completed_at": "2026-12-27T03:46:18Z"
 }
