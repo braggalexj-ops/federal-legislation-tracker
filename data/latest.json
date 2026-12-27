@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-27T03:44:54Z",
-  "window_start": "2026-12-20T03:44:54Z",
+  "generated_at": "2026-12-27T23:27:24Z",
+  "window_start": "2026-12-20T23:27:24Z",
   "collection_mode": "daily",
-  "daily_action_date_cutoff_eastern": "2026-12-24",
-  "previous_listing_checkpoint": "2026-12-27T01:51:43Z",
+  "daily_action_date_cutoff_eastern": "2026-12-25",
+  "previous_listing_checkpoint": "2026-12-27T03:44:54Z",
   "daily_scope_coverage": {
-    "target_records": 339,
-    "complete_records": 339,
+    "target_records": 322,
+    "complete_records": 322,
     "pending_records": 0,
-    "cached_records": 339,
+    "cached_records": 322,
     "historical_backfill_pending": 1497,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
-  "recent_action_date_cutoff_eastern": "2026-12-25",
+  "recent_action_date_cutoff_eastern": "2026-12-26",
   "active_congress": 119,
   "listing_complete_for_requested_queries": true,
   "sources": [
     {
       "congress": 119,
-      "retrieved": 1366,
+      "retrieved": 1354,
       "warnings": [],
       "ok": true
     },
@@ -31,12 +31,12 @@
     }
   ],
   "coverage": {
-    "unique_updated_bills_identified": 1529,
+    "unique_updated_bills_identified": 1517,
     "pending_at_start": 1497,
     "bills_attempted": 0,
     "complete_endpoint_sets": 0,
-    "cached_complete_records": 1529,
-    "identified_with_complete_details": 1529,
+    "cached_complete_records": 1517,
+    "identified_with_complete_details": 1517,
     "titles_available": 0,
     "official_summaries_available": 0,
     "latest_actions_available": 0,
@@ -47,11 +47,11 @@
   },
   "coverage_by_congress": {
     "119": {
-      "identified_in_window": 1366,
-      "listed_titles": 1366,
-      "listed_latest_actions": 1366,
-      "identified_with_complete_details": 1366,
-      "cached_complete": 1366,
+      "identified_in_window": 1354,
+      "listed_titles": 1354,
+      "listed_latest_actions": 1354,
+      "identified_with_complete_details": 1354,
+      "cached_complete": 1354,
       "pending": 997,
       "recent_action_date_identified": 0,
       "recent_action_date_complete": 0
@@ -205643,41 +205643,6 @@
       "detail_status": "pending",
       "listing_only": true
     },
-    "119/s/6061": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-20T23:34:15Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6061.xml",
-      "id": "119/s/6061",
-      "introduced_date": "2026-12-17",
-      "latest_action": {
-        "actionDate": "2026-12-17",
-        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
-      },
-      "policy_area": null,
-      "previous_observed_action": null,
-      "seed_fingerprint": "fdadbe59dc60cc759becba06662522ea65b2498c64555a050005ea990dcfe378",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "S001184",
-          "firstName": "Tim",
-          "fullName": "Sen. Scott, Tim [R-SC]",
-          "isByRequest": "N",
-          "lastName": "Scott",
-          "party": "R",
-          "state": "SC",
-          "url": "https://api.congress.gov/v3/member/S001184?format=json"
-        }
-      ],
-      "summary": null,
-      "summary_available": false,
-      "text_versions": [],
-      "title": "A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes.",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061",
-      "warnings": []
-    },
     "119/s/6084": {
       "amendments": [],
       "detail_checked_at": "2026-12-22T23:30:00Z",
@@ -241964,6 +241929,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/s/3095": {
+      "id": "119/s/3095",
+      "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
+      "latest_action": {
+        "actionDate": "2025-11-03",
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259."
+      },
+      "introduced_date": "2025-11-03",
+      "update_date": "2026-12-27",
+      "update_date_including_text": "2026-12-27",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "daily"
+    },
     "119/hr/3484": {
       "id": "119/hr/3484",
       "title": "Business Owners Protection Act of 2025",
@@ -243571,22 +243552,6 @@
       "detail_status": "complete",
       "collection_scope": "daily"
     },
-    "119/s/2309": {
-      "id": "119/s/2309",
-      "title": "Veteran Burial Timeliness and Death Certificate Accountability Act",
-      "latest_action": {
-        "actionDate": "2026-12-16",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 776."
-      },
-      "introduced_date": "2025-07-16",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2309",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/s/2333": {
       "id": "119/s/2333",
       "title": "Health Records Enhancement Act",
@@ -244316,7 +244281,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4993": {
       "id": "119/hr/4993",
@@ -244332,23 +244297,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
-    },
-    "119/s/3095": {
-      "id": "119/s/3095",
-      "title": "An original bill to require the Secretary of Agriculture to convey a parcel of property of the Forest Service to Perry County, Arkansas, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2025-11-03",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 259."
-      },
-      "introduced_date": "2025-11-03",
-      "update_date": "2026-12-27",
-      "update_date_including_text": "2026-12-27",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3095",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/482": {
       "id": "119/sres/482",
@@ -247478,6 +247427,22 @@
       "detail_status": "complete",
       "collection_scope": "daily"
     },
+    "119/s/4767": {
+      "id": "119/s/4767",
+      "title": "Renewing the African American Civil Rights Network Act",
+      "latest_action": {
+        "actionDate": "2026-12-03",
+        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 764."
+      },
+      "introduced_date": "2026-06-11",
+      "update_date": "2026-12-23",
+      "update_date_including_text": "2026-12-23",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/3194": {
       "id": "119/s/3194",
       "title": "Monterey Bay National Heritage Area Study Act",
@@ -248347,7 +248312,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9289": {
       "id": "119/hr/9289",
@@ -250736,22 +250701,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/s/4767": {
-      "id": "119/s/4767",
-      "title": "Renewing the African American Civil Rights Network Act",
-      "latest_action": {
-        "actionDate": "2026-12-03",
-        "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 764."
-      },
-      "introduced_date": "2026-06-11",
-      "update_date": "2026-12-23",
-      "update_date_including_text": "2026-12-23",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4767",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/hr/11220": {
       "id": "119/hr/11220",
       "title": "To amend title 5, United States Code, to specify civil remedies for failure by an agency to comply with disclosure or accounting requirements, and for other purposes.",
@@ -251842,6 +251791,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/s/5881": {
+      "id": "119/s/5881",
+      "title": "Tax Refund Protection Act",
+      "latest_action": {
+        "actionDate": "2026-12-09",
+        "text": "Read twice and referred to the Committee on Finance."
+      },
+      "introduced_date": "2026-12-09",
+      "update_date": "2026-12-22",
+      "update_date_including_text": "2026-12-22",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5881",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/5239": {
       "id": "119/s/5239",
       "title": "American Glove Act of 2026",
@@ -252359,22 +252324,6 @@
       "update_date": "2026-12-25",
       "update_date_including_text": "2026-12-25",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/10334",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
-    "119/s/5881": {
-      "id": "119/s/5881",
-      "title": "Tax Refund Protection Act",
-      "latest_action": {
-        "actionDate": "2026-12-09",
-        "text": "Read twice and referred to the Committee on Finance."
-      },
-      "introduced_date": "2026-12-09",
-      "update_date": "2026-12-22",
-      "update_date_including_text": "2026-12-22",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5881",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -255776,22 +255725,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/hr/11515": {
-      "id": "119/hr/11515",
-      "title": "ICE and CBP Offices of Professional Responsibility Transparency Act of 2026",
-      "latest_action": {
-        "actionDate": "2026-12-16",
-        "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "introduced_date": "2026-12-16",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11515",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/hr/11482": {
       "id": "119/hr/11482",
       "title": "WINGS Act",
@@ -256289,6 +256222,38 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/hres/1706": {
+      "id": "119/hres/1706",
+      "title": "Honoring the life and legacy of Jaswant Singh Khalra, and expressing support for accountability for his abduction and murder.",
+      "latest_action": {
+        "actionDate": "2026-12-16",
+        "text": "Referred to the House Committee on Foreign Affairs."
+      },
+      "introduced_date": "2026-12-16",
+      "update_date": "2026-12-21",
+      "update_date_including_text": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1706",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
+    "119/hr/11560": {
+      "id": "119/hr/11560",
+      "title": "Safer Sports for Athletes Act of 2026",
+      "latest_action": {
+        "actionDate": "2026-12-17",
+        "text": "Referred to the House Committee on the Judiciary."
+      },
+      "introduced_date": "2026-12-17",
+      "update_date": "2026-12-22",
+      "update_date_including_text": "2026-12-22",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11560",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/6019": {
       "id": "119/s/6019",
       "title": "James T. Woods Act",
@@ -256365,38 +256330,6 @@
       "update_date": "2026-12-24",
       "update_date_including_text": "2026-12-24",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/hres/1706": {
-      "id": "119/hres/1706",
-      "title": "Honoring the life and legacy of Jaswant Singh Khalra, and expressing support for accountability for his abduction and murder.",
-      "latest_action": {
-        "actionDate": "2026-12-16",
-        "text": "Referred to the House Committee on Foreign Affairs."
-      },
-      "introduced_date": "2026-12-16",
-      "update_date": "2026-12-21",
-      "update_date_including_text": "2026-12-21",
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1706",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/hr/11560": {
-      "id": "119/hr/11560",
-      "title": "Safer Sports for Athletes Act of 2026",
-      "latest_action": {
-        "actionDate": "2026-12-17",
-        "text": "Referred to the House Committee on the Judiciary."
-      },
-      "introduced_date": "2026-12-17",
-      "update_date": "2026-12-22",
-      "update_date_including_text": "2026-12-22",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11560",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -257090,22 +257023,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/s/6061": {
-      "id": "119/s/6061",
-      "title": "A bill to amend the Export Control Reform Act of 2018 to require that entities majority-owned by entities on the Entity List or the Military End-User List be subject to the same export restrictions, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-17",
-        "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
-      },
-      "introduced_date": "2026-12-17",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6061",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/sres/1005": {
       "id": "119/sres/1005",
       "title": "A resolution commending and congratulating the Golden State Valkyries for winning the 2026 Women's National Basketball Association Finals.",
@@ -257154,22 +257071,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/s/6086": {
-      "id": "119/s/6086",
-      "title": "A bill to amend the Internal Revenue Code of 1986 to create a refundable tax credit for infertility care expenses.",
-      "latest_action": {
-        "actionDate": "2026-12-19",
-        "text": "Read twice and referred to the Committee on Finance."
-      },
-      "introduced_date": "2026-12-19",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6086",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/sres/1008": {
       "id": "119/sres/1008",
       "title": "A resolution amending the Standing Rules of the Senate to limit debate on motions to proceed.",
@@ -257181,22 +257082,6 @@
       "update_date": "2026-12-24",
       "update_date_including_text": "2026-12-24",
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1008",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/s/6087": {
-      "id": "119/s/6087",
-      "title": "A bill to amend the Rebuilding Economic Prosperity and Opportunity for Ukrainians Act to require the prompt seizure of Russian sovereign assets for the benefit of Ukraine, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-19",
-        "text": "Read twice and referred to the Committee on Foreign Relations."
-      },
-      "introduced_date": "2026-12-19",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6087",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -257250,102 +257135,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/s/1": {
-      "id": "119/s/1",
-      "title": "A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/sres/1012": {
-      "id": "119/sres/1012",
-      "title": "A resolution honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1012",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/s/10": {
-      "id": "119/s/10",
-      "title": "A bill to combat illegal, unreported, and unregulated fishing at its sources globally, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Read twice and referred to the Committee on Commerce, Science, and Transportation."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/10",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/s/7": {
-      "id": "119/s/7",
-      "title": "A bill to direct the Administrator of General Services to provide to the Board of Regents of the Smithsonian Institution the right of first refusal for the transfer of the Orville Wright Federal Building site in Washington, District of Columbia, to the Smithsonian Institution for the Smithsonian American Women's History Museum.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/7",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/s/3": {
-      "id": "119/s/3",
-      "title": "A bill to designate Tiananmen Square Memorial Boulevard in Washington, District of Columbia, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/sres/1011": {
-      "id": "119/sres/1011",
-      "title": "A resolution amending the Standing Rules of the Senate to ban sexual relationships between Senators and Senate employees.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Submitted in the Senate, considered, and agreed to without amendment by Unanimous Consent."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1011",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/sres/1010": {
       "id": "119/sres/1010",
       "title": "A resolution commemorating the 150th anniversary of the American Library Association.",
@@ -257357,22 +257146,6 @@
       "update_date": "2026-12-24",
       "update_date_including_text": "2026-12-24",
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1010",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
-    "119/s/4": {
-      "id": "119/s/4",
-      "title": "A bill to provide for the long-term improvement of Historically Black Colleges and Universities, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-12-20",
-        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
-      },
-      "introduced_date": "2026-12-20",
-      "update_date": "2026-12-20",
-      "update_date_including_text": "2026-12-20",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -258035,7 +257808,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11616": {
       "id": "119/hr/11616",
@@ -258051,7 +257824,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11614": {
       "id": "119/hr/11614",
@@ -258067,7 +257840,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11617": {
       "id": "119/hr/11617",
@@ -258083,7 +257856,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11612": {
       "id": "119/hr/11612",
@@ -258099,7 +257872,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11615": {
       "id": "119/hr/11615",
@@ -258115,7 +257888,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11620": {
       "id": "119/hr/11620",
@@ -258131,7 +257904,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1711": {
       "id": "119/hres/1711",
@@ -258147,7 +257920,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11618": {
       "id": "119/hr/11618",
@@ -258163,7 +257936,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11623": {
       "id": "119/hr/11623",
@@ -258179,7 +257952,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11619": {
       "id": "119/hr/11619",
@@ -258195,7 +257968,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11613": {
       "id": "119/hr/11613",
@@ -258211,7 +257984,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11622": {
       "id": "119/hr/11622",
@@ -258227,7 +258000,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/51": {
       "id": "118/hr/51",
@@ -269829,5 +269602,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2026-12-27T03:46:18Z"
+  "completed_at": "2026-12-27T23:28:19Z"
 }
