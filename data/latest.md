@@ -1,30 +1,30 @@
 # Legislative data feed
 
-Generated: 2026-12-28T02:00:11Z
-Collection completed: 2026-12-28T02:06:59Z
-Lookback start: 2026-12-21T02:00:11Z
+Generated: 2026-12-28T03:53:15Z
+Collection completed: 2026-12-28T03:54:14Z
+Lookback start: 2026-12-21T03:53:15Z
 Listing complete for requested queries: True
 
 ## Coverage
 - unique updated bills identified: 1514
 - pending at start: 1497
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 1192
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 1514
 - identified with complete details: 1514
-- titles available: 322
-- official summaries available: 249
-- latest actions available: 322
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
 - new discovery events: 0
 - new introductions detected: 0
 - pending records: 1497
-- api requests: 1624
+- api requests: 7
 
 ## Daily scope coverage
 - target records: 322
 - complete records: 322
 - pending records: 0
-- cached records: 0
+- cached records: 322
 - historical backfill pending: 1497
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 

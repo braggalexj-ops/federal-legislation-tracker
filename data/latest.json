@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T02:00:11Z",
-  "window_start": "2026-12-21T02:00:11Z",
+  "generated_at": "2026-12-28T03:53:15Z",
+  "window_start": "2026-12-21T03:53:15Z",
   "collection_mode": "daily",
   "daily_action_date_cutoff_eastern": "2026-12-25",
-  "previous_listing_checkpoint": "2026-12-27T23:27:24Z",
+  "previous_listing_checkpoint": "2026-12-28T02:00:11Z",
   "daily_scope_coverage": {
     "target_records": 322,
     "complete_records": 322,
     "pending_records": 0,
-    "cached_records": 0,
+    "cached_records": 322,
     "historical_backfill_pending": 1497,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
@@ -33,17 +33,17 @@
   "coverage": {
     "unique_updated_bills_identified": 1514,
     "pending_at_start": 1497,
-    "bills_attempted": 322,
-    "complete_endpoint_sets": 322,
-    "cached_complete_records": 1192,
+    "bills_attempted": 0,
+    "complete_endpoint_sets": 0,
+    "cached_complete_records": 1514,
     "identified_with_complete_details": 1514,
-    "titles_available": 322,
-    "official_summaries_available": 249,
-    "latest_actions_available": 322,
+    "titles_available": 0,
+    "official_summaries_available": 0,
+    "latest_actions_available": 0,
     "new_discovery_events": 0,
     "new_introductions_detected": 0,
     "pending_records": 1497,
-    "api_requests": 1624
+    "api_requests": 7
   },
   "coverage_by_congress": {
     "119": {
@@ -51,7 +51,7 @@
       "listed_titles": 1351,
       "listed_latest_actions": 1351,
       "identified_with_complete_details": 1351,
-      "cached_complete": 1029,
+      "cached_complete": 1351,
       "pending": 997,
       "recent_action_date_identified": 0,
       "recent_action_date_complete": 0
@@ -87,32 +87,6 @@
   ],
   "new_events": [],
   "recent_events": [
-    {
-      "bill_id": "119/sres/1003",
-      "date": "2026-12-17T05:00:00Z",
-      "id": "ed3faa04179fc64698c97f380a57343ac7a426e5c538eba179ea36a4f41684f6",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-17T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/sres1003/BILLS-119sres1003is.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/sres1003/BILLS-119sres1003is.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/sres1003/BILLS-119sres1003is.xml"
-          }
-        ],
-        "type": "Introduced in Senate"
-      },
-      "discovered_at": "2026-12-21T02:12:46Z",
-      "reporting_class": "historical_catchup"
-    },
     {
       "bill_id": "118/hr/2670",
       "date": "",
@@ -265379,5 +265353,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2026-12-28T02:06:59Z"
+  "completed_at": "2026-12-28T03:54:14Z"
 }
