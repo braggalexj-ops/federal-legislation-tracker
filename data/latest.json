@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-29T03:04:03Z",
-  "window_start": "2026-12-22T03:04:03Z",
+  "generated_at": "2026-12-29T04:57:42Z",
+  "window_start": "2026-12-22T04:57:42Z",
   "collection_mode": "daily",
   "daily_action_date_cutoff_eastern": "2026-12-26",
-  "previous_listing_checkpoint": "2026-12-28T03:53:15Z",
+  "previous_listing_checkpoint": "2026-12-29T03:04:03Z",
   "daily_scope_coverage": {
-    "target_records": 468,
-    "complete_records": 468,
+    "target_records": 332,
+    "complete_records": 332,
     "pending_records": 0,
-    "cached_records": 0,
+    "cached_records": 324,
     "historical_backfill_pending": 1485,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
@@ -32,18 +32,18 @@
   ],
   "coverage": {
     "unique_updated_bills_identified": 1446,
-    "pending_at_start": 1497,
-    "bills_attempted": 468,
-    "complete_endpoint_sets": 468,
-    "cached_complete_records": 978,
+    "pending_at_start": 1485,
+    "bills_attempted": 8,
+    "complete_endpoint_sets": 8,
+    "cached_complete_records": 1438,
     "identified_with_complete_details": 1446,
-    "titles_available": 468,
-    "official_summaries_available": 327,
-    "latest_actions_available": 468,
-    "new_discovery_events": 16,
+    "titles_available": 8,
+    "official_summaries_available": 0,
+    "latest_actions_available": 8,
+    "new_discovery_events": 0,
     "new_introductions_detected": 0,
     "pending_records": 1485,
-    "api_requests": 2354
+    "api_requests": 47
   },
   "coverage_by_congress": {
     "119": {
@@ -51,7 +51,7 @@
       "listed_titles": 1289,
       "listed_latest_actions": 1289,
       "identified_with_complete_details": 1289,
-      "cached_complete": 828,
+      "cached_complete": 1281,
       "pending": 985,
       "recent_action_date_identified": 2,
       "recent_action_date_complete": 2
@@ -61,7 +61,7 @@
       "listed_titles": 157,
       "listed_latest_actions": 157,
       "identified_with_complete_details": 157,
-      "cached_complete": 150,
+      "cached_complete": 157,
       "pending": 500,
       "recent_action_date_identified": 0,
       "recent_action_date_complete": 0
@@ -85,160 +85,7 @@
     "CRS summaries may lag, and may describe an earlier version. Text version publication is not proof of substantive changes.",
     "GovInfo XML fallback enriches already identified bills; it does not independently enumerate the universe."
   ],
-  "new_events": [
-    {
-      "action": {
-        "actionDate": "2026-12-23",
-        "text": "Signed by President."
-      },
-      "bill_id": "119/hr/11270",
-      "date": "2026-12-23",
-      "id": "ea729e6a6609fe7afa8fe1f1292519fa2904f451672f5890f493354251c8244c",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": {
-        "actionDate": "2026-12-18",
-        "text": "Presented to President."
-      },
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/3510",
-      "date": "2026-12-28T15:46:29Z",
-      "id": "81a4c564cbac7aa586021200e4e288636b858333586055ac55fd0e9f59154e3b",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-05-20",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/3994",
-      "date": "2026-12-28T15:57:38Z",
-      "id": "31eb214312ad48d6c05cb686505ec43f3ecf28d713664e722ef8681235c0fa2b",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-06-12",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/4186",
-      "date": "2026-12-28T16:00:14Z",
-      "id": "9423bb95ceccbf34b886fcc5e1041f5fff921e0014c5c3314a35e485991f863c",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-06-26",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/4945",
-      "date": "2026-12-28T16:06:38Z",
-      "id": "d68bb853f7d2df3f3a0ba8d0dfba3eade82e54a245a45acba8090ac3918bf5da",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-08-08",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/5399",
-      "date": "2026-12-28T16:11:59Z",
-      "id": "5d857f57b153fb0a3449ce2185645dd457da077ee31519335b6d8fe8841abf90",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-09-16",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/5524",
-      "date": "2026-12-28T16:22:07Z",
-      "id": "a788073a7fdf46660645481b846b8263d43f315077d94e6999f58fef7f51b8c4",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-09-19",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/5668",
-      "date": "2026-12-28T16:28:55Z",
-      "id": "db7cf7e9ad1c1545aa7d34c0c7a4e2dbb5661d0c698fc3e9da6ac078a921f87c",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-09-30",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/5691",
-      "date": "2026-12-28T16:31:15Z",
-      "id": "655371be6857a8aa4d552e72ce405be082414f7b538be8203d3b0f3314f95729",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-10-03",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/6532",
-      "date": "2026-12-28T16:36:31Z",
-      "id": "6f0bf04bfeb80913433a49b8a60a8ba631eed007e28a7f814af8589b591fac16",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-12-09",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/hr/8263",
-      "date": "2026-12-28T16:49:44Z",
-      "id": "007bf2bbd381f10fbd8a063607109492a11d0111fae25816030abd9bb18bf7de",
-      "kind": "summary_publication",
-      "summary_action_date": "2026-04-14",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-28",
-        "text": "Signed by President."
-      },
-      "bill_id": "119/hr/8481",
-      "date": "2026-12-28",
-      "id": "c7a9c8a25ae8350ec6c6a26701a34c72e3e5b5296940d77e54ec9ec43a6c7983",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": {
-        "actionDate": "2026-12-21",
-        "text": "Presented to President."
-      },
-      "reporting_class": "recent_date"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-28",
-        "text": "Signed by President."
-      },
-      "bill_id": "119/hr/9237",
-      "date": "2026-12-28",
-      "id": "3794156a67c0c2bc5eaaa69aae034b525df6aa07ab7fbdde6600f1932a18616f",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": {
-        "actionDate": "2026-12-21",
-        "text": "Presented to President."
-      },
-      "reporting_class": "recent_date"
-    },
-    {
-      "bill_id": "119/hr/9698",
-      "date": "2026-12-28T16:56:23Z",
-      "id": "4332fa396986385dcc0e0411a002d51e1ac0d10d793c224d329dbf071ee74c59",
-      "kind": "summary_publication",
-      "summary_action_date": "2026-07-15",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/s/2330",
-      "date": "2026-12-28T16:02:54Z",
-      "id": "51d9d3864028f34ebb9617ac142c842d0ab9ad7e6eeb0bdc84b9c7530f61de17",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-07-17",
-      "reporting_class": "administrative_summary_update"
-    },
-    {
-      "bill_id": "119/s/2892",
-      "date": "2026-12-28T16:16:38Z",
-      "id": "f4b9bf997ea9e0760491b0bcf6675d29403a3b8f488078e0a0bedd2a42373a55",
-      "kind": "summary_publication",
-      "summary_action_date": "2025-09-18",
-      "reporting_class": "administrative_summary_update"
-    }
-  ],
+  "new_events": [],
   "recent_events": [
     {
       "amendment": {
@@ -80105,7 +79952,7 @@
     },
     "119/hr/11487": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11487.xml",
@@ -80117,7 +79964,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "9c65702fe591d17d5d071f4ca07cdca78321fa216f866c0fb1ed473b167f730c",
+      "seed_fingerprint": "01e318d06a0f4c70e5ea33316b57ab3265116fcb4c1fa93683893ca51eb5c8ee",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -80153,7 +80000,7 @@
           "type": "Introduced in House"
         }
       ],
-      "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+      "title": "SAFE GRID Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
       "warnings": []
     },
@@ -189429,7 +189276,7 @@
     },
     "119/s/5903": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5903.xml",
@@ -189441,7 +189288,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "654ab1f8c17b530d0f60258bf93913d2f8328f525531be5ac841329fe7d2483d",
+      "seed_fingerprint": "f41a08538e9d2111b27ade66338778c5423e929ebacafc66fdda0ad12294928b",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -189477,7 +189324,7 @@
           "type": "Introduced in Senate"
         }
       ],
-      "title": "A bill to direct the Secretary of Veterans Affairs to establish a pilot program to use four-dimensional functional lung imaging software product to identify respiratory disorders and lung disease in veterans, and for other purposes.",
+      "title": "AIR CARE for Vets Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5903",
       "warnings": []
     },
@@ -190901,7 +190748,7 @@
     },
     "119/s/5939": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5939.xml",
@@ -190913,7 +190760,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "05c99d77d8ff91ececfeb44a394082eb3c3f500a8a8acf548c069d7bfaeadaaf",
+      "seed_fingerprint": "8b1304435d976c3fc28dd5e6ba4ac27ae291a05ab07a0bddba283efef7885c3e",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -190950,7 +190797,7 @@
           "type": "Introduced in Senate"
         }
       ],
-      "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
+      "title": "Solitary Confinement Reform Act",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5939",
       "warnings": []
     },
@@ -191659,7 +191506,7 @@
     },
     "119/s/5957": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5957.xml",
@@ -191671,7 +191518,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "90ea3020157ef0dca21d4f775301ec31024730d27d3fe80ea87cbbc28997b897",
+      "seed_fingerprint": "301aa10e7d0ea76fbb7622fbd4cdf853d19e875198324a2dee78e8d5e096ffcf",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -191707,7 +191554,7 @@
           "type": "Introduced in Senate"
         }
       ],
-      "title": "A bill to improve the Federal judiciary.",
+      "title": "Judicial Improvements and Technical Corrections Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5957",
       "warnings": []
     },
@@ -192146,7 +191993,7 @@
     },
     "119/s/5976": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5976.xml",
@@ -192158,7 +192005,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "4bcaea46c65d34f27e66643c8b8f2198b3b7b3a622f91af7ed75e0d66a093c9a",
+      "seed_fingerprint": "ab5e4374e9bab96271041af809b93a6444a6e8226a73a46ed1f263a1c5d1a73e",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -192200,7 +192047,7 @@
     },
     "119/s/5980": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5980.xml",
@@ -192212,7 +192059,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "fcb1ed50932daeddc1ededf4c9d3f7e22fa4efbcebaff365c6c4445bdcd9c99a",
+      "seed_fingerprint": "72209bab42605595d7d6f6c98bc050a30daa04ea3e9749bfb36b9ca858cef687",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -192248,7 +192095,7 @@
           "type": "Introduced in Senate"
         }
       ],
-      "title": "A bill to amend the definition of youth offender in the District of Columbia, and for other purposes.",
+      "title": "DC Violent Crime Accountability Act",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5980",
       "warnings": []
     },
@@ -192619,7 +192466,7 @@
     },
     "119/s/6002": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6002.xml",
@@ -192631,7 +192478,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "55ec3cb3c6c5275a283244aa0eb898745c06d2c6cb0aa2502514bb0e2801be6e",
+      "seed_fingerprint": "4d857ef4d6caa3a584e273269b6d37751a719bcdf32615cd7f84728fcd9abdcc",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -192668,7 +192515,7 @@
           "type": "Introduced in Senate"
         }
       ],
-      "title": "A bill to support and fund the Federal procurement of clean energy products, and for other purposes.",
+      "title": "Buy Green Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6002",
       "warnings": []
     },
@@ -192728,7 +192575,7 @@
     },
     "119/s/6016": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T03:04:03Z",
+      "detail_checked_at": "2026-12-29T04:57:42Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6016.xml",
@@ -192740,7 +192587,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "83dca0c1d2e056a5b0ae22f6fe9efbd8c13eabb05777c1224c4200210322f0b2",
+      "seed_fingerprint": "357e582ccd0d422e809a1800900f40cff4a45b076e3ada09395df8610ff146ee",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -192756,8 +192603,27 @@
       ],
       "summary": null,
       "summary_available": false,
-      "text_versions": [],
-      "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to prohibit the listing for trading, accepting for clearing, or otherwise offering to the public by or through a registered entity of certain agreements, contracts, swaps, or transactions the settlement of which is based on the outcome or timing of a clinical investigation or covered submission, and for other purposes.",
+      "text_versions": [
+        {
+          "date": "2026-12-16T05:00:00Z",
+          "formats": [
+            {
+              "type": "Formatted Text",
+              "url": "https://www.congress.gov/119/bills/s6016/BILLS-119s6016is.htm"
+            },
+            {
+              "type": "PDF",
+              "url": "https://www.congress.gov/119/bills/s6016/BILLS-119s6016is.pdf"
+            },
+            {
+              "type": "Formatted XML",
+              "url": "https://www.congress.gov/119/bills/s6016/BILLS-119s6016is.xml"
+            }
+          ],
+          "type": "Introduced in Senate"
+        }
+      ],
+      "title": "No Betting on Patients Act",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6016",
       "warnings": []
     },
@@ -201103,22 +200969,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/s/593": {
-      "id": "119/s/593",
-      "title": "Nationwide Consumer and Fuel Retailer Choice Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-02-13",
-        "text": "Read twice and referred to the Committee on Environment and Public Works."
-      },
-      "introduced_date": "2025-02-13",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/593",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/s/581": {
       "id": "119/s/581",
       "title": "Fair Milk Pricing for Farmers Act",
@@ -202580,22 +202430,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/hr/2203": {
-      "id": "119/hr/2203",
-      "title": "Innovative FEED Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-03-18",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "introduced_date": "2025-03-18",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2203",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/sres/132": {
       "id": "119/sres/132",
@@ -204677,22 +204511,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/hr/3212": {
-      "id": "119/hr/3212",
-      "title": "LAST ACRE Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-05-06",
-        "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
-      },
-      "introduced_date": "2025-05-06",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3212",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/hr/3218": {
       "id": "119/hr/3218",
       "title": "Reproductive Data Privacy and Protection Act",
@@ -205382,22 +205200,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/s/1769": {
-      "id": "119/s/1769",
-      "title": "Farmer to Farmer Education Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-05-14",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "introduced_date": "2025-05-14",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1769",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/hr/3372": {
       "id": "119/hr/3372",
       "title": "Law Enforcement Scenario-Based Training for Safety and De-Escalation Act of 2025",
@@ -205557,22 +205359,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/s/1788": {
-      "id": "119/s/1788",
-      "title": "Civilian Conservation Center Enhancement Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-05-15",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "introduced_date": "2025-05-15",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1788",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/s/1792": {
       "id": "119/s/1792",
@@ -205781,22 +205567,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/s/1906": {
-      "id": "119/s/1906",
-      "title": "Innovative FEED Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-05-22",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "introduced_date": "2025-05-22",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1906",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/hr/3577": {
       "id": "119/hr/3577",
@@ -209352,22 +209122,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/s/3427": {
-      "id": "119/s/3427",
-      "title": "Domestic Organic Investment Act of 2025",
-      "latest_action": {
-        "actionDate": "2025-12-10",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
-      },
-      "introduced_date": "2025-12-10",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3427",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/hres/939": {
       "id": "119/hres/939",
       "title": "Impeaching Donald John Trump, President of the United States for high crimes and misdemeanors.",
@@ -209513,22 +209267,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/hr/6944": {
-      "id": "119/hr/6944",
-      "title": "To require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.",
-      "latest_action": {
-        "actionDate": "2026-01-06",
-        "text": "Referred to the House Committee on Agriculture."
-      },
-      "introduced_date": "2026-01-06",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6944",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/sres/543": {
       "id": "119/sres/543",
       "title": "A resolution commending Centenary College of Louisiana on the occasion of its bicentennial and its years of service to the State of Louisiana and the United States.",
@@ -209624,22 +209362,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/hr/6593": {
-      "id": "119/hr/6593",
-      "title": "Domestic Organic Investment Act of 2025",
-      "latest_action": {
-        "actionDate": "2026-01-13",
-        "text": "Referred to the Subcommittee on Nutrition and Foreign Agriculture."
-      },
-      "introduced_date": "2025-12-10",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6593",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/s/3620": {
       "id": "119/s/3620",
@@ -210651,22 +210373,6 @@
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
     },
-    "119/s/4152": {
-      "id": "119/s/4152",
-      "title": "Fertilizer Transparency Act of 2026",
-      "latest_action": {
-        "actionDate": "2026-03-19",
-        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1369-1370)"
-      },
-      "introduced_date": "2026-03-19",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4152",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
-    },
     "119/s/4148": {
       "id": "119/s/4148",
       "title": "Homegrown Fertilizer Act",
@@ -210714,22 +210420,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/hr/8104": {
-      "id": "119/hr/8104",
-      "title": "Fertilizer Transparency Act of 2026",
-      "latest_action": {
-        "actionDate": "2026-03-26",
-        "text": "Referred to the House Committee on Agriculture."
-      },
-      "introduced_date": "2026-03-26",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8104",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/hr/8123": {
       "id": "119/hr/8123",
@@ -211003,22 +210693,6 @@
       "seen_in_current_listing": false,
       "detail_status": "pending",
       "collection_scope": "historical_backfill"
-    },
-    "119/hr/8533": {
-      "id": "119/hr/8533",
-      "title": "Farmer to Farmer Education Act of 2026",
-      "latest_action": {
-        "actionDate": "2026-04-27",
-        "text": "Referred to the House Committee on Agriculture."
-      },
-      "introduced_date": "2026-04-27",
-      "update_date": "2026-12-28",
-      "update_date_including_text": "2026-12-28",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8533",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "daily"
     },
     "119/sres/668": {
       "id": "119/sres/668",
@@ -222873,7 +222547,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/326": {
       "id": "119/s/326",
@@ -223115,6 +222789,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/s/593": {
+      "id": "119/s/593",
+      "title": "Nationwide Consumer and Fuel Retailer Choice Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-02-13",
+        "text": "Read twice and referred to the Committee on Environment and Public Works."
+      },
+      "introduced_date": "2025-02-13",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/593",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/hr/388": {
       "id": "119/hr/388",
       "title": "Cattle Fever Tick Eradication Program Enhancement Act",
@@ -223129,7 +222819,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/698": {
       "id": "119/s/698",
@@ -223274,6 +222964,22 @@
       "seen_in_current_listing": true,
       "detail_status": "complete",
       "collection_scope": "daily"
+    },
+    "119/hr/2203": {
+      "id": "119/hr/2203",
+      "title": "Innovative FEED Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-03-18",
+        "text": "Referred to the House Committee on Energy and Commerce."
+      },
+      "introduced_date": "2025-03-18",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2203",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/59": {
       "id": "119/hjres/59",
@@ -223529,7 +223235,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1211": {
       "id": "119/s/1211",
@@ -223881,7 +223587,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/633": {
       "id": "119/hr/633",
@@ -226109,7 +225815,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1052": {
       "id": "119/s/1052",
@@ -226126,7 +225832,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2252": {
       "id": "119/hr/2252",
@@ -226142,7 +225848,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1316": {
       "id": "119/s/1316",
@@ -226207,7 +225913,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/331": {
       "id": "119/hr/331",
@@ -226239,7 +225945,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/71": {
       "id": "119/s/71",
@@ -226399,7 +226105,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1729": {
       "id": "119/hr/1729",
@@ -226431,7 +226137,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2071": {
       "id": "119/hr/2071",
@@ -226447,7 +226153,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2159": {
       "id": "119/hr/2159",
@@ -226527,7 +226233,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2488": {
       "id": "119/hr/2488",
@@ -226543,7 +226249,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1262": {
       "id": "119/s/1262",
@@ -226705,6 +226411,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/hr/3212": {
+      "id": "119/hr/3212",
+      "title": "LAST ACRE Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-05-06",
+        "text": "Referred to the Committee on Agriculture, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned."
+      },
+      "introduced_date": "2025-05-06",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3212",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/1617": {
       "id": "119/s/1617",
       "title": "LAST ACRE Act of 2025",
@@ -226719,7 +226441,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3262": {
       "id": "119/hr/3262",
@@ -226785,6 +226507,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/s/1769": {
+      "id": "119/s/1769",
+      "title": "Farmer to Farmer Education Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-05-14",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "introduced_date": "2025-05-14",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1769",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/hr/3436": {
       "id": "119/hr/3436",
       "title": "Law Enforcement Education Grant Program Act of 2025",
@@ -226796,6 +226534,22 @@
       "update_date": "2026-12-22",
       "update_date_including_text": "2026-12-22",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3436",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
+    "119/s/1788": {
+      "id": "119/s/1788",
+      "title": "Civilian Conservation Center Enhancement Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-05-15",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "introduced_date": "2025-05-15",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1788",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -226831,7 +226585,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3534": {
       "id": "119/hr/3534",
@@ -226908,6 +226662,22 @@
       "update_date": "2026-12-22",
       "update_date_including_text": "2026-12-22",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3562",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
+    "119/s/1906": {
+      "id": "119/s/1906",
+      "title": "Innovative FEED Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-05-22",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "introduced_date": "2025-05-22",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1906",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -227039,7 +226809,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3957": {
       "id": "119/hr/3957",
@@ -227231,7 +227001,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2221": {
       "id": "119/s/2221",
@@ -227247,7 +227017,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/2219": {
       "id": "119/s/2219",
@@ -227311,7 +227081,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4448": {
       "id": "119/hr/4448",
@@ -227343,7 +227113,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4557": {
       "id": "119/hr/4557",
@@ -227552,7 +227322,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4990": {
       "id": "119/hr/4990",
@@ -227857,7 +227627,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/733": {
       "id": "119/hres/733",
@@ -227889,7 +227659,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3062": {
       "id": "119/hr/3062",
@@ -227953,7 +227723,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5542": {
       "id": "119/hr/5542",
@@ -227985,7 +227755,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3302": {
       "id": "119/hr/3302",
@@ -228033,7 +227803,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5708": {
       "id": "119/hr/5708",
@@ -228482,7 +228252,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2965": {
       "id": "119/hr/2965",
@@ -229814,7 +229584,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5267": {
       "id": "119/hr/5267",
@@ -230142,7 +229912,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1874": {
       "id": "119/s/1874",
@@ -230159,7 +229929,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1924": {
       "id": "119/s/1924",
@@ -230193,7 +229963,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3937": {
       "id": "119/hr/3937",
@@ -230274,7 +230044,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3187": {
       "id": "119/hr/3187",
@@ -230306,7 +230076,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3286": {
       "id": "119/hr/3286",
@@ -230354,7 +230124,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4283": {
       "id": "119/hr/4283",
@@ -230370,7 +230140,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4465": {
       "id": "119/hr/4465",
@@ -230386,7 +230156,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4490": {
       "id": "119/hr/4490",
@@ -230418,7 +230188,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4499": {
       "id": "119/hr/4499",
@@ -230434,7 +230204,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4584": {
       "id": "119/hr/4584",
@@ -230450,7 +230220,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4684": {
       "id": "119/hr/4684",
@@ -230482,7 +230252,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5182": {
       "id": "119/hr/5182",
@@ -230498,7 +230268,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5174": {
       "id": "119/hr/5174",
@@ -230514,7 +230284,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5645": {
       "id": "119/hr/5645",
@@ -230530,7 +230300,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5729": {
       "id": "119/hr/5729",
@@ -230562,7 +230332,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6099": {
       "id": "119/hr/6099",
@@ -230578,7 +230348,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3164": {
       "id": "119/hr/3164",
@@ -230658,7 +230428,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6258": {
       "id": "119/hr/6258",
@@ -230738,7 +230508,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3406": {
       "id": "119/s/3406",
@@ -230751,6 +230521,22 @@
       "update_date": "2026-12-23",
       "update_date_including_text": "2026-12-23",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3406",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
+    "119/s/3427": {
+      "id": "119/s/3427",
+      "title": "Domestic Organic Investment Act of 2025",
+      "latest_action": {
+        "actionDate": "2025-12-10",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry."
+      },
+      "introduced_date": "2025-12-10",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3427",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -230884,6 +230670,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/hr/6944": {
+      "id": "119/hr/6944",
+      "title": "To require the Secretary of Agriculture to make cost-share grants for retrofitting agricultural tractors with rollover protection structures, and for other purposes.",
+      "latest_action": {
+        "actionDate": "2026-01-06",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "introduced_date": "2026-01-06",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6944",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/hr/6622": {
       "id": "119/hr/6622",
       "title": "Sunshine for Regulatory Decrees and Settlements Act of 2025",
@@ -230914,7 +230716,23 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
+    },
+    "119/hr/6593": {
+      "id": "119/hr/6593",
+      "title": "Domestic Organic Investment Act of 2025",
+      "latest_action": {
+        "actionDate": "2026-01-13",
+        "text": "Referred to the Subcommittee on Nutrition and Foreign Agriculture."
+      },
+      "introduced_date": "2025-12-10",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6593",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
     },
     "119/s/3649": {
       "id": "119/s/3649",
@@ -231202,7 +231020,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7543": {
       "id": "119/hr/7543",
@@ -231282,7 +231100,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6719": {
       "id": "119/hr/6719",
@@ -231378,7 +231196,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4096": {
       "id": "119/s/4096",
@@ -231394,7 +231212,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4071": {
       "id": "119/s/4071",
@@ -231442,7 +231260,23 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
+    },
+    "119/s/4152": {
+      "id": "119/s/4152",
+      "title": "Fertilizer Transparency Act of 2026",
+      "latest_action": {
+        "actionDate": "2026-03-19",
+        "text": "Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry. (text: CR S1369-1370)"
+      },
+      "introduced_date": "2026-03-19",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4152",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
     },
     "119/s/4155": {
       "id": "119/s/4155",
@@ -231535,6 +231369,22 @@
       "update_date": "2026-12-23",
       "update_date_including_text": "2026-12-23",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4206",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
+    "119/hr/8104": {
+      "id": "119/hr/8104",
+      "title": "Fertilizer Transparency Act of 2026",
+      "latest_action": {
+        "actionDate": "2026-03-26",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "introduced_date": "2026-03-26",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8104",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
@@ -231746,7 +231596,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1173": {
       "id": "119/hres/1173",
@@ -231794,7 +231644,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1199": {
       "id": "119/hres/1199",
@@ -231908,6 +231758,22 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
+    "119/hr/8533": {
+      "id": "119/hr/8533",
+      "title": "Farmer to Farmer Education Act of 2026",
+      "latest_action": {
+        "actionDate": "2026-04-27",
+        "text": "Referred to the House Committee on Agriculture."
+      },
+      "introduced_date": "2026-04-27",
+      "update_date": "2026-12-28",
+      "update_date_including_text": "2026-12-28",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8533",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/4385": {
       "id": "119/s/4385",
       "title": "Community Connect Grant Program Act of 2026",
@@ -231922,7 +231788,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6431": {
       "id": "119/hr/6431",
@@ -232034,7 +231900,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8582": {
       "id": "119/hr/8582",
@@ -232403,7 +232269,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4639": {
       "id": "119/s/4639",
@@ -233965,7 +233831,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4784": {
       "id": "119/s/4784",
@@ -234064,7 +233930,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8747": {
       "id": "119/hr/8747",
@@ -234192,7 +234058,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7031": {
       "id": "119/hr/7031",
@@ -234240,7 +234106,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7365": {
       "id": "119/hr/7365",
@@ -234256,7 +234122,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/7613": {
       "id": "119/hr/7613",
@@ -234320,7 +234186,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8326": {
       "id": "119/hr/8326",
@@ -234336,7 +234202,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8419": {
       "id": "119/hr/8419",
@@ -234352,7 +234218,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8409": {
       "id": "119/hr/8409",
@@ -234416,7 +234282,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8999": {
       "id": "119/hr/8999",
@@ -234432,7 +234298,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9026": {
       "id": "119/hr/9026",
@@ -234448,7 +234314,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9342": {
       "id": "119/hr/9342",
@@ -234656,7 +234522,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9698": {
       "id": "119/hr/9698",
@@ -234672,7 +234538,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9744": {
       "id": "119/hr/9744",
@@ -235200,7 +235066,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10388": {
       "id": "119/hr/10388",
@@ -235216,7 +235082,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10383": {
       "id": "119/hr/10383",
@@ -235248,7 +235114,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10382": {
       "id": "119/hr/10382",
@@ -235296,7 +235162,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9617": {
       "id": "119/hr/9617",
@@ -235376,7 +235242,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5411": {
       "id": "119/s/5411",
@@ -236931,7 +236797,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5870": {
       "id": "119/s/5870",
@@ -236963,7 +236829,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11309": {
       "id": "119/hr/11309",
@@ -237445,7 +237311,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11366": {
       "id": "119/hr/11366",
@@ -237769,7 +237635,7 @@
     },
     "119/s/5903": {
       "id": "119/s/5903",
-      "title": "A bill to direct the Secretary of Veterans Affairs to establish a pilot program to use four-dimensional functional lung imaging software product to identify respiratory disorders and lung disease in veterans, and for other purposes.",
+      "title": "AIR CARE for Vets Act of 2026",
       "latest_action": {
         "actionDate": "2026-12-10",
         "text": "Read twice and referred to the Committee on Veterans' Affairs."
@@ -238183,7 +238049,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11346": {
       "id": "119/hr/11346",
@@ -238232,7 +238098,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/977": {
       "id": "119/sres/977",
@@ -238248,7 +238114,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4846": {
       "id": "119/s/4846",
@@ -238265,7 +238131,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9600": {
       "id": "119/hr/9600",
@@ -238281,7 +238147,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9604": {
       "id": "119/hr/9604",
@@ -238314,7 +238180,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5416": {
       "id": "119/s/5416",
@@ -238331,7 +238197,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5780": {
       "id": "119/s/5780",
@@ -238348,7 +238214,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9570": {
       "id": "119/hr/9570",
@@ -238364,7 +238230,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9785": {
       "id": "119/hr/9785",
@@ -238380,7 +238246,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10136": {
       "id": "119/hr/10136",
@@ -238428,7 +238294,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/225": {
       "id": "119/hjres/225",
@@ -238444,7 +238310,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/227": {
       "id": "119/hjres/227",
@@ -238460,7 +238326,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/228": {
       "id": "119/hjres/228",
@@ -238476,7 +238342,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/224": {
       "id": "119/hjres/224",
@@ -238492,7 +238358,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/223": {
       "id": "119/hjres/223",
@@ -238508,7 +238374,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11270": {
       "id": "119/hr/11270",
@@ -238524,7 +238390,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10334": {
       "id": "119/hr/10334",
@@ -238768,7 +238634,7 @@
     },
     "119/s/5939": {
       "id": "119/s/5939",
-      "title": "A bill to reform the use of solitary confinement and other forms of restrictive housing in the Bureau of Prisons and the United States Marshals Service, and for other purposes.",
+      "title": "Solitary Confinement Reform Act",
       "latest_action": {
         "actionDate": "2026-12-11",
         "text": "Read twice and referred to the Committee on the Judiciary. (text: CR S6414-6419)"
@@ -239293,7 +239159,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11415": {
       "id": "119/hr/11415",
@@ -239741,7 +239607,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11448": {
       "id": "119/hr/11448",
@@ -240145,7 +240011,7 @@
     },
     "119/s/5957": {
       "id": "119/s/5957",
-      "title": "A bill to improve the Federal judiciary.",
+      "title": "Judicial Improvements and Technical Corrections Act of 2026",
       "latest_action": {
         "actionDate": "2026-12-15",
         "text": "Read twice and referred to the Committee on the Judiciary."
@@ -240193,7 +240059,7 @@
     },
     "119/s/5976": {
       "id": "119/s/5976",
-      "title": "A bill to provide for regulatory tailoring and capital access.",
+      "title": "Regulatory Tailoring and Capital Access Act",
       "latest_action": {
         "actionDate": "2026-12-15",
         "text": "Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
@@ -240241,7 +240107,7 @@
     },
     "119/s/6016": {
       "id": "119/s/6016",
-      "title": "A bill to amend the Federal Food, Drug, and Cosmetic Act to prohibit the listing for trading, accepting for clearing, or otherwise offering to the public by or through a registered entity of certain agreements, contracts, swaps, or transactions the settlement of which is based on the outcome or timing of a clinical investigation or covered submission, and for other purposes.",
+      "title": "No Betting on Patients Act",
       "latest_action": {
         "actionDate": "2026-12-16",
         "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
@@ -240257,7 +240123,7 @@
     },
     "119/s/5980": {
       "id": "119/s/5980",
-      "title": "A bill to amend the definition of youth offender in the District of Columbia, and for other purposes.",
+      "title": "DC Violent Crime Accountability Act",
       "latest_action": {
         "actionDate": "2026-12-16",
         "text": "Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
@@ -240369,7 +240235,7 @@
     },
     "119/s/6002": {
       "id": "119/s/6002",
-      "title": "A bill to support and fund the Federal procurement of clean energy products, and for other purposes.",
+      "title": "Buy Green Act of 2026",
       "latest_action": {
         "actionDate": "2026-12-16",
         "text": "Read twice and referred to the Committee on Energy and Natural Resources."
@@ -240525,7 +240391,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11528": {
       "id": "119/hr/11528",
@@ -240638,7 +240504,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11473": {
       "id": "119/hr/11473",
@@ -241091,7 +240957,7 @@
     },
     "119/hr/11487": {
       "id": "119/hr/11487",
-      "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+      "title": "SAFE GRID Act",
       "latest_action": {
         "actionDate": "2026-12-16",
         "text": "Referred to the House Committee on Energy and Commerce."
@@ -242111,7 +241977,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1006": {
       "id": "119/sres/1006",
@@ -242127,7 +241993,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1004": {
       "id": "119/sres/1004",
@@ -242143,7 +242009,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/6069": {
       "id": "119/s/6069",
@@ -242159,7 +242025,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1008": {
       "id": "119/sres/1008",
@@ -242175,7 +242041,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1009": {
       "id": "119/sres/1009",
@@ -242191,7 +242057,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1007": {
       "id": "119/sres/1007",
@@ -242207,7 +242073,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1013": {
       "id": "119/sres/1013",
@@ -242223,7 +242089,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1012": {
       "id": "119/sres/1012",
@@ -242239,7 +242105,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1011": {
       "id": "119/sres/1011",
@@ -242255,7 +242121,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/1010": {
       "id": "119/sres/1010",
@@ -242271,7 +242137,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1705": {
       "id": "119/hres/1705",
@@ -242305,7 +242171,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/6085": {
       "id": "119/s/6085",
@@ -242322,7 +242188,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/8": {
       "id": "119/s/8",
@@ -242339,7 +242205,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/6088": {
       "id": "119/s/6088",
@@ -242355,7 +242221,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11611": {
       "id": "119/hr/11611",
@@ -242547,7 +242413,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11608": {
       "id": "119/hr/11608",
@@ -244036,7 +243902,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/1646": {
       "id": "118/s/1646",
@@ -244292,7 +244158,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/3439": {
       "id": "118/hr/3439",
@@ -244468,7 +244334,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/4832": {
       "id": "118/hr/4832",
@@ -244500,7 +244366,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/s/2724": {
       "id": "118/s/2724",
@@ -244644,7 +244510,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hres/820": {
       "id": "118/hres/820",
@@ -244949,7 +244815,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/3446": {
       "id": "118/hr/3446",
@@ -245366,7 +245232,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "118/hr/1279": {
       "id": "118/hr/1279",
@@ -254604,5 +254470,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2026-12-29T03:19:36Z"
+  "completed_at": "2026-12-29T04:58:14Z"
 }
