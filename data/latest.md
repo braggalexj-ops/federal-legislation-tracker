@@ -1,42 +1,170 @@
 # Legislative data feed
 
-Generated: 2026-12-28T03:53:15Z
-Collection completed: 2026-12-28T03:54:14Z
-Lookback start: 2026-12-21T03:53:15Z
+Generated: 2026-12-29T03:04:03Z
+Collection completed: 2026-12-29T03:19:36Z
+Lookback start: 2026-12-22T03:04:03Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1514
+- unique updated bills identified: 1446
 - pending at start: 1497
-- bills attempted: 0
-- complete endpoint sets: 0
-- cached complete records: 1514
-- identified with complete details: 1514
-- titles available: 0
-- official summaries available: 0
-- latest actions available: 0
-- new discovery events: 0
+- bills attempted: 468
+- complete endpoint sets: 468
+- cached complete records: 978
+- identified with complete details: 1446
+- titles available: 468
+- official summaries available: 327
+- latest actions available: 468
+- new discovery events: 16
 - new introductions detected: 0
-- pending records: 1497
-- api requests: 7
+- pending records: 1485
+- api requests: 2354
 
 ## Daily scope coverage
-- target records: 322
-- complete records: 322
+- target records: 468
+- complete records: 468
 - pending records: 0
-- cached records: 322
-- historical backfill pending: 1497
+- cached records: 0
+- historical backfill pending: 1485
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1351/1351 identified records with complete details; 1351 listing actions; 997 pending.
-- Congress 118: 163/163 identified records with complete details; 163 listing actions; 500 pending.
+- Congress 119: 1289/1289 identified records with complete details; 1289 listing actions; 985 pending.
+- Congress 118: 157/157 identified records with complete details; 157 listing actions; 500 pending.
 
 ## Source queries
-- Congress 119: 1351 records; complete=True
-- Congress 118: 163 records; complete=True
+- Congress 119: 1289 records; complete=True
+- Congress 118: 157 records; complete=True
 
 ## Newly detected events
+
+### 119/hr/11270 — Farm, Food, and National Security Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11270
+Policy area: Agriculture and Food
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-09): Farm, Food, and National Security Act of 2026 This bill (commonly known as the farm bill) reauthorizes through FY2031 and modifies Department of Agriculture programs that address commodity support, conservation, trade and international food aid, nutrition assistance, farm credit, rural development, research and extension activities, forestry, energy, horticulture, crop insurance, livestock and other animals, and foreign investments in U.S. agricultural land. The bill also delays by two years the Supplemental Nutrition Assistance Program (SNAP) requirement that states contribute a set percentage of SNAP benefit costs based on their payment err…
+- 2026-12-23 | action | historical_catchup | Signed by President. | event ea729e6a6609
+
+### 119/hr/3510 — Saving Students with Software Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3510
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-05-20): Saving Students with Software Act This bill directs the Department of Education to establish a grant program to assist states with the cost of suicide prevention software for use in elementary and secondary schools. Suicide prevention software means software that (1) may be installed on a device provided by a school for student use, and (2) has the ability to alert school personnel if a student types a word or phrase relating to self-harm or suicide.
+- 2026-12-28T15:46:29Z | summary_publication | administrative_summary_update | summary_publication | event 81a4c564cbac
+
+### 119/hr/3994 — Understanding Student Parent Outcomes Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3994
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-12): Understanding Student Parent Outcomes Act of 2025 This bill requires certain data collection and reporting related to parenting students (e.g., students who are parents or caregivers of dependent children) attending institutions of higher education (IHEs). First, the bill requires the National Center for Education Statistics (NCES) to develop certain data elements related to parenting students attending IHEs for the surveys conducted as a part of the Integrated Postsecondary Education Data System (IPEDS) or any other federal effort to collect postsecondary institution data. NCES must annually collect information regarding these data elements …
+- 2026-12-28T15:57:38Z | summary_publication | administrative_summary_update | summary_publication | event 31eb214312ad
+
+### 119/hr/4186 — Connecting Students with Mental Health Services Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4186
+Policy area: Education
+Current action: Referred to the Committee on Education and Workforce, and in addition to the Committee on Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-26): Connecting Students with Mental Health Services Act This bill requires the Department of Education (in coordination with the Department of Health and Human Services) to carry out a grant program for eligible entities to support the mental and behavioral health of elementary and secondary school students. An eligible entity is a partnership between (1) a local educational agency or a consortium of such agencies, and (2) a community health care provider or an educational service agency.
+- 2026-12-28T16:00:14Z | summary_publication | administrative_summary_update | summary_publication | event 9423bb95cecc
+
+### 119/hr/4945 — GO Ag Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4945
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-08-08): Growing Opportunities in Agriculture Act or the GO Ag Act This bill directs the Department of Education to award competitive grants to eligible entities (e.g., local educational agencies) to create new agricultural education programs in secondary schools. Agricultural education refers to career and technical education that is focused on agriculture, including classroom or laboratory instruction, work-based learning, and leadership education that is delivered through career and technical student organizations.
+- 2026-12-28T16:06:38Z | summary_publication | administrative_summary_update | summary_publication | event d68bb853f7d2
+
+### 119/hr/5399 — Equitable Arts Education Enhancement Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5399
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-16): Equitable Arts Education Enhancement Act This bill directs the Department of Education to award competitive grants for minority-serving institutions (MSIs) to support access to arts education. (MSIs are institutions of higher education that serve high concentrations of minority students who, historically, have been underrepresented in higher education.)
+- 2026-12-28T16:11:59Z | summary_publication | administrative_summary_update | summary_publication | event 5d857f57b153
+
+### 119/hr/5524 — Universal Prekindergarten and Early Childhood Education Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5524
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-19): Universal Prekindergarten and Early Childhood Education Act of 2025 This bill authorizes a grant program for states to establish or expand full-day prekindergarten programs that (1) permit each three- or four-year old child in the state to be voluntarily enrolled by the child's parent, regardless of income, in the program at the public school in which the child would be enrolled for kindergarten; (2) run the length of the regular school year; and (3) are taught by teachers who possess equivalent or similar qualifications to those of teachers of other grades in the school.
+- 2026-12-28T16:22:07Z | summary_publication | administrative_summary_update | summary_publication | event a788073a7fdf
+
+### 119/hr/5668 — Stronger Schools Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5668
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-30): Stronger Schools Act This bill requires the Department of Education to award competitive grants to local educational agencies (LEAs) to make physical improvements at elementary and secondary schools. Grant funds must be used to ensure that each elementary and secondary school served by the LEA (1) hires a school resource officer who carries a firearm, and (2) establishes a single point of entry that includes a locked anteroom with metal detectors where the school resource officer inspects all guests prior to entry into another area of the school.
+- 2026-12-28T16:28:55Z | summary_publication | administrative_summary_update | summary_publication | event db7cf7e9ad1c
+
+### 119/hr/5691 — To prohibit the provision of Federal funds to a local educational agency that imposes or enforces a COVID-19 vaccine mandate on students at the schools served by such agency.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5691
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-10-03): This bill prohibits a local educational agency (LEA) from receiving federal funds if the LEA imposes or enforces a COVID-19 vaccine requirement on students at public elementary and secondary schools under the jurisdiction of the LEA.
+- 2026-12-28T16:31:15Z | summary_publication | administrative_summary_update | summary_publication | event 655371be6857
+
+### 119/hr/6532 — PATHS to Tutor Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6532
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-12-09): Partnering Aspiring Teachers with High-need Schools to Tutor Act of 2025 or the PATHS to Tutor Act of 2025 This bill expands access to tutoring in hard-to-staff and high-need schools by establishing a grant program. Specifically, the bill directs the Department of Education (ED) to award competitive grants to local consortia to carry out high-quality tutoring programs. Local consortia refers to partnerships between teacher preparation programs, local educational agencies or individual schools, and community-based organizations. Grant recipients may use these funds for certain activities, including matching and placing tutors, purchasing instr…
+- 2026-12-28T16:36:31Z | summary_publication | administrative_summary_update | summary_publication | event 6f0bf04bfeb8
+
+### 119/hr/8263 — Educational Equity Challenge Grant Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8263
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-14): Educational Equity Challenge Grant Act of 2026 This bill establishes a program through which the Department of Education must award grants to eligible entities (e.g., state and local educational agencies) to address students' academic, social, emotional, mental, behavioral, and physical health needs, including those needs related to the COVID-19 pandemic.
+- 2026-12-28T16:49:44Z | summary_publication | administrative_summary_update | summary_publication | event 007bf2bbd381
+
+### 119/hr/8481 — Kayleigh’s Law Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8481
+Policy area: Crime and Law Enforcement
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-07-06): Kayleigh’s Law Act of 2026 This bill establishes a federal statutory framework to require federal courts to issue an order prohibiting contact with a victim (i.e., a no-contact order) in the case of a defendant who is convicted of certain violent crimes or sex crimes. Specifically, in the case of a defendant convicted of a felony offense that is a crime of violence or that involves a sexual act or sexual conduct, on a motion by the victim or federal government, the court must issue a no-contact order. Under the framework, the no-contact order must be imposed at sentencing and be in effect for the lifetime of the defendant unless it is termina…
+- 2026-12-28 | action | recent_date | Signed by President. | event c7a9c8a25ae8
+
+### 119/hr/9237 — Major Richard Star Take Care of America’s Veterans Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9237
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-12): Major Richard Star Take Care of America's Veterans Act This bill addresses veterans’ benefits, health care, counseling, Department of Veterans Affairs (VA) personnel, VA infrastructure, and the Veterans Community Care Program (VCCP). The bill modifies compensation programs for veterans, including by (1) allowing concurrent receipt of disability compensation and military retired pay for certain retirees with a combat-related disability, (2) extending entitlement for various benefits and services to remarried surviving spouses, (3) increasing the rate of dependency and indemnity compensation, and (4) establishing a supplemental monthly allowanc…
+- 2026-12-28 | action | recent_date | Signed by President. | event 3794156a67c0
+
+### 119/hr/9698 — Advanced Coursework Equity Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9698
+Policy area: Education
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-15): Advanced Coursework Equity Act This bill directs the Department of Education to establish three grant programs to increase enrollment and performance of underrepresented students in advanced courses and programs. Local educational agencies receiving grants or subgrants must use such funds for certain activities, such as conducting community engagement, expanding enrollment of underrepresented students in advanced courses, and providing direct services (e.g., tutoring) to underrepresented students.
+- 2026-12-28T16:56:23Z | summary_publication | administrative_summary_update | summary_publication | event 4332fa396986
+
+### 119/s/2330 — Preparing And Retaining All (PARA) Educators Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2330
+Policy area: Education
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-07-17): Preparing And Retaining All (PARA) Educators Act This bill directs the Department of Education to make allotments to state educational agencies to assist states, local educational agencies, and educational service agencies in recruiting and retaining paraprofessionals in public elementary schools, secondary schools, and preschool programs.
+- 2026-12-28T16:02:54Z | summary_publication | administrative_summary_update | summary_publication | event 51d9d3864028
+
+### 119/s/2892 — Jumpstart on College Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2892
+Policy area: Education
+Current action: Read twice and referred to the Committee on Health, Education, Labor, and Pensions.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-18): Jumpstart on College Act This bill directs the Department of Education (ED) to award grants to support early-college high schools and dual- or concurrent-enrollment programs. Specifically, ED must award grants to (1) institutions of higher education in partnership with one or more local educational agencies to assist them in establishing or supporting early-college high schools or dual- or concurrent-enrollment programs, and (2) states to assist them in supporting or establishing these schools or programs.
+- 2026-12-28T16:16:38Z | summary_publication | administrative_summary_update | summary_publication | event f4b9bf997ea9
 
 
 ## Unresolved records
@@ -713,7 +841,6 @@ Listing complete for requested queries: True
 - 119/hr/2148: historical_backfill — awaiting enrichment
 - 119/hr/2193: historical_backfill — awaiting enrichment
 - 119/hr/2196: historical_backfill — awaiting enrichment
-- 119/hr/2203: historical_backfill — awaiting enrichment
 - 119/hr/2220: historical_backfill — awaiting enrichment
 - 119/hr/2302: historical_backfill — awaiting enrichment
 - 119/hr/2355: historical_backfill — awaiting enrichment
@@ -842,7 +969,6 @@ Listing complete for requested queries: True
 - 119/hr/3199: historical_backfill — awaiting enrichment
 - 119/hr/3201: historical_backfill — awaiting enrichment
 - 119/hr/3203: historical_backfill — awaiting enrichment
-- 119/hr/3212: historical_backfill — awaiting enrichment
 - 119/hr/3213: historical_backfill — awaiting enrichment
 - 119/hr/3218: historical_backfill — awaiting enrichment
 - 119/hr/3220: historical_backfill — awaiting enrichment
@@ -1114,12 +1240,10 @@ Listing complete for requested queries: True
 - 119/hr/6385: historical_backfill — awaiting enrichment
 - 119/hr/6466: historical_backfill — awaiting enrichment
 - 119/hr/6521: historical_backfill — awaiting enrichment
-- 119/hr/6593: historical_backfill — awaiting enrichment
 - 119/hr/6602: historical_backfill — awaiting enrichment
 - 119/hr/6736: historical_backfill — awaiting enrichment
 - 119/hr/6806: historical_backfill — awaiting enrichment
 - 119/hr/6890: historical_backfill — awaiting enrichment
-- 119/hr/6944: historical_backfill — awaiting enrichment
 - 119/hr/6960: historical_backfill — awaiting enrichment
 - 119/hr/7060: historical_backfill — awaiting enrichment
 - 119/hr/7109: historical_backfill — awaiting enrichment
@@ -1154,7 +1278,6 @@ Listing complete for requested queries: True
 - 119/hr/8035: historical_backfill — awaiting enrichment
 - 119/hr/8041: historical_backfill — awaiting enrichment
 - 119/hr/8092: historical_backfill — awaiting enrichment
-- 119/hr/8104: historical_backfill — awaiting enrichment
 - 119/hr/8123: historical_backfill — awaiting enrichment
 - 119/hr/8163: historical_backfill — awaiting enrichment
 - 119/hr/8205: historical_backfill — awaiting enrichment
@@ -1169,7 +1292,6 @@ Listing complete for requested queries: True
 - 119/hr/8454: historical_backfill — awaiting enrichment
 - 119/hr/8457: historical_backfill — awaiting enrichment
 - 119/hr/8472: historical_backfill — awaiting enrichment
-- 119/hr/8533: historical_backfill — awaiting enrichment
 - 119/hr/8540: historical_backfill — awaiting enrichment
 - 119/hr/8541: historical_backfill — awaiting enrichment
 - 119/hr/8552: historical_backfill — awaiting enrichment
@@ -1278,13 +1400,10 @@ Listing complete for requested queries: True
 - 119/s/1662: historical_backfill — awaiting enrichment
 - 119/s/1668: historical_backfill — awaiting enrichment
 - 119/s/1686: historical_backfill — awaiting enrichment
-- 119/s/1769: historical_backfill — awaiting enrichment
-- 119/s/1788: historical_backfill — awaiting enrichment
 - 119/s/1792: historical_backfill — awaiting enrichment
 - 119/s/18: historical_backfill — awaiting enrichment
 - 119/s/184: historical_backfill — awaiting enrichment
 - 119/s/19: historical_backfill — awaiting enrichment
-- 119/s/1906: historical_backfill — awaiting enrichment
 - 119/s/195: historical_backfill — awaiting enrichment
 - 119/s/198: historical_backfill — awaiting enrichment
 - 119/s/2070: historical_backfill — awaiting enrichment
@@ -1316,7 +1435,6 @@ Listing complete for requested queries: True
 - 119/s/3335: historical_backfill — awaiting enrichment
 - 119/s/3348: historical_backfill — awaiting enrichment
 - 119/s/3360: historical_backfill — awaiting enrichment
-- 119/s/3427: historical_backfill — awaiting enrichment
 - 119/s/3572: historical_backfill — awaiting enrichment
 - 119/s/3580: historical_backfill — awaiting enrichment
 - 119/s/3620: historical_backfill — awaiting enrichment
@@ -1333,7 +1451,6 @@ Listing complete for requested queries: True
 - 119/s/4053: historical_backfill — awaiting enrichment
 - 119/s/4125: historical_backfill — awaiting enrichment
 - 119/s/4148: historical_backfill — awaiting enrichment
-- 119/s/4152: historical_backfill — awaiting enrichment
 - 119/s/4226: historical_backfill — awaiting enrichment
 - 119/s/4256: historical_backfill — awaiting enrichment
 - 119/s/4300: historical_backfill — awaiting enrichment
@@ -1440,7 +1557,6 @@ Listing complete for requested queries: True
 - 119/s/5885: historical_backfill — awaiting enrichment
 - 119/s/5888: historical_backfill — awaiting enrichment
 - 119/s/5891: historical_backfill — awaiting enrichment
-- 119/s/593: historical_backfill — awaiting enrichment
 - 119/s/603: historical_backfill — awaiting enrichment
 - 119/s/605: historical_backfill — awaiting enrichment
 - 119/s/647: historical_backfill — awaiting enrichment
