@@ -1,42 +1,1186 @@
 # Legislative data feed
 
-Generated: 2026-12-30T03:48:43Z
-Collection completed: 2026-12-30T03:49:19Z
-Lookback start: 2026-12-23T03:48:43Z
+Generated: 2026-12-30T23:30:22Z
+Collection completed: 2026-12-30T23:33:49Z
+Lookback start: 2026-12-23T23:30:22Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1001
+- unique updated bills identified: 920
 - pending at start: 1476
-- bills attempted: 0
-- complete endpoint sets: 0
-- cached complete records: 1001
-- identified with complete details: 1001
-- titles available: 0
-- official summaries available: 0
-- latest actions available: 0
-- new discovery events: 0
+- bills attempted: 314
+- complete endpoint sets: 314
+- cached complete records: 606
+- identified with complete details: 920
+- titles available: 314
+- official summaries available: 181
+- latest actions available: 314
+- new discovery events: 143
 - new introductions detected: 0
-- pending records: 1476
-- api requests: 5
+- pending records: 1443
+- api requests: 1578
 
 ## Daily scope coverage
-- target records: 344
-- complete records: 344
+- target records: 644
+- complete records: 644
 - pending records: 0
-- cached records: 344
-- historical backfill pending: 1476
+- cached records: 330
+- historical backfill pending: 1443
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 850/850 identified records with complete details; 850 listing actions; 978 pending.
-- Congress 118: 151/151 identified records with complete details; 151 listing actions; 498 pending.
+- Congress 119: 903/903 identified records with complete details; 903 listing actions; 945 pending.
+- Congress 118: 17/17 identified records with complete details; 17 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 850 records; complete=True
-- Congress 118: 151 records; complete=True
+- Congress 119: 903 records; complete=True
+- Congress 118: 17 records; complete=True
 
 ## Newly detected events
+
+### 119/hjres/210 — Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision".
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/210
+Policy area: Environmental Protection
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-15): This joint resolution revokes the authorization granted to the California Air Resources Board (CARB) to amend its Ocean-Going Vessels At-Berth Regulation. Among other elements, the amendment proposed by CARB and authorized by the Environmental Protection Agency (EPA) expanded auxiliary engine emissions reductions requirements to include additional categories of ocean-going vessels. (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standards meet certain requirements.) Specifically, the joint resolution nullifies the EPA autho…
+- 2026-12-30 | action | recent_date | Signed by President. | event 4ac45f238534
+
+### 119/hjres/213 — Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule issued by the Environmental Protection Agency relating to the "California State Nonroad Engine Pollution Control Standards; Commercial Harbor Craft Regulations; Notice of Decision".
+Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/213
+Policy area: Environmental Protection
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-10): This joint resolution revokes the partial authorization granted to the California Air Resources Board (CARB) to amend its Commercial Harbor Craft regulation. Among other elements, the amendments proposed by CARB and partially authorized by the Environmental Protection Agency (EPA) create new emission standards and compliance dates depending on vessel category and engine model year and expand the types of vessels covered by the regulation (e.g. commercial fishing boats). (Under the Clean Air Act, the EPA may authorize California to adopt and enforce standards relating to the control of emissions from nonroad vehicles or engines if those standa…
+- 2026-12-30 | action | recent_date | Signed by President. | event 2803023ec937
+
+### 119/hr/1008 — To designate the facility of the United States Postal Service located at 298 Route 292 in Holmes, New York, as the "Sheriff Adrian 'Butch' Anderson Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1008
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-05): This bill designates the facility of the U.S. Postal Service located at 298 Route 292 in Holmes, New York, as the Sheriff Adrian "Butch" Anderson Post Office Building.
+- 2026-12-30 | action | recent_date | Signed by President. | event b0c166292db7
+
+### 119/hr/1009 — To designate the facility of the United States Postal Service located at 86 Main Street in Haverstraw, New York, as the "Paul Piperato Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1009
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-05): This bill designates the facility of the U.S. Postal Service located at 86 Main Street in Haverstraw, New York, as the Paul Piperato Post Office Building.
+- 2026-12-30 | action | recent_date | Signed by President. | event 0eee246cf32c
+
+### 119/hr/1270 — To suspend the production of the penny and nickel, to require the Comptroller General of the United States to carry out a study on pennies and nickels, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1270
+Policy area: Finance and Financial Sector
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-02-12): This bill requires the Department of the Treasury to suspend the production of pennies and nickels for 10 years, except for numismatic (currency) collection purposes. Pennies and nickels must continue to be accepted as legal tender. The Government Accountability Office must study and report on the effects of the bill and whether production should remain suspended, permanently end, or be reinstated.
+- 2026-12-30T23:27:36Z | summary_publication | administrative_summary_update | summary_publication | event 4bc51149e02e
+
+### 119/hr/1372 — To designate the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the "Reverend Harold Middlebrook Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1372
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-14): This bill designates the facility of the United States Postal Service located at 300 Macedonia Lane in Knoxville, Tennessee, as the "Reverend Harold Middlebrook Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event a6d2b147e5c2
+
+### 119/hr/1401 — Currency Optimization, Innovation, and National Savings Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1401
+Policy area: Finance and Financial Sector
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-02-18): Currency Optimization, Innovation, and National Savings Act of 2025 This bill suspends the production of the penny for 10 years. However, the Department of the Treasury must produce pennies to meet the needs of numismatic (currency) collectors.
+- 2026-12-30T23:28:34Z | summary_publication | administrative_summary_update | summary_publication | event f5b4b7879880
+
+### 119/hr/1431 — To designate the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the "James J. Howard Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1431
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-18): This bill designates the facility of the United States Postal Service located at 2407 State Route 71, Suite 1, in Spring Lake, New Jersey, as the "James J. Howard Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event ec3bbf1ff7a1
+
+### 119/hr/1493 — Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1493
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-04): Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2026 This bill reauthorizes from FY2027-FY2031 and expands Department of Health and Human Services (HHS) programs relating to traumatic brain injuries. It also requires HHS to conduct a study and report to Congress on traumatic brain injuries. Specifically, the bill reauthorizes Centers for Disease Control and Prevention (CDC) grants to states for traumatic brain injury surveillance and registries (renaming the program after the late Representative Bill Pascrell, Jr.), CDC research and public awareness activities to reduce traumatic brain injuries, Administration for Co…
+- 2026-12-30 | action | recent_date | Signed by President. | event a84b053d04f6
+
+### 119/hr/152 — Federal Disaster Assistance Coordination Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/152
+Policy area: Emergency Management
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-01-03): Federal Disaster Assistance Coordination Act This bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress. FEMA must (1) conduct a study and develop a plan under which the collection of information from disaster assistance applicants and grantees will be made less burdensome, duplicative, and time consuming for applicants and grantees; and (2) develop a plan for the regular collection and reporting of information on federal disaster assistance awarded. Additionally, not later than two years after enac…
+- 2026-12-30 | action | recent_date | Signed by President. | event 46be33886bd4
+
+### 119/hr/1612 — Flatside Wilderness Additions Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1612
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-26): Flatside Wilderness Additions Act This bill adds specified lands to the Flatside Wilderness in the Ouachita National Forest in Arkansas. The bill also redesignates the wilderness as the Flatside-Bethune Wilderness.
+- 2026-12-30 | action | recent_date | Signed by President. | event d56405c6e8fa
+
+### 119/hr/1681 — Expediting Federal Broadband Deployment Reviews Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1681
+Policy area: Science, Technology, Communications
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-27): Expediting Federal Broadband Deployment Reviews Act This bill establishes an interagency strike force to support federal land management agencies' review of requests for communications use authorizations. (A communications use authorization is required to modify or locate communications facilities on public lands.) The strike force must (1) conduct periodic calls with strike force members to ensure that each agency prioritizes the review of requests for communications use authorizations, (2) establish goals for the review of the requests, and (3) monitor and facilitate agency accountability for meeting the established goals. The bill specifie…
+- 2026-12-30 | action | recent_date | Signed by President. | event eccf6068581e
+
+### 119/hr/1706 — To designate the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the "William J. Donovan Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1706
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-27): This bill designates the facility of the United States Postal Service located at 1200 William Street, Room 200, in Buffalo, New York, as the "William J. Donovan Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 85927d8d9e27
+
+### 119/hr/1830 — To designate the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the "Commander Delbert Austin Olson Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1830
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-04): This bill designates the facility of the United States Postal Service located at 840 Front Street in Casselton, North Dakota, as the "Commander Delbert Austin Olson Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event 45e6870220ec
+
+### 119/hr/1993 — 25th Anniversary of 9/11 Commemorative Coin Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/1993
+Policy area: Finance and Financial Sector
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-10): 25th Anniversary of 9/11 Commemorative Coin Act This bill directs the Department of the Treasury to mint and issue coins to commemorate the 25th anniversary of the September 11, 2001, terrorist attacks on the United States and the establishment of the National September 11 Memorial and Museum at the World Trade Center. The sale of all coins issued under this bill must include a surcharge to be paid to the National September 11 Memorial and Museum at the World Trade Center to support operations and maintenance. However, if the issuance of this commemorative coin exceeds certain annual limits, no surcharge may be included.
+- 2026-12-30 | action | recent_date | Signed by President. | event 25b4f728c262
+
+### 119/hr/2175 — To designate the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the "Brigadier General Frederick R. Lopez Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2175
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-18): This bill designates the facility of the United States Postal Service located at 130 South Patterson Avenue in Santa Barbara, California, as the "Brigadier General Frederick R. Lopez Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event bd40c49fadcb
+
+### 119/hr/2247 — Airmen Certificate Accessibility Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2247
+Policy area: Transportation and Public Works
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-21): Pilot Certificate Accessibility Act This bill allows a pilot to present a digital copy of certain certificates (e.g., an airman certificate or a medical certificate) when required to present such documentation by a Federal Aviation Administration (FAA) inspector. Under current FAA regulations, a pilot must present for inspection a physical copy of an airman certificate and other paperwork upon a request from the FAA; a federal, state, or local law enforcement officer; or an authorized representative of the Transportation Security Administration or the National Transportation Safety Board. This bill allows a pilot to present a certificate such…
+- 2026-12-30 | action | recent_date | Signed by President. | event e30c3f404d0a
+
+### 119/hr/226 — Eastern Band of Cherokee Historic Lands Reacquisition Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/226
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-01-07): Eastern Band of Cherokee Historic Lands Reacquisition Act This bill takes specified lands and easements in Monroe County, Tennessee, into trust for the use and benefit of the Eastern Band of Cherokee Indians. These lands include the Sequoyah Museum, the Chota Memorial, the Tanasi Memorial, and land to provide support for these properties and cultural programs. The Tennessee Valley Authority (TVA) maintains its right to carry out river control and development on these lands, including temporarily and intermittently flooding certain lands. The bill specifies the structures that may be constructed with the TVA's written consent on certain lands …
+- 2026-12-30 | action | recent_date | Signed by President. | event 732f8b88c4ca
+
+### 119/hr/2466 — To designate the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the "Jay P. Larson Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2466
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-27): This bill designates the facility of the United States Postal Service located at 5225 Harrison Avenue in Rockford, Illinois, as the "Jay P. Larson Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event b404a6b92298
+
+### 119/hr/2480 — Securing Semiconductor Supply Chains Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2480
+Policy area: Commerce
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-31): Securing Semiconductor Supply Chains Act of 2025 This bill requires the SelectUSA program to solicit comments from state economic development organizations regarding federal efforts to increase foreign direct investment in semiconductor-related manufacturing and production. SelectUSA must then report to Congress on such comments and the strategies that SelectUSA may employ to increase such investment and to secure the U.S. semiconductor supply chain. SelectUSA is a Department of Commerce program established to coordinate federal efforts to attract and retain business investment in the United States.
+- 2026-12-30 | action | recent_date | Signed by President. | event f58b30a99c24
+
+### 119/hr/2493 — Improving Care in Rural America Reauthorization Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2493
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-03-31): Improving Care in Rural America Reauthorization Act of 2025 This bill reauthorizes through FY2030 grant programs administered by the Health Resources and Services Administration (HRSA) that provide funding to health care service providers and related entities in rural areas. Specifically, the bill reauthorizes grants for expanding the delivery of health care services in rural areas, developing integrated health care networks (i.e., collaborative groups of local health care organizations) in rural areas, and improving the quality of services provided by small health care providers in rural areas. Also, the bill requires HRSA to ensure that gra…
+- 2026-12-30 | action | recent_date | Signed by President. | event 410edc563768
+
+### 119/hr/2785 — New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2785
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-04-09): New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act This bill directs the Bureau of Land Management (BLM) and the Forest Service to enter a memorandum of understanding with the New Mexico Land Grant Council to describe existing processes that land grants-mercedes may use to obtain authorization for historical, traditional, or other uses of federal lands. Land grants-mercedes were created when Spain and Mexico issued grants of land to communities or individuals. When the United States acquired the land, including New Mexico, a process was created for adjudicating and recognizing these property rights. …
+- 2026-12-30 | action | recent_date | Signed by President. | event 05061498bdf1
+
+### 119/hr/2916 — To authorize, ratify, and confirm the Agreement of Settlement and Compromise to Resolve the Akwesasne Mohawk Land Claim in the State of New York, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2916
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-04-14): This bill recognizes and settles the Akwesasne land claim in northern New York. (Akwesasne is a Mohawk territory that extends into the United States and Canada, specifically New York, Ontario, and Quebec.) The bill authorizes, ratifies, and confirms a specified settlement agreement entered into by the Saint Regis Mohawk Tribe (SRMT), the Mohawk Council of Akwesasne, the State of New York, Franklin and Saint Lawrence Counties in New York, the towns of Fort Covington and Bombay in New York, and the New York Power Authority. (Among its provisions, the settlement agreement restores land rights and provides access to land to SRMT, provides tuition…
+- 2026-12-30 | action | recent_date | Signed by President. | event 1c6fb8cd5ff8
+
+### 119/hr/3173 — Federal Reserve Financial Accountability and Transparency Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3173
+Policy area: Finance and Financial Sector
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-05-01): Federal Reserve Financial Accountability and Transparency Act This bill adds additional reporting requirements to the annual operations report made by the Board of Governors of the Federal Reserve System. In particular, the board must report on certain annual expenditures and full-time equivalent employees at each Federal Reserve bank, including resources dedicated to supervision activities, legal functions, bank operations, and financial stability operations. In addition, the board and each bank must report on the three areas of research receiving the most resources annually.
+- 2026-12-30T23:30:12Z | summary_publication | administrative_summary_update | summary_publication | event ded32e4829a0
+
+### 119/hr/323 — To designate the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the "Officer Anthony Mazurkiewicz Memorial Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/323
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-01-09): This bill designates the facility of the United States Postal Service located at 80 Prospect Street in Avon, New York, as the "Officer Anthony Mazurkiewicz Memorial Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 0dee9871f065
+
+### 119/hr/3350 — To designate the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the "Ursula Ellen Kennedy Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3350
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-05-13): This bill designates the facility of the United States Postal Service located at 340 East 1st Street in Tustin, California, as the "Ursula Ellen Kennedy Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 41ee88e31f49
+
+### 119/hr/3393 — To designate the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the "Officer Zane T. Coolidge Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3393
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Message on Senate action sent to the House.
+CRS summary excerpt (action date 2025-05-14): This bill designates the facility of the United States Postal Service located at 12208 North 19th Avenue in Phoenix, Arizona, as the "Officer Zane T. Coolidge Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event 7d97a2027ec2
+
+### 119/hr/3491 — DeOndra Dixon INCLUDE Project Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3491
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-07-02): DeOndra Dixon INCLUDE Project Act of 2025 This bill provides statutory authority for a program of the National Institutes of Health (NIH) that carries out research and training relating to Down syndrome, including with respect to co-occurring conditions and improving the quality of life of affected individuals. The NIH must implement the program in consultation with relevant stakeholders and avoid duplicating existing NIH Down syndrome research. Biennially, the NIH must submit to Congress a report cataloging the research, including results that may be used in medical care or clinical research.
+- 2026-12-30 | action | recent_date | Signed by President. | event d632226007bd
+
+### 119/hr/4284 — Small Cemetery Conveyance Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4284
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-01-14): Small Cemetery Conveyance Act This bill authorizes the Forest Service to convey, without a payment or exchange in land, a cemetery to a state government, local government, Indian tribe, or certain community land grant that has a bona fide interest or historic claim to the cemetery. This authorization applies to up to 40 acres of land that was used, or previously used, as a cemetery, including up to 1 acre adjacent to the land used as a cemetery. The conveyed land must continue to be used as a cemetery. If it is not used for that purpose, the Forest Service may revert the land and any improvements back to the United States. The Forest Service …
+- 2026-12-30 | action | recent_date | Signed by President. | event 9633c71b9eef
+
+### 119/hr/4382 — America’s Olympic and Paralympic Games Commemorative Coins Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4382
+Policy area: Finance and Financial Sector
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-07-14): America’s Olympic and Paralympic Games Commemorative Coins Act This bill requires the Department of the Treasury to mint and issue coins in commemoration of the 2028 Olympic and Paralympic Games to be held in Los Angeles, California; and the 2034 Olympic and Paralympic Winter Games to be held in Salt Lake City, Utah. Treasury must promptly pay the surcharges collected from the sale of the coins to the Olympic organizations designated by the bill for purposes related to the hosting of the games and to aid in the execution of legacy programs.
+- 2026-12-30 | action | recent_date | Signed by President. | event 0ba93109e284
+
+### 119/hr/4463 — To amend the Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4463
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-04-02): This bill revises tribal membership requirements for the Catawba Indian Nation (a tribe in South Carolina). The Catawba Indian Tribe of South Carolina Land Claims Settlement Act of 1993 explicitly restricted the tribe’s future membership to lineal descendants of people on the final base membership roll who maintained continuous political relations with the tribe. This bill removes these membership criteria and allows the tribe to determine its membership. (The tribe uses three base membership rolls and anyone who wants to be enrolled must prove lineal descent from someone listed on one of these base membership rolls.)
+- 2026-12-30 | action | recent_date | Signed by President. | event aaec9739acf5
+
+### 119/hr/4635 — To designate the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the "Technical Sergeant Alma Gladys Minter Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4635
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-07-23): This bill designates the facility of the United States Postal Service located at 890 East 152nd Street in Cleveland, Ohio, as the "Technical Sergeant Alma Gladys Minter Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event a868033af2b4
+
+### 119/hr/4662 — To designate the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the "Paul Ignatius Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4662
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-07-23): This bill designates the facility of the United States Postal Service located at 6444 San Fernando Road in Glendale, California, as the "Paul Ignatius Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event f90617df5555
+
+### 119/hr/4707 — To designate the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the "Martin L. Graber Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4707
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-07-23): This bill designates the facility of the United States Postal Service located at 1019 Avenue H in Fort Madison, Iowa, as the "Martin L. Graber Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event e8a9a600ff25
+
+### 119/hr/5058 — To designate the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the "Firefighter Trevor Brown Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5058
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-08-26): This bill designates the facility of the United States Postal Service located at 46164 Westlake Drive in Sterling, Virginia, as the "Firefighter Trevor Brown Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 2b68c2912330
+
+### 119/hr/5362 — To name the Department of Veterans Affairs multispecialty clinic in Marietta, Georgia, as the "Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5362
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-09-15): This bill designates the multispecialty clinic of the Department of Veterans Affairs in Marietta, Georgia, as the Colonel Michael H. Boyce Department of Veterans Affairs Multispecialty Clinic or the Colonel Michael H. Boyce VA Clinic.
+- 2026-12-30 | action | recent_date | Signed by President. | event c0f586743e08
+
+### 119/hr/5517 — Northern Border Security Enhancement and Review Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5517
+Policy area: Immigration
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-09-19): Northern Border Security Enhancement and Review Act This bill requires the Department of Homeland Security (DHS) to regularly perform a threat analysis of the northern U.S. border. The analysis must be performed every two years and include terroristic and criminal threats, improvements needed to prevent terrorism and reduce criminal activity, and whether preclearance and advance inspection operations at northern ports of entry could prevent terrorists from entering in the United States. DHS must (1) update its northern border strategy after performing each threat analysis, and (2) provide a classified briefing to Congress. If DHS determines n…
+- 2026-12-30 | action | recent_date | Signed by President. | event 16d6ae897b51
+
+### 119/hr/5773 — To designate the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the "Bernie Bluestein Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5773
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-10-17): This bill designates the facility of the United States Postal Service at 1300 East Northwest Highway in Palatine, Illinois, as the "Bernie Bluestein Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event b99f1e3297a6
+
+### 119/hr/5831 — To designate the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the "Master Sergeant Melvin O. Handrich Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5831
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-10-24): This bill designates the facility of the United States Postal Service located at 306 South Main Street in Waupaca, Wisconsin, as the "Master Sergeant Melvin O. Handrich Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 39841b4282f4
+
+### 119/hr/6007 — To name the Department of Veterans Affairs community-based outpatient clinic in Newton, New Jersey, as the "Anthony 'Tony' J. Gallopo VA Clinic".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6007
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-11-10): This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Newton, New Jersey, as the Anthony “Tony” J. Gallopo VA Clinic.
+- 2026-12-30 | action | recent_date | Signed by President. | event 8401ac47bb85
+
+### 119/hr/6020 — To designate the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the "Staff Sergeant Jose Dueñez Jr. Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6020
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-11-12): This bill designates the facility of the United States Postal Service located at 14855 South Van Dyke Road in Plainfield, Illinois, as the "Staff Sergeant Jose Dueñez Jr. Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 534eb078b945
+
+### 119/hr/6247 — To designate the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the "Mayor Ed Honea Memorial Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6247
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-11-21): This bill designates the facility of the United States Postal Service located at 13355 North Lon Adams Road in Marana, Arizona, as the "Mayor Ed Honea Memorial Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event 6aa557d22445
+
+### 119/hr/6310 — To designate the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the "Edward L. Ramsey Olney Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6310
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-11-25): This bill designates the facility of the United States Postal Service located at 3570 Olney Laytonsville Road in Olney, Maryland, as the "Edward L. Ramsey Olney Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event 5cd11f12a2e1
+
+### 119/hr/6317 — To designate the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the "Patricia Paige Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6317
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-11-25): This bill designates the facility of the United States Postal Service located at 12109 New Kent Highway in New Kent, Virginia, as the "Patricia Paige Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event dffd2890832b
+
+### 119/hr/6392 — Home School Graduation Recognition Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6392
+Policy area: Education
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-02-10): Home School Graduation Recognition Act This bill clarifies that students who complete their secondary education in a home school setting recognized under state law are high school graduates for purposes of eligibility for federal student aid.
+- 2026-12-30 | action | recent_date | Signed by President. | event 76954eb07a09
+
+### 119/hr/6808 — To designate the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the "Pharmacist’s Mate First Class John Harlan Willis Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6808
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-12-17): This bill designates the facility of the United States Postal Service located at 417 West 7th Street in Columbia, Tennessee, as the "Pharmacist's Mate First Class John Harlan Willis Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event bdef0ae6bf1c
+
+### 119/hr/6869 — To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6869
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-08): This bill allows the parties to the Aamodt Litigation Settlement Act to mutually agree to extend certain dates for the completion of the Pojoaque Basin Regional Water System in New Mexico. The Aamodt Litigation Settlement Act was enacted to resolve water rights claims of the Pueblos of Pojoaque, Nambé, Tesuque, and San Ildefonso in the Pojoaque River Basin in New Mexico. The settlement act also authorized and directed the Bureau of Reclamation to construct the Pojoaque Basin Regional Water System to serve the pueblos and non-Indian water users in the basin. Currently, the statutory deadline for substantial completion of the regional water sys…
+- 2026-12-30 | action | recent_date | Signed by President. | event 0e845a1dd607
+
+### 119/hr/6995 — To designate the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the "Jeremy Malone Post Office".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6995
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-01-09): This bill designates the facility of the United States Postal Service located at 825 Highway 198 in Beaumont, Mississippi, as the "Jeremy Malone Post Office".
+- 2026-12-30 | action | recent_date | Signed by President. | event 45adfbe75afe
+
+### 119/hr/7618 — American Battlefield Protection Program Amendments Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7618
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-05-20): American Battlefield Protection Program Amendments Act of 2026 This bill extends through FY2036 three National Park Service (NPS) grant programs that preserve U.S. battlefields and requires the NPS to study additional sites for potential preservation. Specifically, the bill extends through FY2036 grant programs for the acquisition, interpretation modernization, and restoration of certain U.S. battlefields. (Under current law, the grants are authorized through FY2028.) The bill also requires the NPS to prepare or certify studies of locations tied to significant events during the French and Indian War (1754-1763) and the Mexican-American War (1…
+- 2026-12-30 | action | recent_date | Signed by President. | event d27db1d05f8e
+
+### 119/hr/7809 — To designate the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the "Ulysses S. Grant Post Office Building".
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7809
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-03-04): This bill designates the facility of the United States Postal Service located at 201 East Grant Avenue in Georgetown, Ohio, as the "Ulysses S. Grant Post Office Building".
+- 2026-12-30 | action | recent_date | Signed by President. | event fe9e1e780c54
+
+### 119/hr/7934 — Settlement Agreement Information Database Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7934
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-03-16): Settlement Agreement Information Database Act of 2026 This bill requires federal agencies to publish a searchable, online database of information about certain settlement agreements entered into by the agency. The database must include a copy of each settlement agreement, whether the agreement resolves a civil or criminal claim (or both), the date the agreement was executed, any alleged statutory violations, the amount of attorneys fees provided by or to the United States, any payment made to or by the federal government, the projected duration of the agreement, and any unit of government that is identified by the terms of the agreement. In g…
+- 2026-12-30 | action | recent_date | Signed by President. | event 9eccc1fb3cf3
+
+### 119/hr/7954 — Don Young Doug LaMalfa Indian Buffalo Management Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7954
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-10-29): Don Young Doug LaMalfa Indian Buffalo Management Act This bill directs the Department of the Interior to work with Indian Tribes and tribal organizations to develop and promote tribal ownership and management of buffalo and buffalo habitat on Indian lands. Specifically, the bill requires Interior to (1) enter into contracts, award grants, and provide technical assistance to Tribes and tribal organizations for activities related to buffalo restoration or management; (2) consult with Tribes and tribal organizations on initiatives that affect buffalo or buffalo habitat, including efforts to contain or eradicate diseased buffalo; and (3) develop …
+- 2026-12-30 | action | recent_date | Signed by President. | event 2ea7664ade2d
+
+### 119/hr/8463 — Pre-Payment Fraud Prevention and Treasury Data Access Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8463
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-04): Pre-Payment Fraud Prevention and Treasury Data Access Act This bill expands the Do Not Pay system and related efforts to identify, prevent, and recover improper payments of federal funds (e.g., overpayments, underpayments, and payments to ineligible recipients). The bill also establishes security protections related to the use of federal payment systems. Specifically, the Department of the Treasury must require agencies to take certain actions before directing Treasury to make a payment of federal funds, such as verification of payee information and fund availability. (A March 2025 executive order directs Treasury to establish similar pre-pay…
+- 2026-12-30 | action | recent_date | Signed by President. | event cfada49c4198
+
+### 119/hr/8658 — Indian Health Service Emergency Claims Parity Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8658
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-05-04): Indian Health Service Emergency Claims Parity Act This bill extends from 72 hours to not less than 15 days the time period to notify the Purchased/Referred Care (PRC) program of emergency medical care received from a non-Indian Health Service (IHS) medical provider or at a non-IHS medical facility. This bill does not apply to individuals who are elderly or disabled, who continue to have a 30-day notification requirement for emergency services. The IHS provides medical and dental services directly to American Indian and Alaska Native patients whenever possible. The PRC program pays for medical or dental care that is provided away from an IHS o…
+- 2026-12-30 | action | recent_date | Signed by President. | event 48234339501c
+
+### 119/hr/9327 — PEARL Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9327
+Policy area: Immigration
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-06-18): Providing Emotional Assistance with Relief and Love Act or the PEARL Act This bill requires U.S. Customs and Border Protection (CBP) to establish a pilot program to adopt dogs from local animal shelters to be trained as support dogs for CBP’s Support Canine Program. Support dogs are used for grief assistance, trauma mitigation, and morale.
+- 2026-12-30 | action | recent_date | Signed by President. | event 226719afb32f
+
+### 119/hr/9416 — Ocmulgee Mounds National Park Redesignation Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9416
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-10): Ocmulgee Mounds National Park Redesignation Act This bill redesignates the Ocmulgee Mounds National Historical Park in Georgia as the Ocmulgee Mounds National Park. Additionally, the bill provides for land to be taken into trust for the benefit of the Muscogee (Creek) Nation. The National Park Service (NPS) must allow fishing on the waters of the national park. However, the NPS may limit fishing in certain zones or periods for reasons of public safety, administration, fish or wildlife management, or emergencies. Upon the request of the Muscogee (Creek) Nation, the Department of the Interior must take into trust approximately 133.88 acres of l…
+- 2026-12-30 | action | recent_date | Signed by President. | event fb63bfedd76e
+
+### 119/hr/9489 — GRACE for Military Survivors Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9489
+Policy area: Taxation
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-09): GRACE for Military Survivors Act This bill extends the period of time by which a military death gratuity or Servicemembers’ Group Life Insurance (SGLI) payment may be contributed to a Roth individual retirement account (Roth IRA) or Coverdell education savings account from one year to three years. As background, an individual may contribute a military death gratuity or a SGLI payment (up to the sum of the gratuity and payment amount) to a Roth IRA or Coverdell education savings account. Under current law, such contributions will not count toward statutory contribution limits if the contribution is made within one year from the date the paymen…
+- 2026-12-30 | action | recent_date | Signed by President. | event 4b6035b3f25b
+
+### 119/hres/1305 — Congratulating the Jewish War Veterans on the 130th anniversary of the organization's founding and honoring their commitment to Jewish war veterans.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1305
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Veterans' Affairs.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-19): This resolution congratulates the Jewish War Veterans of the United States on the 130th anniversary of its founding and recognizes the organization for its dedication to the welfare of veterans, the Jewish community, and the nation. The resolution also affirms the importance of the Jewish War Veterans’ ongoing work in ensuring the sacrifices of veterans and lessons of history are never forgotten.
+- 2026-12-30T20:52:07Z | summary_publication | administrative_summary_update | summary_publication | event 155ce2a15bc7
+
+### 119/hres/1460 — Acknowledging the courage and sacrifice of veterans of the Korean War and Korean Defense Veterans.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1460
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Veterans' Affairs.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-27): This resolution recognizes the importance of the contributions and sacrifices made by veterans of the Korean War and Korean Defense Veterans.
+- 2026-12-30T20:53:32Z | summary_publication | administrative_summary_update | summary_publication | event 2ab433b645a3
+
+### 119/hres/1552 — Supporting the designation of the week of September 20 through September 26, 2026, as "Gold Star Families Remembrance Week".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1552
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-16): This resolution supports the designation of an annual Gold Star Families Remembrance Week and recognizes the sacrifices made by veterans' families and the families of members of the Armed Forces who made the ultimate sacrifice in order to defend freedom and protect the United States.
+- 2026-12-30T20:55:06Z | summary_publication | administrative_summary_update | summary_publication | event c157684c5ef6
+
+### 119/hres/1653 — Honoring the service and sacrifice of America's veterans on Veterans Day, 2026.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1653
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Veterans' Affairs.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-09): This resolution honors the service and sacrifice of America's veterans.
+- 2026-12-30T20:58:44Z | summary_publication | administrative_summary_update | summary_publication | event 1991fb6506f1
+
+### 119/hres/266 — Expressing support for the designation of March 27, 2025, as "Tuskegee Airmen Commemoration Day", and calling on each State, the District of Columbia, and each territory to recognize the Tuskegee Airmen for their heroism, valor, and exemplary service to the Nation.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/266
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-27): This resolution supports the designation of Tuskegee Airmen Commemoration Day.
+- 2026-12-30T18:26:37Z | summary_publication | administrative_summary_update | summary_publication | event 40b41ff7de80
+
+### 119/hres/268 — Of inquiry requesting the President and directing the Secretary of Defense to transmit information to the House of Representatives relating to certain military activities against the Houthis and information referring or relating to certain laws and certain policies, guidance, instructions, standards, practices, and procedures of the Department of Defense applicable to the control, communication, transmission, or delivery of classified or sensitive information.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/268
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-27): This resolution requests that the President, and directs the Department of Defense (DOD), to transmit to the House of Representatives not later than 14 days after the adoption of this resolution any information that refers or relates to (1) military activities against the Houthis that occurred on or about March 15, 2025; or (2) any policy, guidance, instruction, standard, practice, or procedure of DOD, or any law, that has been applicable to the control, communication, transmission, or delivery of classified or other sensitive information at any time since January 20, 2025.
+- 2026-12-30T16:59:10Z | summary_publication | administrative_summary_update | summary_publication | event d810cdc39c56
+
+### 119/hres/275 — Supporting the goals and ideals of Social Work Month and World Social Work Day on March 18, 2025.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/275
+Policy area: Social Welfare
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-03-31): This resolution supports the goals and ideals of Social Work Month and World Social Work Day.
+- 2026-12-30T16:23:15Z | summary_publication | administrative_summary_update | summary_publication | event 95e27c97dde3
+
+### 119/hres/299 — Expressing support for the designation of July 2025 as Veterans Appreciation Month.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/299
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-07): This resolution supports the designation of Veterans Appreciation Month.
+- 2026-12-30T18:48:53Z | summary_publication | administrative_summary_update | summary_publication | event 243c2660ce9e
+
+### 119/hres/301 — Honoring the life and celebrating the birthday of Ulysses S. Grant, America's 18th President and native son of Ohio's Second Congressional District.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/301
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-08): This resolution honors Ulysses S. Grant and the Land of US Grant, Inc., for contributions to Ohio and Ohio’s Second Congressional District. The resolution also recognizes Ulysses S. Grant as pivotal to the Union’s military success and affirms his legacy regarding civil rights and Reconstruction efforts.
+- 2026-12-30T18:56:41Z | summary_publication | administrative_summary_update | summary_publication | event 66c4eb1922ed
+
+### 119/hres/306 — Recognizing the 60th anniversary of Pacific Northwest National Laboratory.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/306
+Policy area: Science, Technology, Communications
+Current action: Referred to the House Committee on Science, Space, and Technology.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-08): This resolution recognizes the contributions of the Pacific Northwest National Laboratory and congratulates the laboratory on six decades of scientific brilliance.
+- 2026-12-30T16:28:11Z | summary_publication | administrative_summary_update | summary_publication | event 2c7933bf1af3
+
+### 119/hres/335 — Supporting the designation of the week of April 21 through April 25, 2025, as "National Home Visiting Week".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/335
+Policy area: Social Welfare
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-17): This resolution supports the designation of National Home Visiting Week.
+- 2026-12-30T16:29:27Z | summary_publication | administrative_summary_update | summary_publication | event d15576c99ea4
+
+### 119/hres/370 — Supporting May 2 as "National Space Day" in recognition of the significant positive impact the aerospace community has and will continue to have on the United States of America.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/370
+Policy area: Science, Technology, Communications
+Current action: Referred to the Committee on Science, Space, and Technology, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-05-01): This resolution supports the goals of National Space Day.
+- 2026-12-30T16:30:45Z | summary_publication | administrative_summary_update | summary_publication | event e81015369ab1
+
+### 119/hres/444 — Calling upon all Americans on this Memorial Day, 2025, to honor the men and women of the Armed Forces who have died in the pursuit of freedom and peace.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/444
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-05-23): This resolution calls on the people of the United States to observe Memorial Day to honor the men and women who died in the pursuit of freedom and peace.
+- 2026-12-30T19:21:46Z | summary_publication | administrative_summary_update | summary_publication | event bf31988fa0e4
+
+### 119/hres/459 — Supporting the goals and ideals of "National Poppy Day".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/459
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-03): This resolution supports the goals and ideals of National Poppy Day and honors past and current members of the Armed Forces and their families.
+- 2026-12-30T19:23:56Z | summary_publication | administrative_summary_update | summary_publication | event c1b94892ddfd
+
+### 119/hres/483 — Recognizing the 250th birthday of the United States Army.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/483
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-06): This resolution recognizes the historic significance of the 250th anniversary of the U.S. Army and expresses the appreciation of the people of the United States to the Army and soldiers who have served.
+- 2026-12-30T21:16:50Z | summary_publication | administrative_summary_update | summary_publication | event 601c99551ef4
+
+### 119/hres/612 — Celebrating 250 years of Army Medicine.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/612
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-07-25): This resolution commemorates the 250th anniversary of the Army Medical Department and expresses gratitude for its legacy of service, dedication, and sacrifice.
+- 2026-12-30T19:38:09Z | summary_publication | administrative_summary_update | summary_publication | event b61e54783ba8
+
+### 119/hres/667 — Honoring the members of the Armed Forces who served in the war in Afghanistan.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/667
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-08-29): This resolution honors the service and sacrifice of all Americans who served in the war in Afghanistan and remembers the 2,461 members of the Armed Forces who gave their lives in the conflict.
+- 2026-12-30T19:54:54Z | summary_publication | administrative_summary_update | summary_publication | event 11e4af82d573
+
+### 119/hres/742 — Recognizing the 250th birthday of the United States Navy.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/742
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-18): This resolution recognizes the historic significance of the 250th birthday of the U.S. Navy and expresses appreciation for the Navy’s 250 years of dedicated service and defense of the United States.
+- 2026-12-30T19:59:25Z | summary_publication | administrative_summary_update | summary_publication | event a186b1dc6e3d
+
+### 119/hres/744 — Supporting the designation of the week of September 21 through September 27, 2025, as "Gold Star Families Remembrance Week".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/744
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on Armed Services, and in addition to the Committee on Veterans' Affairs, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-18): This resolution supports the designation of an annual Gold Star Families Remembrance Week and recognizes the sacrifices made by veterans' families and the families of members of the Armed Forces who made the ultimate sacrifice in order to defend freedom and protect the United States.
+- 2026-12-30T20:00:31Z | summary_publication | administrative_summary_update | summary_publication | event 1ab0fba0cde3
+
+### 119/hres/765 — Recognizing the 10-year anniversary of the TORQE 62 crash in Jalalabad, Afghanistan.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/765
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-26): This resolution commemorates the lives, courage, and service of the six U.S. Airmen and five civilian contractors killed in the TORQE 62 crash on October 2, 2015, in Jalalabad, Afghanistan.
+- 2026-12-30T20:04:28Z | summary_publication | administrative_summary_update | summary_publication | event 73237957852a
+
+### 119/hres/814 — Recognizing and honoring the White House Medical Unit for its service to the Commander in Chief.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/814
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-10-17): This resolution recognizes and honors the White House Medical Unit for its service and commitment to the health and safety of the President, Vice President, their families, and the White House staff. Further, the resolution celebrates the 80th anniversary of the White House Medical Unit.
+- 2026-12-30T20:07:40Z | summary_publication | administrative_summary_update | summary_publication | event e57258e42821
+
+### 119/hres/828 — Supporting the designation of October 26, 2025, as the "Day of the Deployed".
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/828
+Policy area: Armed Forces and National Security
+Current action: Referred to the House Committee on Armed Services.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-10-24): This resolution supports the designation of a Day of the Deployed in honor of the deployed members of the Armed Forces and their families.
+- 2026-12-30T20:21:17Z | summary_publication | administrative_summary_update | summary_publication | event 954643382961
+
+### 119/s/1051 — Historic Greenwood District—Black Wall Street National Monument Establishment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1051
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-08): Historic Greenwood District—Black Wall Street National Monument Establishment Act This bill establishes the Historic Greenwood District—Black Wall Street National Monument in Tulsa, Oklahoma, contingent on the acquisition of sufficient land by the Department of the Interior. The monument is established to preserve and interpret resources associated with Black Wall Street, the Historic Greenwood District, and the Tulsa Race Massacre of 1921. (The Tulsa Race Massacre of 1921 occurred in the neighborhood of Greenwood in Tulsa, Oklahoma, referred to as America's Black Wall Street. Racial violence resulted in the deaths of hundreds of Black reside…
+- 2026-12-30 | action | recent_date | Signed by President. | event fbeaea11724b
+
+### 119/s/1092 — WIPPES Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1092
+Policy area: Commerce
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-03-22): Wastewater Infrastructure Pollution Prevention and Environmental Safety Act or the WIPPES Act This bill requires entities responsible for the labeling or retail packaging of certain premoistened, nonwoven wipes (e.g., baby wipes, cleaning wipes, or personal care wipes) to label such products with the phrase Do Not Flush and accompanying symbol as depicted under specified industry guidelines. The Federal Trade Commission must enforce these requirements and must issue guidance to assist applicable entities in complying with the labeling requirements.
+- 2026-12-30 | action | recent_date | Signed by President. | event 15df2b296ada
+
+### 119/s/1112 — Big Bend National Park Boundary Adjustment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1112
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-06-19): Big Bend National Park Boundary Adjustment Act This bill authorizes the Department of the Interior to acquire, by donation or exchange, approximately 6,100 acres of land or interests in land generally identified as Tracts to Include in Boundary on the map titled Big Bend National Park, Proposed Boundary Adjustment and dated November 2022. Upon the acquisition of any land or interests in land, Interior shall revise the boundary of the park to include the acquired land or interests in land and shall administer them as part of the park. Interior, in carrying out this bill, may not use eminent domain or condemnation.
+- 2026-12-30 | action | recent_date | Signed by President. | event b97eb39a409d
+
+### 119/s/1135 — A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1135
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-11-19): This bill requires the Forest Service to study the feasibility of designating the Bonneville Shoreline Trail as a national scenic trail. The trail extends approximately 280 miles along the shoreline of Lake Bonneville from the Idaho-Utah border to Nephi, Utah.
+- 2026-12-30 | action | recent_date | Signed by President. | event 41255bf690bd
+
+### 119/s/1157 — Women and Lung Cancer Research and Preventive Services Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1157
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-06-08): Women and Lung Cancer Research and Preventive Services Act of 2025 This bill requires the Department of Health and Human Services (HHS) to conduct an interagency review and, as necessary, update federal activities related to lung cancer research, prevention, diagnosis, and treatment with respect to women and certain other populations (e.g., individuals aged 50-80 with a history of smoking). The review must analyze existing research and current knowledge gaps; identify new opportunities for collaborative research to determine the causes of lung cancer and advance prevention, screening, diagnosis, and treatment; and assess current public health…
+- 2026-12-30 | action | recent_date | Signed by President. | event ebb8df7341e7
+
+### 119/s/1353 — A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1353
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-04-08): This bill extends through September 30, 2032, the authority to modify the Second Division Memorial located in President’s Park in the District of Columbia. Specifically, it extends the authority of the Second Indianhead Division Association, Inc., Scholarship and Memorials Foundation to place additional commemorative elements or engravings on the raised platform or stone work to honor the members of the Second Infantry Division who have given their lives in service to the United States.
+- 2026-12-30 | action | recent_date | Signed by President. | event 8db3c01eec56
+
+### 119/s/1377 — Theodore Roosevelt National Park Wild Horses Protection Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1377
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-06-11): Theodore Roosevelt National Park Wild Horses Protection Act This bill directs the Department of the Interior to maintain a genetically diverse herd of horses, with a population of no fewer than 150 horses, in the South Unit of Theodore Roosevelt National Park in North Dakota. Interior must develop a management plan to protect the horses while ensuring that the natural resources within the park are not adversely impacted. The bill also prohibits Interior from removing horses from the park unless the removal is (1) to maintain a genetically diverse herd of horses, (2) in the case of an emergency, or (3) to protect public health and safety. Inte…
+- 2026-12-30 | action | recent_date | Signed by President. | event 05339c4e0aee
+
+### 119/s/1510 — Civil Rights Cold Case Records Collection Reauthorization Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1510
+Policy area: Civil Rights and Liberties, Minority Issues
+Current action: Signed by President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2025-12-15): Civil Rights Cold Case Records Collection Reauthorization Act This bill extends for four additional years the authority of the Civil Rights Cold Case Records Review Board, which oversees the review and release of government-held records related to unsolved civil rights cases from 1940 to 1979. (The board's authority is currently set to expire in January 2027.) Further, the bill requires state and local governments to transmit to the National Archives and Records Administration certain cold case records for inclusion in the Civil Rights Cold Case Records Collection. The bill also authorizes the review board to reimburse state or local governme…
+- 2026-12-30 | action | recent_date | Signed by President. | event 89a53fa4800d
+
+### 119/s/1744 — PORCUPINE Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1744
+Policy area: International Affairs
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-12-11): Providing Our Regional Companions Upgraded Protection in Nefarious Environments Act or PORCUPINE Act This bill modifies certification and reporting requirements under the Arms Export Control Act to include Taiwan among the countries with shorter certification and reporting periods related to the transfer or purchase of certain defense products. The bill also authorizes the reduction of charges for the nonrecurring costs of major defense equipment that would significantly advance U.S. interests in standardization with the armed forces of Taiwan. Among other elements, the bill provides that the consent of the President is not needed for the tra…
+- 2026-12-30 | action | recent_date | Signed by President. | event 02eebbf4606c
+
+### 119/s/1759 — Supersonic Aviation Modernization Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1759
+Policy area: Transportation and Public Works
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-10): Supersonic Aviation Modernization Act This bill directs the Federal Aviation Administration (FAA) to allow civil aircraft to operate at supersonic speeds (i.e., faster than the speed of sound) under certain conditions. Specifically, the FAA must issue a final rule creating a noise-based certification standard for the operation of civil supersonic aircraft. Under the standard, takeoff and landing noise levels may not exceed the limits that apply to subsonic aircraft currently in operation. In creating the standard, the FAA must consult with the National Aeronautics and Space Administration. The FAA must also establish a process for periodicall…
+- 2026-12-30 | action | recent_date | Signed by President. | event e7aedce3a4bb
+
+### 119/s/1939 — BARK Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1939
+Policy area: Agriculture and Food
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-09): Bring Animals Relief and Kibble Act of 2025 or the BARK Act of 2025 This bill provides civil and criminal liability protections for the donation of pet food and pet supplies to nonprofit organizations (e.g., animal shelters), states, or local governments. Specifically, the bill limits liability for persons (individuals or entities) arising from the nature, age, packaging, or condition of food or pet supplies that meet all quality and labeling standards and are donated in good faith for the ultimate distribution to pets, service animals, or emotional support animals. Further, the bill limits liability for nonprofit organizations, states, or lo…
+- 2026-12-30 | action | recent_date | Signed by President. | event a96fab3d3d90
+
+### 119/s/2245 — A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2245
+Policy area: Science, Technology, Communications
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-02-26): This bill reauthorizes through FY2030 the Digital Coast program managed by the National Oceanic and Atmospheric Administration (NOAA) and makes other changes to the program. Through the program, NOAA administers a digital platform with data, tools, training, and other information to support coastal management needs. The bill requires NOAA to ensure that data and resulting integrated products developed under the program are fully and freely available on the program website and via other sources. Further, NOAA must support existing efforts to acquire and integrate data related to underground infrastructure and subsurface utilities. Finally, NOA…
+- 2026-12-30 | action | recent_date | Signed by President. | event 646cdd2100cd
+
+### 119/s/2273 — Wyoming Education Trust Modernization Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2273
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-10-01): Wyoming Education Trust Modernization Act This bill provides Wyoming with more flexibility to invest the principal of its permanent school fund by allowing the state to use earnings generated from investment of the fund rather than only interest. By way of background, Congress created the fund when Wyoming became a state by granting certain federal lands to be held in a trust for the state. Proceeds from school trust land sales, exchanges, or disposals are deposited into the fund to support public schools.
+- 2026-12-30 | action | recent_date | Signed by President. | event a45423dd3e6a
+
+### 119/s/2339 — EARLY Act Reauthorization of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2339
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-28): EARLY Act Reauthorization of 2025 This bill reauthorizes through FY2031 programs relating to young women’s awareness of breast health and breast cancer, which are administered by the Centers for Disease Control and Prevention. These programs include campaigns to educate young women and health care professionals, research on preventing breast cancer in younger women, and grants for resources and services to young women diagnosed with breast cancer and precancerous conditions.
+- 2026-12-30 | action | recent_date | Signed by President. | event 5c07b30218bc
+
+### 119/s/2437 — Snow Water Supply Forecasting Program Reauthorization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2437
+Policy area: Water Resources Development
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-10-01): Snow Water Supply Forecasting Reauthorization Act of 2026 This bill reauthorizes through FY2031 and modifies the Snow Water Supply Forecasting Program of the Bureau of Reclamation. Under the existing program, Reclamation implements activities to improve snowpack measurements used for water supply forecasts in certain western states. The bill directs Reclamation to incorporate, to the greatest extent practicable, information from technologies that provide complete integration of accurate, timely, and spatially complete snowpack measurements and models when determining water supply forecasts or allocations to federal water contractors. Addition…
+- 2026-12-30 | action | recent_date | Signed by President. | event 05ffa12bbb3e
+
+### 119/s/252 — GOOD Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/252
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-12-10): Guidance Out Of Darkness Act or the GOOD Act This bill establishes requirements concerning the posting of agency guidance documents. Specifically, an agency must publish guidance documents online on the dates they are issued, publish all of its guidance documents that are in effect in a single location on a designated website, display a hyperlink on its website that provides access to the guidance documents on such website, and indicate on such website if a guidance document has been rescinded. The documents must be categorized as guidance documents and further divided into subcategories. The Government Accountability Office must report on co…
+- 2026-12-30 | action | recent_date | Signed by President. | event 392676a64d50
+
+### 119/s/2563 — Global Investment in American Jobs Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2563
+Policy area: Foreign Trade and International Finance
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-03-22): Global Investment in American Jobs Act of 2025 This bill requires the Department of Commerce and the Government Accountability Office to review and report on the global competitiveness of the United States in attracting foreign direct investment from responsible private sector entities based in trusted countries. The review must address foreign trade barriers faced by advanced technology firms. Among other elements, the review must include an assessment of (1) the current economic impact of foreign direct investment in the United States; (2) federal policies that facilitate foreign direct investment; (3) challenges posed by foreign direct inv…
+- 2026-12-30 | action | recent_date | Signed by President. | event 248c6388a919
+
+### 119/s/2666 — Foreign Robocall Elimination Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2666
+Policy area: Science, Technology, Communications
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-03): Foreign Robocall Elimination Act This bill modifies and expands certain Federal Communications Commission (FCC) programs targeting illegal robocalls and creates a task force to advise the federal government on foreign robocalls. For example, the bill directs the FCC to issue rules under which certain voice service providers (i.e., phone companies) may be required to post a bond before filing required certifications in the Robocall Mitigation Database. (Under current law, providers must file annual certifications in this database regarding their compliance with illegal robocall mitigation requirements. Noncompliant providers are removed from t…
+- 2026-12-30 | action | recent_date | Signed by President. | event f263d584a2d3
+
+### 119/s/2682 — Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2682
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-08-02): Captain Paul W. “Bud” Bucha VA Medical Center Act of 2025 This bill designates the medical center of the Department of Veterans Affairs in West Haven, Connecticut, as the Captain Paul W. “Bud” Bucha Department of Veterans Affairs Medical Center or the Captain Paul W. “Bud” Bucha VA Medical Center.
+- 2026-12-30 | action | recent_date | Signed by President. | event 6f67c6bdae53
+
+### 119/s/2754 — Crystal Reservoir Conveyance Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2754
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-30): Crystal Reservoir Conveyance Act This bill directs the Forest Service to convey specified property and water rights in Ouray County, Colorado, to the City of Ouray, Colorado, for use as open space for recreational activities (such as fishing) at no cost to the public. The property and water rights include the site known as Crystal Reservoir and the associated lake and infrastructure, Full Moon Dam and the associated facilities, and the approximately 45-acre parcel of land underlying and surrounding Crystal Reservoir. The conveyance must (1) convey fee simple title to the land; (2) be subject to existing valid rights and easements; and (3) be …
+- 2026-12-30 | action | recent_date | Signed by President. | event 54f46c0fe096
+
+### 119/s/2887 — Route 66 National Historic Trail Designation Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2887
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-11-12): Route 66 National Historic Trail Designation Act This bill designates a trail of approximately 2,400 miles extending from Chicago, Illinois, to Santa Monica, California, as the Route 66 National Historic Trail. The trail must be administered by the Department of the Interior in a manner that respects and maintains its idiosyncratic nature. Interior must also consult with affected Indian tribes prior to undertaking an activity that would have substantial direct impacts on the tribes. Interior may not use eminent domain or condemnation in carrying out this bill.
+- 2026-12-30 | action | recent_date | Signed by President. | event 650c7f0c2351
+
+### 119/s/289 — Youth Poisoning Protection Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/289
+Policy area: Commerce
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-03): Youth Poisoning Protection Act This bill makes a consumer product with a concentration of sodium nitrite of 10% or greater a banned hazardous product. The restriction does not apply to specified drugs, medical devices, cosmetics, or food products.
+- 2026-12-30 | action | recent_date | Signed by President. | event 0e3b401c96a4
+
+### 119/s/2933 — A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the "Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer".
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2933
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-23): This bill redesignates a playground in the New River Gorge National Park and Preserve in West Virginia as the Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.
+- 2026-12-30 | action | recent_date | Signed by President. | event 05ef7e43348e
+
+### 119/s/2934 — Protecting Americans from Russian Litigation Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2934
+Policy area: Law
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-04-28): Protecting Americans from Russian Litigation Act of 2025 This bill generally prohibits private parties from filing civil claims in federal or state court to enforce certain judgments or arbitration awards issued by foreign courts. The prohibition applies if (1) the foreign judgment or arbitration award arose from a claim where actions to comply with U.S. sanctions impeded the performance of a contract, or (2) the foreign court or tribunal asserted jurisdiction based on the imposition of U.S. sanctions or export controls (or a foreign law enacted in response to U.S. sanctions or export controls). The bill provides an exception for the federal …
+- 2026-12-30 | action | recent_date | Signed by President. | event 03da8a4eda97
+
+### 119/s/3175 — CIPZIP Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3175
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-07): Community Involvement and Partnership in Zone Improvement Plans Act of 2025 or the CIPZIP Act of 2025 This bill requires the U.S. Postal Service (USPS) to establish and make public a process for considering requests from state, local, and tribal (SLT) governments to modify ZIP code coverage areas by establishing new ZIP codes or changing existing ZIP code boundaries. The bill also establishes a pilot program that allows SLT governments to offset the costs of ZIP code boundary changes and realignments. Under the bill, if USPS denies an SLT government request, it must provide a written explanation of the reasons for the denial. The explanation …
+- 2026-12-30 | action | recent_date | Signed by President. | event 775ad72a5235
+
+### 119/s/3219 — Albuquerque Indian School Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3219
+Policy area: Native Americans
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-29): Albuquerque Indian School Act of 2026 This bill takes three tracts of specified federal land (approximately 9.89 acres) in Albuquerque, New Mexico, into trust for the benefit of the 19 Pueblos of New Mexico. (These three tracts of land were historically part of the Albuquerque Indian School, which was an Indian boarding school until 1981.) The land is currently administered by the General Services Administration (GSA). Within 90 days of this bill's enactment, the bill requires the GSA to transfer administrative jurisdiction over the land to the Department of the Interior. Within 90 days of this administrative transfer, Interior must take the …
+- 2026-12-30 | action | recent_date | Signed by President. | event d0ce058d30a9
+
+### 119/s/3257 — John A. Hauser Mental Health in Aviation Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3257
+Policy area: Transportation and Public Works
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-24): John A. Hauser Mental Health in Aviation Act This bill requires the Federal Aviation Administration (FAA) to review and update its regulations and policies on mental health for pilots and air traffic controllers. In general, the FAA must update regulations to encourage individuals carrying out aviation activities to seek help for and disclose mental health conditions or symptoms of mental health conditions. Further, the FAA must implement the 2024 recommendations of the Mental Health and Aviation Medical Clearances Aviation Rulemaking Committee. The FAA must also periodically review and update the applicable regulations, policies, orders, and…
+- 2026-12-30 | action | recent_date | Signed by President. | event f82856b91887
+
+### 119/s/3258 — Aviation Medication Transparency Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3258
+Policy area: Transportation and Public Works
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-24): Aviation Medication Transparency Act of 2026 This bill directs the Federal Aviation Administration (FAA) to compile, publish, and annually update a list of medications that may be safely prescribed to or purchased over the counter by pilots and air traffic controllers for the purposes of issuing a medical certification or medical clearance. The list must be publicly available on the FAA website and distributed to those seeking a license and medical certification. Currently, the FAA does not have a list of approved medications. However, the FAA does have lists for Aviation Medical Examiners of Do Not Issue medications and Do Not Fly medication…
+- 2026-12-30 | action | recent_date | Signed by President. | event 4c96437d5e56
+
+### 119/s/3296 — Improving Access to Workers’ Compensation for Injured Federal Workers Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3296
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-14): Improving Access to Workers' Compensation for Injured Federal Workers Act of 2025 This bill expands the role of nurse practitioners and physician assistants in providing services to injured federal workers under the federal workers' compensation program. Specifically, under the program, nurse practitioners and physician assistants acting within the scope of their practice may (1) prescribe or recommend treatment for injured federal workers; (2) certify the nature of an injury and probable extent of disability; (3) provide prescribed treatment for injured federal workers; and (4) participate, with a physician designated by the Department of La…
+- 2026-12-30 | action | recent_date | Signed by President. | event c497fc7e13f3
+
+### 119/s/3321 — FAIR Leave Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3321
+Policy area: Labor and Employment
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-11-19): FAIR Leave Act or the Fair Access for Individuals to Receive Leave Act This bill eliminates a limitation on the amount of leave that spouses working for the same employer or caring for a servicemember may access under the Family and Medical Leave Act (FMLA). Under current law, an eligible individual may access up to 12 weeks of FMLA leave per year, but spouses with the same employer are required to share a total of 12 weeks of FMLA leave per year if the leave is taken for the birth of a child, the placement of a child with the employee for adoption or foster care, or to care for a parent with a serious health condition. The bill repeals this …
+- 2026-12-30 | action | recent_date | Signed by President. | event e0c70ce50e67
+
+### 119/s/3798 — Safe Access to Cash Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3798
+Policy area: Crime and Law Enforcement
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-30): Safe Access to Cash Act of 2026 This bill establishes new federal criminal offenses for robberies involving automated teller machines (ATMs), including stand-alone ATMs. Specifically, the bill prohibits the robbery or attempted robbery of a person who is using or servicing an ATM. A violation is punishable by a fine, a prison term of up to 20 years, or both. The bill also makes it unlawful to (1) tamper with, damage, remove, or steal an ATM without authorization and remove money or property from the ATM with the intent to steal it; or (2) receive, possess, conceal, store, barter, sell, or dispose of any money or property stolen from the ATM. …
+- 2026-12-30 | action | recent_date | Signed by President. | event 320f3e65abe3
+
+### 119/s/380 — Rural Obstetrics Readiness Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/380
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
+CRS summary excerpt (action date 2026-12-10): Rural Obstetrics Readiness Act This bill reauthorizes through FY2032 and revises grant programs to improve maternal and infant health outcomes and obstetric emergency readiness in rural or medically underserved areas. It also reauthorizes through FY2031 grant programs to support technology that improves health care access and health professional expertise in such areas. Specifically, the bill reauthorizes Health Resources and Services Administration (HRSA) grants for establishing or continuing collaborative rural obstetric networks. The bill requires HRSA, subject to appropriations, to annually provide a minimum level of grant funding for imp…
+- 2026-12-30 | action | recent_date | Signed by President. | event 387e311f7e91
+
+### 119/s/388 — Promoting Resilient Buildings Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/388
+Policy area: Emergency Management
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-03): Promoting Resilient Buildings Act This bill allows state and local governments to apply a previous version of building codes when using predisaster hazard mitigation assistance to carry out building code activities. Under current law, the Federal Emergency Management Agency (FEMA) may provide predisaster hazard mitigation assistance to a state or local government to implement and enforce the latest published editions of relevant building codes and standards. Also, in general, FEMA must consider a state or local government’s adoption of such building codes when determining whether to award it predisaster hazard mitigation assistance. The bill …
+- 2026-12-30 | action | recent_date | Signed by President. | event 1b8801c92e5d
+
+### 119/s/3897 — Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3897
+Policy area: Crime and Law Enforcement
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-07): Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026 This bill establishes processing timelines and expands claims assistance, outreach, and reporting requirements pertaining to claims for benefits under the Public Safety Officers' Benefits (PSOB) program. The PSOB program provides death, disability, and education benefits to public safety officers who are killed or injured in the line of duty and their survivors. This bill requires the Department of Justice's Bureau of Justice Assistance (BJA) to notify a claimant of any missing information required to process a claim within 90 days of re…
+- 2026-12-30 | action | recent_date | Signed by President. | event e3467a6304e7
+
+### 119/s/4009 — Falun Gong and Victims of Forced Organ Harvesting Protection Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4009
+Policy area: International Affairs
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-29): Falun Gong and Victims of Forced Organ Harvesting Protection Act This bill requires the President to impose visa- and property-blocking sanctions on foreign persons who knowingly and directly engage in or facilitate forced organ harvesting in China. Forced organ harvesting includes removal of one or more organs from an individual by means of coercion, abduction, deception, fraud, or abuse of power or a position of vulnerability. The bill provides for exceptions to the sanctions under specific circumstances related to national security or the provision of humanitarian assistance. The Department of State must report on the organ transplant poli…
+- 2026-12-30 | action | recent_date | Signed by President. | event 6eef168584a5
+
+### 119/s/4050 — Failed Bank Executives Clawback Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4050
+Policy area: Finance and Financial Sector
+Current action: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-03-11): Failed Bank Executives Clawback Act This bill requires the Federal Deposit Insurance Corporation (FDIC) to recover (or claw back) compensation from specific responsible parties in the case of a large insured depository institution's insolvency, resolution, or receivership. This clawback requirement applies to an entity (including a director, shareholder, or other person who participates in the conduct of the institution's affairs) that caused more than a minimal financial loss to, or a significant adverse effect on, the insured depository institution. The compensation subject to the clawback requirement includes salary, bonuses, awards, and a…
+- 2026-12-30T23:25:39Z | summary_publication | administrative_summary_update | summary_publication | event 7f42f6b7ce3f
+
+### 119/s/432 — Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/432
+Policy area: Public Lands and Natural Resources
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-10): Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act This bill establishes the Fort Ontario Holocaust Refugee Shelter National Historical Park in New York, contingent on the acquisition of sufficient land by the Department of the Interior. The park is established to preserve and interpret the stories of World War II refugees housed at Fort Ontario. Under the bill, Interior may (1) acquire land within the proposed park boundary; and (2) enter into agreements concerning significant historic or cultural resources on nonfederal land in or near the park, provided the agreements ensure reasonable public access. Interior…
+- 2026-12-30 | action | recent_date | Signed by President. | event b66d0d6a6920
+
+### 119/s/4394 — Promoting Police Leadership Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4394
+Policy area: Crime and Law Enforcement
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-06-10): Promoting Police Leadership Act This bill directs the Department of Justice (DOJ) to develop training curricula or identify existing training curricula for command-level personnel related to leadership and strategic thinking, critical incident response and management, risk management, officer wellness, data analysis and data-driven policing tactics, evidence-based decision-making, and building community trust. The term command-level personnel means state, local, or tribal law enforcement officers whose responsibilities include managing, directing, or overseeing law enforcement operations in a geographic subunit of the jurisdiction. In develop…
+- 2026-12-30 | action | recent_date | Signed by President. | event d0e6bceda7b8
+
+### 119/s/4395 — Terrorism Risk Insurance Program Reauthorization Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4395
+Policy area: Finance and Financial Sector
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-09-28): Terrorism Risk Insurance Program Reauthorization Act of 2026 This bill reauthorizes the Terrorism Risk Insurance Program through 2034. The program covers a portion of the losses incurred by private insurers for property and casualty insurance coverage for terrorism risk.
+- 2026-12-30 | action | recent_date | Signed by President. | event d867b67b5607
+
+### 119/s/4460 — Rural Community Hospital Demonstration Program Reauthorization
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4460
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-04-30): Rural Community Hospital Demonstration Program Reauthorization This bill extends the Rural Community Hospital Demonstration Program for an additional five years. The program tests the feasibility of cost-based reimbursement under Medicare for small rural hospitals that are too large to qualify for special payment as critical access hospitals. The bill specifies that hospitals that participate in the program between December 30, 2024, and January 1, 2027, may continue to participate during the five-year extension period.
+- 2026-12-30 | action | recent_date | Signed by President. | event 7ecb879486bf
+
+### 119/s/4631 — Expanding Whistleblower Protections for Contractors Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4631
+Policy area: Government Operations and Politics
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-02): Expanding Whistleblower Protections for Contractors Act of 2026 This bill expands whistleblower protections for employees of federal contractors and grant recipients to include the act of refusing to obey an unlawful order and to apply these protections to other governmental employees. Current law protects employees of federal contractors or grant recipients from a reprisal (i.e., discharge, demotion, or discrimination) for disclosing evidence to Congress or another appropriate official of certain misconduct involving federal contracts, grants, or funds. The bill expands these protections to include an employee's refusal to obey an order that…
+- 2026-12-30 | action | recent_date | Signed by President. | event 2bb38802f29a
+
+### 119/s/4850 — Diversity Jurisdiction Inflation Adjustment Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/4850
+Policy area: Law
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-07): Diversity Jurisdiction Inflation Adjustment Act This bill raises the minimum amount in controversy for federal diversity jurisdiction. Under current law, federal courts have jurisdiction over civil cases in which the monetary amount in controversy exceeds $75,000 and there is diversity of citizenship among the parties (e.g., the parties are citizens of different states). This bill raises the minimum amount in controversy from $75,000 to $150,000 and adjusts the amount for inflation every 10 years beginning in 2030.
+- 2026-12-30 | action | recent_date | Signed by President. | event 981f0fbe15b7
+
+### 119/s/494 — National Plan for Epilepsy Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/494
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-08-04): National Plan for Epilepsy Act This bill requires the Department of Health and Human Services (HHS) to review and update existing federal activities relating to epilepsy research, prevention, diagnosis, and treatment to address knowledge gaps and improve health outcomes. HHS must regularly convene and solicit input from other federal agencies and stakeholders, as appropriate, to inform the review. HHS must report on the findings of the review, including recommendations for changes to existing programs.
+- 2026-12-30 | action | recent_date | Signed by President. | event 21727595795f
+
+### 119/s/5948 — A bill to amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5948
+Policy area: Environmental Protection
+Current action: Signed by President.
+Previous observed action: Presented to President.
+Official summary not available; consult text versions in JSON.
+- 2026-12-30 | action | recent_date | Signed by President. | event 45d7ba94f7e6
+
+### 119/s/5985 — A bill to extend the authority of the Export-Import Bank of the United States, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5985
+Policy area: Foreign Trade and International Finance
+Current action: Signed by President.
+Previous observed action: Presented to President.
+Official summary not available; consult text versions in JSON.
+- 2026-12-30 | action | recent_date | Signed by President. | event d36c3677ec12
+
+### 119/s/6019 — James T. Woods Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/6019
+Policy area: Crime and Law Enforcement
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-16): James T. Woods Act This bill expands the federal framework for combating the online exploitation of children. Among its provisions, the bill establishes new criminal offenses, expands reporting requirements, and facilitates the prosecution and sentencing of offenders. TITLE I—SAFE ACT Sentencing Accountability For Exploitation Act or the SAFE Act This title directs the U.S. Sentencing Commission to review and amend its guidelines and policy statements applicable to federal criminal offenses involving the production, receipt, transport, shipment, or distribution of child sexual abuse material to (1) account for the actual and potential harm fr…
+- 2026-12-30 | action | recent_date | Signed by President. | event d6dbb9fc8cc9
+
+### 119/s/645 — North Platte Canteen Congressional Gold Medal Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/645
+Policy area: Armed Forces and National Security
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-02-20): North Platte Canteen Congressional Gold Medal Act This bill provides for the award of a Congressional Gold Medal to recognize the individuals and communities that provided financial and other support for the North Platte Canteen in North Platte, Nebraska, during World War II.
+- 2026-12-30 | action | recent_date | Signed by President. | event ebde17607bca
+
+### 119/s/675 — Theodore Roosevelt Presidential Library Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/675
+Policy area: Arts, Culture, Religion
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-06-22): Theodore Roosevelt Presidential Library Act This bill authorizes the Department of the Interior to provide grants and loan objects to the Theodore Roosevelt Presidential Library Foundation to establish a presidential library. Specifically, Interior may provide grants to the foundation for establishing the Theodore Roosevelt Presidential Library in Medora, North Dakota, to provide materials and educational services to the public regarding the life of Theodore Roosevelt. The foundation must receive certain matching funds from North Dakota or other nonfederal sources before Interior may provide the grants. The bill prohibits the use of these gra…
+- 2026-12-30 | action | recent_date | Signed by President. | event 97a31dc855da
+
+### 119/s/861 — Disaster Assistance Simplification Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/861
+Policy area: Emergency Management
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-12-16): Disaster Assistance Simplification Act This bill directs the Federal Emergency Management Agency (FEMA) to develop and establish a unified intake process and system for applicants for assistance provided by a disaster assistance agency. The system must facilitate a consolidated application for any form of disaster assistance provided by a disaster assistance agency when appropriate to support the nature and purposes of the assistance; carry out the purposes of disaster assistance programs swiftly, efficiently, equitably, and in accordance with specified laws and privacy and data protections; and support the detection, prevention, and investig…
+- 2026-12-30 | action | recent_date | Signed by President. | event 36cc976d42f0
+
+### 119/s/921 — Tyler’s Law
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/921
+Policy area: Health
+Current action: Signed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-03-24): Tyler’s Law This bill requires the Substance Abuse and Mental Health Services Administration (SAMHSA) to complete a study and issue guidance on hospital emergency departments testing for fentanyl or fentanyl-related substances when a patient is experiencing an overdose. Specifically, SAMHSA must study topics including how frequently hospital emergency departments test for fentanyl or related substances in patients experiencing an overdose, the resources necessary to implement such testing, and how such testing may impact patients. Within nine months after the study’s completion and based on its results, SAMHSA must issue guidance regarding (1…
+- 2026-12-30 | action | recent_date | Signed by President. | event f54da8e92df7
+
+### 119/sres/176 — A resolution designating April 5, 2025, as "Gold Star Wives Day".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/176
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2577; text: CR S2573)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-10): This resolution designates April 5, 2025, as Gold Star Wives Day. The resolution also recognizes the contributions of the members of the Gold Star Wives of America, Inc., and their dedication to the members and veterans of the Armed Forces.
+- 2026-12-30T19:16:31Z | summary_publication | administrative_summary_update | summary_publication | event 0a8bcb604dac
+
+### 119/sres/191 — A resolution supporting the designation of April 2025 as the "Month of the Military Child".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/191
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S2710; text: CR S2718)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-30): This resolution supports the designation of April 2025 as the Month of the Military Child and urges the observation of the month with appropriate activities that show appreciation for military children.
+- 2026-12-30T19:18:01Z | summary_publication | administrative_summary_update | summary_publication | event f4d38ea3759d
+
+### 119/sres/264 — A resolution to support the naming of certain United States Navy ships after notable civil rights leaders and to strongly encourage the Department of Defense not to change the names of such ships.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/264
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on Armed Services. (text: CR S3256)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-05): This resolution supports the naming of John Lewis-class fleet replacement oilers after civil rights leaders and encourages the Department of Defense not to change the names of such ships.
+- 2026-12-30T19:25:45Z | summary_publication | administrative_summary_update | summary_publication | event 338c3602bc0a
+
+### 119/sres/290 — A resolution commemorating June 19, 2025, as "Juneteenth National Independence Day" in recognition of June 19, 1865, the date on which news of the end of slavery reached the slaves in the Southwestern States.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/290
+Policy area: Civil Rights and Liberties, Minority Issues
+Current action: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S3536; text: 6/18/2025 CR S3475)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-25): This resolution commemorates June 19, 2025, as Juneteenth National Independence Day to recognize and observe the end of slavery in the United States.
+- 2026-12-30T21:02:07Z | summary_publication | administrative_summary_update | summary_publication | event 0cd2870f9e03
+
+### 119/sres/365 — A resolution designating August 1, 2025, as "Gold Star Children's Day".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/365
+Policy area: Armed Forces and National Security
+Current action: Referred to the Committee on the Judiciary. (text: CR S5212)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-08-01): This resolution designates August 1, 2025, as Gold Star Children’s Day and honors the sacrifices and hardships of the children of fallen members of the Armed Forces.
+- 2026-12-30T19:45:16Z | summary_publication | administrative_summary_update | summary_publication | event 2cfa26f1c6f1
+
+### 119/sres/415 — A resolution designating the week of September 21 through September 27, 2025, as "Gold Star Families Remembrance Week".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/415
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-19): This resolution designates the week of September 21 through September 27, 2025, as Gold Star Families Remembrance Week and recognizes the sacrifices made by veterans' families and the families of members of the Armed Forces who made the ultimate sacrifice in order to defend freedom and protect the United States.
+- 2026-12-30T20:02:33Z | summary_publication | administrative_summary_update | summary_publication | event 101a6a98ca30
+
+### 119/sres/519 — A resolution recognizing the achievements and contributions of the AH-64 Apache attack helicopter to the national defense of the United States and its allies and honoring the dedication, service, and sacrifice of the United States Army aviators, maintainers, and support personnel who operate and sustain the Apache.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/519
+Policy area: Armed Forces and National Security
+Current action: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-01-15): This resolution recognizes the achievements and contributions of the AH-64 Apache attack helicopter to the defense of the United States and its allies and honors the dedication, service, and sacrifice of U.S. Army aviators, maintainers, and support personnel who operate and sustain the AH-64 Apache. Further, the resolution acknowledges the role of the AH-64 Apache in ensuring the maintenance of close air support and precision strike capability.
+- 2026-12-30T20:40:31Z | summary_publication | administrative_summary_update | summary_publication | event 94ee89967c9a
+
+### 119/sres/539 — A resolution recognizing the 80th anniversary of the commencement of continuous operations of Stars and Stripes in the Pacific and the invaluable service of the Stars and Stripes as the "hometown newspaper" for members of the Armed Forces, civilian employees, and family members stationed around the world.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/539
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S8580; text: CR S8580)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-12-09): This resolution commemorates the 80th anniversary of the start of the continuous operations of the Stars and Stripes military newspaper in the Pacific and honors the men and women of the newspaper who have served the military community.
+- 2026-12-30T20:28:35Z | summary_publication | administrative_summary_update | summary_publication | event a3d2ef811373
+
+### 119/sres/562 — A resolution recognizing that ozone pollution can cause lung disease, asthma attacks, cardiovascular problems, and reproductive issues.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/562
+Policy area: Environmental Protection
+Current action: Referred to the Committee on Environment and Public Works.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-12-17): This resolution expresses Senate recognition that ozone pollution can cause lung disease, asthma attacks, cardiovascular problems, and reproductive issues. Further, it expresses the sense of the Senate that the Environmental Protection Agency should act to reduce smog pollution.
+- 2026-12-30T20:34:45Z | summary_publication | administrative_summary_update | summary_publication | event cb68578545fd
+
+### 119/sres/648 — A resolution honoring the memory, service, and sacrifice of Master Sergeant Nicole M. Amor, United States Army Reserve.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/648
+Policy area: Armed Forces and National Security
+Current action: Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S1610)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-03-25): This resolution honors the sacrifice of Master Sergeant Nicole M. Amor of the U.S. Army Reserve and extends sympathy and support to her family and all others affected by the attack at Port Shuaiba, Kuwait, on March 1, 2026.
+- 2026-12-30T20:50:55Z | summary_publication | administrative_summary_update | summary_publication | event 71e4e36f8d9b
+
+### 119/sres/660 — A resolution honoring the service and sacrifice of Air Force Major John A. Klinner, Air Force Major Ariana G. Savino, Air Force Technical Sergeant Ashley B. Pruitt, Air Force Captain Seth R. Koval, Air Force Captain Curtis J. Angst, and Air Force Master Sergeant Tyler H. Simmons.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/660
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S1560; text: CR S1546-1547)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-03-23): This resolution honors the sacrifice of Air Force Major John A. Klinner, Air Force Major Ariana G. Savino, Air Force Technical Sergeant Ashley B. Pruitt, Air Force Captain Seth R. Koval, Air Force Captain Curtis J. Angst, and Air Force Master Sergeant Tyler H. Simmons. Further, the resolution expresses condolences and gratitude to the Gold Star Families and loved ones of these servicemembers who perished during an accident while in western Iraq in support of Operation Epic Fury on March 12, 2026.
+- 2026-12-30T20:44:35Z | summary_publication | administrative_summary_update | summary_publication | event 0b6b79d9e337
+
+### 119/sres/922 — A resolution designating October 26, 2026, as the "Day of the Deployed."
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/922
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5186; text: CR S5176)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-29): This resolution designates October 26, 2026, as the Day of the Deployed in honor of the deployed members of the Armed Forces and their families.
+- 2026-12-30T20:56:49Z | summary_publication | administrative_summary_update | summary_publication | event 6f5d0bf4764f
+
+### 119/sres/946 — A resolution designating September 30, 2026, as "National Veterans Suicide Prevention Day".
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/946
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5299; text: CR S5272-5273)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-30): This resolution supports the designation of September 30, 2026, as National Veterans Suicide Prevention Day.
+- 2026-12-30T20:58:00Z | summary_publication | administrative_summary_update | summary_publication | event 3d803a77b25d
+
+### 119/sres/956 — A resolution honoring the service and sacrifice of the veterans of the United States on Veterans Day, 2026.
+Official record: https://www.congress.gov/bill/119th-congress/senate-resolution/956
+Policy area: Armed Forces and National Security
+Current action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S5572-5573; text: CR S5575)
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-11-11): This resolution honors the service and sacrifice of U.S. veterans.
+- 2026-12-30T20:59:41Z | summary_publication | administrative_summary_update | summary_publication | event 482024941a63
 
 
 ## Unresolved records
@@ -581,14 +1725,8 @@ Listing complete for requested queries: True
 - 119/hr/1094: historical_backfill — awaiting enrichment
 - 119/hr/10946: historical_backfill — awaiting enrichment
 - 119/hr/10986: historical_backfill — awaiting enrichment
-- 119/hr/10992: historical_backfill — awaiting enrichment
-- 119/hr/10993: historical_backfill — awaiting enrichment
 - 119/hr/10994: historical_backfill — awaiting enrichment
-- 119/hr/10995: historical_backfill — awaiting enrichment
-- 119/hr/10996: historical_backfill — awaiting enrichment
-- 119/hr/10997: historical_backfill — awaiting enrichment
 - 119/hr/10998: historical_backfill — awaiting enrichment
-- 119/hr/10999: historical_backfill — awaiting enrichment
 - 119/hr/11019: historical_backfill — awaiting enrichment
 - 119/hr/11034: historical_backfill — awaiting enrichment
 - 119/hr/11036: historical_backfill — awaiting enrichment
@@ -604,7 +1742,6 @@ Listing complete for requested queries: True
 - 119/hr/11071: historical_backfill — awaiting enrichment
 - 119/hr/11073: historical_backfill — awaiting enrichment
 - 119/hr/11074: historical_backfill — awaiting enrichment
-- 119/hr/11077: historical_backfill — awaiting enrichment
 - 119/hr/1108: historical_backfill — awaiting enrichment
 - 119/hr/11101: historical_backfill — awaiting enrichment
 - 119/hr/11107: historical_backfill — awaiting enrichment
@@ -674,12 +1811,10 @@ Listing complete for requested queries: True
 - 119/hr/1173: historical_backfill — awaiting enrichment
 - 119/hr/1190: historical_backfill — awaiting enrichment
 - 119/hr/1213: historical_backfill — awaiting enrichment
-- 119/hr/1230: historical_backfill — awaiting enrichment
 - 119/hr/1285: historical_backfill — awaiting enrichment
 - 119/hr/1299: historical_backfill — awaiting enrichment
 - 119/hr/1348: historical_backfill — awaiting enrichment
 - 119/hr/1356: historical_backfill — awaiting enrichment
-- 119/hr/1394: historical_backfill — awaiting enrichment
 - 119/hr/1500: historical_backfill — awaiting enrichment
 - 119/hr/1512: historical_backfill — awaiting enrichment
 - 119/hr/1550: historical_backfill — awaiting enrichment
@@ -795,7 +1930,6 @@ Listing complete for requested queries: True
 - 119/hr/300: historical_backfill — awaiting enrichment
 - 119/hr/3002: historical_backfill — awaiting enrichment
 - 119/hr/3008: historical_backfill — awaiting enrichment
-- 119/hr/3009: historical_backfill — awaiting enrichment
 - 119/hr/301: historical_backfill — awaiting enrichment
 - 119/hr/3012: historical_backfill — awaiting enrichment
 - 119/hr/302: historical_backfill — awaiting enrichment
@@ -819,7 +1953,6 @@ Listing complete for requested queries: True
 - 119/hr/3114: historical_backfill — awaiting enrichment
 - 119/hr/3119: historical_backfill — awaiting enrichment
 - 119/hr/3124: historical_backfill — awaiting enrichment
-- 119/hr/3125: historical_backfill — awaiting enrichment
 - 119/hr/3129: historical_backfill — awaiting enrichment
 - 119/hr/313: historical_backfill — awaiting enrichment
 - 119/hr/3139: historical_backfill — awaiting enrichment
@@ -858,7 +1991,6 @@ Listing complete for requested queries: True
 - 119/hr/334: historical_backfill — awaiting enrichment
 - 119/hr/3342: historical_backfill — awaiting enrichment
 - 119/hr/3353: historical_backfill — awaiting enrichment
-- 119/hr/3361: historical_backfill — awaiting enrichment
 - 119/hr/3362: historical_backfill — awaiting enrichment
 - 119/hr/3366: historical_backfill — awaiting enrichment
 - 119/hr/3367: historical_backfill — awaiting enrichment
@@ -883,7 +2015,6 @@ Listing complete for requested queries: True
 - 119/hr/346: historical_backfill — awaiting enrichment
 - 119/hr/3461: historical_backfill — awaiting enrichment
 - 119/hr/3462: historical_backfill — awaiting enrichment
-- 119/hr/3465: historical_backfill — awaiting enrichment
 - 119/hr/3476: historical_backfill — awaiting enrichment
 - 119/hr/349: historical_backfill — awaiting enrichment
 - 119/hr/3490: historical_backfill — awaiting enrichment
@@ -1081,11 +2212,9 @@ Listing complete for requested queries: True
 - 119/hr/5373: historical_backfill — awaiting enrichment
 - 119/hr/5434: historical_backfill — awaiting enrichment
 - 119/hr/5462: historical_backfill — awaiting enrichment
-- 119/hr/5468: historical_backfill — awaiting enrichment
 - 119/hr/5470: historical_backfill — awaiting enrichment
 - 119/hr/5509: historical_backfill — awaiting enrichment
 - 119/hr/5578: historical_backfill — awaiting enrichment
-- 119/hr/5781: historical_backfill — awaiting enrichment
 - 119/hr/5889: historical_backfill — awaiting enrichment
 - 119/hr/5935: historical_backfill — awaiting enrichment
 - 119/hr/6034: historical_backfill — awaiting enrichment
@@ -1103,7 +2232,6 @@ Listing complete for requested queries: True
 - 119/hr/625: historical_backfill — awaiting enrichment
 - 119/hr/6334: historical_backfill — awaiting enrichment
 - 119/hr/6380: historical_backfill — awaiting enrichment
-- 119/hr/6385: historical_backfill — awaiting enrichment
 - 119/hr/6466: historical_backfill — awaiting enrichment
 - 119/hr/6521: historical_backfill — awaiting enrichment
 - 119/hr/6602: historical_backfill — awaiting enrichment
@@ -1133,7 +2261,6 @@ Listing complete for requested queries: True
 - 119/hr/7815: historical_backfill — awaiting enrichment
 - 119/hr/7834: historical_backfill — awaiting enrichment
 - 119/hr/7836: historical_backfill — awaiting enrichment
-- 119/hr/7851: historical_backfill — awaiting enrichment
 - 119/hr/7862: historical_backfill — awaiting enrichment
 - 119/hr/7867: historical_backfill — awaiting enrichment
 - 119/hr/7886: historical_backfill — awaiting enrichment
@@ -1204,7 +2331,6 @@ Listing complete for requested queries: True
 - 119/hr/9921: historical_backfill — awaiting enrichment
 - 119/hr/9925: historical_backfill — awaiting enrichment
 - 119/hr/9963: historical_backfill — awaiting enrichment
-- 119/hr/9968: historical_backfill — awaiting enrichment
 - 119/hr/9970: historical_backfill — awaiting enrichment
 - 119/hres/1053: historical_backfill — awaiting enrichment
 - 119/hres/1058: historical_backfill — awaiting enrichment
@@ -1246,9 +2372,7 @@ Listing complete for requested queries: True
 - 119/hres/857: historical_backfill — awaiting enrichment
 - 119/hres/939: historical_backfill — awaiting enrichment
 - 119/hres/961: historical_backfill — awaiting enrichment
-- 119/s/1019: historical_backfill — awaiting enrichment
 - 119/s/1084: historical_backfill — awaiting enrichment
-- 119/s/1107: historical_backfill — awaiting enrichment
 - 119/s/1130: historical_backfill — awaiting enrichment
 - 119/s/12: historical_backfill — awaiting enrichment
 - 119/s/13: historical_backfill — awaiting enrichment
@@ -1262,12 +2386,10 @@ Listing complete for requested queries: True
 - 119/s/16: historical_backfill — awaiting enrichment
 - 119/s/1600: historical_backfill — awaiting enrichment
 - 119/s/1650: historical_backfill — awaiting enrichment
-- 119/s/1662: historical_backfill — awaiting enrichment
 - 119/s/1668: historical_backfill — awaiting enrichment
 - 119/s/1686: historical_backfill — awaiting enrichment
 - 119/s/1792: historical_backfill — awaiting enrichment
 - 119/s/18: historical_backfill — awaiting enrichment
-- 119/s/184: historical_backfill — awaiting enrichment
 - 119/s/19: historical_backfill — awaiting enrichment
 - 119/s/195: historical_backfill — awaiting enrichment
 - 119/s/198: historical_backfill — awaiting enrichment
@@ -1277,7 +2399,6 @@ Listing complete for requested queries: True
 - 119/s/2195: historical_backfill — awaiting enrichment
 - 119/s/2268: historical_backfill — awaiting enrichment
 - 119/s/2283: historical_backfill — awaiting enrichment
-- 119/s/231: historical_backfill — awaiting enrichment
 - 119/s/2315: historical_backfill — awaiting enrichment
 - 119/s/2392: historical_backfill — awaiting enrichment
 - 119/s/240: historical_backfill — awaiting enrichment
@@ -1301,7 +2422,6 @@ Listing complete for requested queries: True
 - 119/s/3348: historical_backfill — awaiting enrichment
 - 119/s/3360: historical_backfill — awaiting enrichment
 - 119/s/3572: historical_backfill — awaiting enrichment
-- 119/s/3580: historical_backfill — awaiting enrichment
 - 119/s/3620: historical_backfill — awaiting enrichment
 - 119/s/3633: historical_backfill — awaiting enrichment
 - 119/s/3687: historical_backfill — awaiting enrichment
@@ -1329,14 +2449,9 @@ Listing complete for requested queries: True
 - 119/s/4651: historical_backfill — awaiting enrichment
 - 119/s/4652: historical_backfill — awaiting enrichment
 - 119/s/4655: historical_backfill — awaiting enrichment
-- 119/s/4730: historical_backfill — awaiting enrichment
 - 119/s/4774: historical_backfill — awaiting enrichment
-- 119/s/4842: historical_backfill — awaiting enrichment
 - 119/s/4860: historical_backfill — awaiting enrichment
-- 119/s/4893: historical_backfill — awaiting enrichment
-- 119/s/4904: historical_backfill — awaiting enrichment
 - 119/s/4926: historical_backfill — awaiting enrichment
-- 119/s/4951: historical_backfill — awaiting enrichment
 - 119/s/5: historical_backfill — awaiting enrichment
 - 119/s/5018: historical_backfill — awaiting enrichment
 - 119/s/5023: historical_backfill — awaiting enrichment
@@ -1349,7 +2464,6 @@ Listing complete for requested queries: True
 - 119/s/5180: historical_backfill — awaiting enrichment
 - 119/s/5188: historical_backfill — awaiting enrichment
 - 119/s/5214: historical_backfill — awaiting enrichment
-- 119/s/5218: historical_backfill — awaiting enrichment
 - 119/s/5238: historical_backfill — awaiting enrichment
 - 119/s/5257: historical_backfill — awaiting enrichment
 - 119/s/5308: historical_backfill — awaiting enrichment
@@ -1357,7 +2471,6 @@ Listing complete for requested queries: True
 - 119/s/5368: historical_backfill — awaiting enrichment
 - 119/s/5412: historical_backfill — awaiting enrichment
 - 119/s/5421: historical_backfill — awaiting enrichment
-- 119/s/5439: historical_backfill — awaiting enrichment
 - 119/s/5460: historical_backfill — awaiting enrichment
 - 119/s/5476: historical_backfill — awaiting enrichment
 - 119/s/550: historical_backfill — awaiting enrichment
@@ -1371,7 +2484,6 @@ Listing complete for requested queries: True
 - 119/s/5725: historical_backfill — awaiting enrichment
 - 119/s/5731: historical_backfill — awaiting enrichment
 - 119/s/5737: historical_backfill — awaiting enrichment
-- 119/s/5740: historical_backfill — awaiting enrichment
 - 119/s/5743: historical_backfill — awaiting enrichment
 - 119/s/5745: historical_backfill — awaiting enrichment
 - 119/s/5748: historical_backfill — awaiting enrichment
@@ -1426,7 +2538,6 @@ Listing complete for requested queries: True
 - 119/s/605: historical_backfill — awaiting enrichment
 - 119/s/647: historical_backfill — awaiting enrichment
 - 119/s/723: historical_backfill — awaiting enrichment
-- 119/s/783: historical_backfill — awaiting enrichment
 - 119/s/790: historical_backfill — awaiting enrichment
 - 119/s/800: historical_backfill — awaiting enrichment
 - 119/s/835: historical_backfill — awaiting enrichment
