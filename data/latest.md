@@ -1,66 +1,42 @@
 # Legislative data feed
 
-Generated: 2026-12-30T01:55:45Z
-Collection completed: 2026-12-30T01:59:37Z
-Lookback start: 2026-12-23T01:55:45Z
+Generated: 2026-12-30T03:48:43Z
+Collection completed: 2026-12-30T03:49:19Z
+Lookback start: 2026-12-23T03:48:43Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1095
+- unique updated bills identified: 1001
 - pending at start: 1476
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 773
-- identified with complete details: 1095
-- titles available: 322
-- official summaries available: 252
-- latest actions available: 322
-- new discovery events: 3
+- bills attempted: 0
+- complete endpoint sets: 0
+- cached complete records: 1001
+- identified with complete details: 1001
+- titles available: 0
+- official summaries available: 0
+- latest actions available: 0
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1476
-- api requests: 1622
+- api requests: 5
 
 ## Daily scope coverage
-- target records: 459
-- complete records: 459
+- target records: 344
+- complete records: 344
 - pending records: 0
-- cached records: 137
+- cached records: 344
 - historical backfill pending: 1476
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 944/944 identified records with complete details; 944 listing actions; 978 pending.
+- Congress 119: 850/850 identified records with complete details; 850 listing actions; 978 pending.
 - Congress 118: 151/151 identified records with complete details; 151 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 944 records; complete=True
+- Congress 119: 850 records; complete=True
 - Congress 118: 151 records; complete=True
 
 ## Newly detected events
-
-### 119/hr/3379 — HUMPS Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/3379
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 136.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-05-14): Halting Uncertain Methods and Practices in Supervision Act of 2025 or the HUMPS Act of 2025 This bill requires the revision of the rating system used by federal financial regulators to evaluate the safety and soundness of financial institutions. The Uniform Financial Institutions Rating System uses the characteristics of capital adequacy, asset quality, management, earnings, liquidity, and sensitivity to market risk (i.e., CAMELS ratings) to rate the health of financial institutions. The bill requires the Federal Financial Institutions Examination Council to (1) make recommendations for establishing clear and objective criteria for assessing …
-- 2026-12-29T15:37:20Z | summary_publication | administrative_summary_update | summary_publication | event b89338f38438
-
-### 119/hr/3484 — Business Owners Protection Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/3484
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 315.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-05-19): Business Owners Protection Act of 2025 This bill terminates certain Securities and Exchange Commission (SEC) authorities established under the Dodd-Frank Wall Street Reform and Consumer Protection Act. Specifically, any authority established under that act that provides the SEC with discretion as to whether to establish a requirement for private entities and for which the SEC has not issued a notice of proposed rulemaking or a guidance document before January 1, 2025, is terminated upon the date of enactment of this bill.
-- 2026-12-29T15:51:30Z | summary_publication | administrative_summary_update | summary_publication | event 740ed0610619
-
-### 119/hr/5344 — Kleptocracy Asset Recovery Rewards Program Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5344
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 322.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-09-15): Kleptocracy Asset Recovery Rewards Program Act This bill reestablishes a Department of the Treasury program that gave rewards to individuals for providing information about stolen assets located within the United States that are tied to foreign governmental corruption. This program ended on January 1, 2024. The reestablished program ends seven years after the date of enactment of this bill.
-- 2026-12-29T15:55:54Z | summary_publication | administrative_summary_update | summary_publication | event c79f3f325442
 
 
 ## Unresolved records
