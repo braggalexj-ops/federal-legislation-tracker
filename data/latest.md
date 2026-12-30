@@ -1,342 +1,66 @@
 # Legislative data feed
 
-Generated: 2026-12-29T23:29:29Z
-Collection completed: 2026-12-29T23:33:27Z
-Lookback start: 2026-12-22T23:29:29Z
+Generated: 2026-12-30T01:55:45Z
+Collection completed: 2026-12-30T01:59:37Z
+Lookback start: 2026-12-23T01:55:45Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1098
-- pending at start: 1485
-- bills attempted: 129
-- complete endpoint sets: 129
-- cached complete records: 969
-- identified with complete details: 1098
-- titles available: 129
-- official summaries available: 64
-- latest actions available: 129
-- new discovery events: 69
-- new introductions detected: 1
+- unique updated bills identified: 1095
+- pending at start: 1476
+- bills attempted: 322
+- complete endpoint sets: 322
+- cached complete records: 773
+- identified with complete details: 1095
+- titles available: 322
+- official summaries available: 252
+- latest actions available: 322
+- new discovery events: 3
+- new introductions detected: 0
 - pending records: 1476
-- api requests: 650
+- api requests: 1622
 
 ## Daily scope coverage
 - target records: 459
 - complete records: 459
 - pending records: 0
-- cached records: 330
+- cached records: 137
 - historical backfill pending: 1476
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 947/947 identified records with complete details; 947 listing actions; 978 pending.
+- Congress 119: 944/944 identified records with complete details; 944 listing actions; 978 pending.
 - Congress 118: 151/151 identified records with complete details; 151 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 947 records; complete=True
+- Congress 119: 944 records; complete=True
 - Congress 118: 151 records; complete=True
 
 ## Newly detected events
 
-### 119/hjres/72 — Relating to a national emergency by the President on February 1, 2025.
-Official record: https://www.congress.gov/bill/119th-congress/house-joint-resolution/72
-Policy area: Immigration
-Current action: Received in the Senate and Read twice and referred to the Committee on Finance.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-02-11): This joint resolution terminates the national emergency declared by President Donald J. Trump on February 1, 2025, in Executive Order 14193 . The order (1) expanded the previously declared national emergency regarding border security to include the U.S.-Canada border, and (2) imposed an additional 25% tariff on most imports from Canada (except for Canadian energy or energy resources, which have an additional 10% tariff).
-- 2026-12-29T17:20:42Z | summary_publication | administrative_summary_update | summary_publication | event c5e39a6f3ef5
-
-### 119/hr/11624 — To amend title 49, United States Code, to make improvements to operations at Ronald Reagan Washington National Airport.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11624
-Policy area: Unverified
-Current action: Referred to the House Committee on Transportation and Infrastructure.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Introduced in House | event 0f942fb2e1bb
-- 2026-12-28 | introduction | recent_date | introduction | event 587c54050fd2
-- 2026-12-28 | action | recent_date | Referred to the House Committee on Transportation and Infrastructure. | event ac56a62d1843
-
-### 119/hr/1555 — Bureau of Land Management Mineral Spacing Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/1555
-Policy area: Energy
-Current action: Placed on the Union Calendar, Calendar No. 832.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-02-25): Bureau of Land Management Mineral Spacing Act This bill exempts certain oil and gas exploration and production activities from permit and environmental review requirements. This exemption applies to activities conducted on nonfederal surface estates located on partially federally-held mineral rights. Specifically, the bill prohibits the Bureau of Land Management (BLM) from requiring an operator to obtain a federal drilling permit under the Mineral Leasing Act for oil and gas exploration and production activities conducted on a nonfederal surface estate if (1) less than 50% of the subsurface mineral estate to be accessed by the proposed action…
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 832. | event 42eff5e2de79
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event e60dd167a300
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-957. | event e9a8dcd54ece
-
-### 119/hr/181 — To amend the Endangered Species Act of 1973 to provide that artificially propagated animals shall be treated the same under that Act as naturally propagated animals, and for other purposes.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/181
-Policy area: Environmental Protection
-Current action: Placed on the Union Calendar, Calendar No. 830.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-01-03): This bill requires naturally propagated animals (i.e., wild animals) and artificially propagated animals to be treated the same under the Endangered Species Act of 1973 (ESA). Specifically, distinctions between naturally propagated animals and artificially propagated animals may not be made when the federal government makes determinations under the ESA, such as determinations to designate endangered species, threatened species, or critical habitats. In addition, the bill requires the U.S. Fish and Wildlife Service and the National Marine Fisheries Service to authorize the use of artificial propagation of animals of a species when mitigation i…
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 04b31ac72382
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 830. | event 8c836db7f0b4
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-955. | event d789ed6ecc8b
-
-### 119/hr/231 — Colorado River Basin System Conservation Extension Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/231
-Policy area: Water Resources Development
-Current action: Placed on the Union Calendar, Calendar No. 831.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-01-07): Colorado River Basin System Conservation Extension Act of 2025 This bill extends through FY2026 the Bureau of Reclamation's pilot projects to increase water levels in the Upper Colorado River Basin and Lake Mead due to drought conditions.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-956. | event 6949bea38d6d
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 9d278e14536e
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 831. | event b3ba83c9d238
-
-### 119/hr/2641 — To amend the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 to require all Federal contractors to participate in the E-verify program.
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/2641
-Policy area: Immigration
-Current action: Ordered to be Reported (Amended) by the Yeas and Nays: 17 - 8.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-04-03): This bill requires all contractors and subcontractors of an executive or legislative branch agency to participate in the E-Verify program. The E-Verify program allows employers and recruiters to verify an individual's immigration status and employment authorization. Currently, federal contractors (and certain subcontractors) are required to participate in the program, subject to exceptions, such as when a contract is for a short duration or is valued below a specific amount.
-- 2026-12-29T15:34:44Z | summary_publication | administrative_summary_update | summary_publication | event 169e243a08e4
-
-### 119/hr/3553 — BRUSH Fires Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/3553
-Policy area: Public Lands and Natural Resources
-Current action: Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-958, Part I.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-958, Part I. | event daf3651cd2d2
-
-### 119/hr/4255 — Enhancing Safety for Animals Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/4255
-Policy area: Animals
-Current action: Placed on the Union Calendar, Calendar No. 833.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 833. | event 855a174dd905
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-959. | event a69bc4d476e3
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event edcd4d8ce65c
-
-### 119/hr/4290 — Downwinder Commemoration Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/4290
-Policy area: Armed Forces and National Security
-Current action: Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-960, Part I.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-960, Part I. | event a4ba140f2a5a
-
-### 119/hr/4460 — SAFE Guidance Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/4460
+### 119/hr/3379 — HUMPS Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3379
 Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 208.
+Current action: Placed on the Union Calendar, Calendar No. 136.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-07-16): Stop Agency Fiat Enforcement of Guidance Act or the SAFE Guidance Act This bill requires federal financial regulators to include a statement on the first page of guidance documents that states that such documents do not have the force and effect of law and are nonbinding.
-- 2026-12-29T15:54:18Z | summary_publication | administrative_summary_update | summary_publication | event 3b743f01ba67
+CRS summary excerpt (action date 2025-05-14): Halting Uncertain Methods and Practices in Supervision Act of 2025 or the HUMPS Act of 2025 This bill requires the revision of the rating system used by federal financial regulators to evaluate the safety and soundness of financial institutions. The Uniform Financial Institutions Rating System uses the characteristics of capital adequacy, asset quality, management, earnings, liquidity, and sensitivity to market risk (i.e., CAMELS ratings) to rate the health of financial institutions. The bill requires the Federal Financial Institutions Examination Council to (1) make recommendations for establishing clear and objective criteria for assessing …
+- 2026-12-29T15:37:20Z | summary_publication | administrative_summary_update | summary_publication | event b89338f38438
 
-### 119/hr/4671 — Ensuring Casualty Assistance for our Firefighters Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/4671
-Policy area: Emergency Management
-Current action: Placed on the Union Calendar, Calendar No. 834.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 834. | event 3bd3c50fc498
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 85a692777f24
-- 2026-12-28 | action | recent_date | Reported by the Committee on Natural Resources. H. Rept. 119-961. | event b51982abf98e
-
-### 119/hr/5497 — Apostle Islands National Park and Preserve Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5497
-Policy area: Public Lands and Natural Resources
-Current action: Placed on the Union Calendar, Calendar No. 835.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 835. | event 3a8150907a8e
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event cf384aec74b5
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-962. | event ebddab36c965
-
-### 119/hr/5577 — NFIP Extension Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5577
+### 119/hr/3484 — Business Owners Protection Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3484
 Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 391.
+Current action: Placed on the Union Calendar, Calendar No. 315.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-09-26): NFIP Extension Act of 2026 This bill reauthorizes the National Flood Insurance Program through September 30, 2026. The bill shall take effect as if it had been enacted on September 30, 2025, the date the program is set to expire under current law.
-- 2026-12-29T15:56:54Z | summary_publication | administrative_summary_update | summary_publication | event 4f89fe8dfe5b
+CRS summary excerpt (action date 2025-05-19): Business Owners Protection Act of 2025 This bill terminates certain Securities and Exchange Commission (SEC) authorities established under the Dodd-Frank Wall Street Reform and Consumer Protection Act. Specifically, any authority established under that act that provides the SEC with discretion as to whether to establish a requirement for private entities and for which the SEC has not issued a notice of proposed rulemaking or a guidance document before January 1, 2025, is terminated upon the date of enactment of this bill.
+- 2026-12-29T15:51:30Z | summary_publication | administrative_summary_update | summary_publication | event 740ed0610619
 
-### 119/hr/5745 — Marine Fisheries Habitat Protection Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/5745
-Policy area: Public Lands and Natural Resources
-Current action: Placed on the Union Calendar, Calendar No. 836.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 99d788a2b67e
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 836. | event e6b6120ff934
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-963. | event fa10ec115573
-
-### 119/hr/6251 — Polar Bear Conservation and Fairness Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6251
-Policy area: Animals
-Current action: Placed on the Union Calendar, Calendar No. 837.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-964. | event 1ef1cf9ac5e7
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 837. | event 3645e75e2416
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 5d8a3fc52eb0
-
-### 119/hr/6550 — American FIRST Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6550
+### 119/hr/5344 — Kleptocracy Asset Recovery Rewards Program Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5344
 Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 454.
+Current action: Placed on the Union Calendar, Calendar No. 322.
 Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): American Financial Institution Regulatory Sovereignty and Transparency Act of 2025 or the American FIRST Act of 2025 This bill requires the Federal Reserve Board, the Office of the Comptroller of the Currency, and the Federal Deposit Insurance Corporation to annually report on interactions with global financial regulatory or supervisory forums (e.g., the Basel Committee on Banking Supervision). The reports must include information about the forum, the staff members responsible for oversight, the issues under discussion, any positions taken by U.S. representatives at the forum, and any final policies, standards, or recommendations adopted by t…
-- 2026-12-29T17:12:14Z | summary_publication | administrative_summary_update | summary_publication | event 68cb7322f623
-
-### 119/hr/6551 — New BANK Act of 2025
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6551
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 455.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): New Bank Application Numbers Knowledge Act of 2025 or the New BANK Act of 2025 This bill requires annual reporting on new banks, credit unions, and other similar financial institutions. Specifically, various federal regulatory authorities must publish reports on the number of applications received for new institutions, the number of applications approved or denied, the mean and median length of time for approval, and common reasons for unsuccessful application outcomes.
-- 2026-12-29T16:27:53Z | summary_publication | administrative_summary_update | summary_publication | event e214d1afe162
-
-### 119/hr/6552 — Bank-Fintech Partnership Enhancement Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6552
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 456.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): Bank-Fintech Partnership Enhancement Act This bill requires the Board of Governors of the Federal Reserve System, the Office of the Comptroller of the Currency, and the Federal Deposit Insurance Corporation to study and report on (1) how partnerships between banks and financial technology companies may support the formation of new banks and improve community bank health, and (2) any changes to federal law and regulation that may help promote such partnerships.
-- 2026-12-29T16:25:50Z | summary_publication | administrative_summary_update | summary_publication | event cae5b2633c7a
-
-### 119/hr/6554 — Community Bank Representation Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6554
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 458.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): Community Bank Representation Act This bill revises the role of the member of the Federal Reserve Board with community bank experience. Currently, this member is appointed by the President and must have demonstrated primary experience working in or supervising community banks with less than $10 billion in total assets. Under the bill, as under current law, the President must appoint a member with community bank experience. However, the bill removes the asset limit, thus allowing an individual with experience at a larger community bank to meet the experience requirement. Furthermore, the Chairman of the board must select one board member with …
-- 2026-12-29T16:14:21Z | summary_publication | administrative_summary_update | summary_publication | event f64c77e782a9
-
-### 119/hr/6555 — Enhancing Bank Resolution Participation Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6555
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 459.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): Enhancing Bank Resolution Participation Act This bill requires the Office of the Comptroller of the Currency and the Federal Deposit Insurance Corporation to study and report on the use of shelf charter approvals and modified bidder qualification processes. These processes are used in the acquisition of failed banks by nonbank entities. Specifically, the report must detail whether these processes were used in connection with the receivership of any insured depository institutions in 2023. The report must also identify any barriers to the use and effectiveness of these processes in the resolution of failed banks.
-- 2026-12-29T15:59:13Z | summary_publication | administrative_summary_update | summary_publication | event f6954142e8ab
-
-### 119/hr/6570 — Merger Agreement Approvals Clarity and Predictability Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/6570
-Policy area: Finance and Financial Sector
-Current action: Placed on the Union Calendar, Calendar No. 460.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-12-10): Merger Agreement Approvals Clarity and Predictability Act This bill requires the Government Accountability Office to study and report on the use of commitments and conditions by federal financial regulatory agencies in the context of insured depository institution merger applications. The report must evaluate relevant quantifiable metrics and review whether the use of such commitments and conditions align with statutory requirements.
-- 2026-12-29T16:40:31Z | summary_publication | administrative_summary_update | summary_publication | event 61d2a94458f4
-
-### 119/hr/7269 — Helping Our People Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/7269
-Policy area: Native Americans
-Current action: Placed on the Union Calendar, Calendar No. 838.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-965. | event 04b71d9a0188
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event baab836e55a5
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 838. | event ebd91fd52864
-
-### 119/hr/7466 — SAFE CATTLE Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/7466
-Policy area: Agriculture and Food
-Current action: Placed on the Union Calendar, Calendar No. 839.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 839. | event 027b2dae105d
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 371fcd1c201d
-- 2026-12-28 | action | recent_date | Committee on Agriculture discharged. | event ec55f9d942e2
-- 2026-12-28 | action | recent_date | Reported by the Committee on Natural Resources. H. Rept. 119-966, Part I. | event edbee33b204b
-
-### 119/hr/8871 — DME Scammer Prevention Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/8871
-Policy area: Health
-Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-953, Part I.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-05-19): DME Scammer Prevention Act of 2026 This bill establishes requirements relating to potentially fraudulent billing for certain durable medical equipment under Medicare. Specifically, the bill establishes requirements relating to billing for items that are on the Master List of Durable Medical Equipment, Prosthetics, Orthotics and Supplies. (The master list includes items that the Centers for Medicare & Medicaid Services has identified as posing certain fiscal vulnerabilities and therefore require additional conditions for payments to be made, such as prior authorization.) The bill requires claims for such items to be filed electronically and wi…
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-953, Part I. | event f9feeefe80d0
-
-### 119/hr/8954 — Tribal Regulatory Reform Implementation Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/8954
-Policy area: Native Americans
-Current action: Placed on the Union Calendar, Calendar No. 840.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported by the Committee on Natural Resources. H. Rept. 119-967. | event 25fdccfff20b
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 2bd4094660dc
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 840. | event 8a8debd9aae5
-
-### 119/hr/9468 — STAR Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9468
-Policy area: Health
-Current action: Placed on the Union Calendar, Calendar No. 844.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-06-25): Securing Access to Care for Seniors in Critical Condition Act of 2025 This bill exempts additional types of hospital stays from the Medicare site-neutral payment rate for long-term care hospitals (LTCHs) and extends certain adjustments to the payment rate. (The site-neutral rate is the lower of Medicare’s acute care hospital payment rate under the inpatient prospective payment system or 100% of the cost of the stay. LTCH stays that do not qualify for the specialized LTCH payment rate under Medicare are instead paid at the lower, site-neutral rate.) Specifically, the bill exempts discharges from LTCHs from the site-neutral payment rate if the …
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 20359d0d1580
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-971. | event 6429e57fda0e
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 844. | event 6afbbc173f7c
-
-### 119/hr/9504 — Tax Exempt Hospital Transparency Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9504
-Policy area: Taxation
-Current action: Placed on the Union Calendar, Calendar No. 829.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-06-29): Tax Exempt Hospital Transparency Act This bill requires tax-exempt hospital organizations to report additional information to the Internal Revenue Service. The bill defines a tax-exempt hospital organization as an organization that is licensed or recognized as a hospital and is required to conduct a community health needs assessment and adopt a strategy to meet the needs identified in the assessment, have a written financial assistance policy, limit charges for emergency and medically necessary care provided to individuals eligible for financial assistance and prohibit the use of gross charges, meet certain billing and collection requirements…
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-954. | event 54b06d8d5e7e
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event a6f828b3cfd6
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 829. | event e9e8cdb0000e
-
-### 119/hr/9590 — SAFE for Manatees Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9590
-Policy area: Environmental Protection
-Current action: Placed on the Union Calendar, Calendar No. 841.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 05395a7050d3
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-968. | event 34e5c68c1351
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 841. | event 5b6de4a56a1e
-
-### 119/hr/9621 — Northwest Endangered Salmon Predation Prevention Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9621
-Policy area: Environmental Protection
-Current action: Placed on the Union Calendar, Calendar No. 842.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 842. | event 00a7474d41b0
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-969. | event a1f66b7d514c
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event a363792614a4
-
-### 119/hr/9779 — Hands Off Our Boca Chica Beach Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9779
-Policy area: Public Lands and Natural Resources
-Current action: Placed on the Union Calendar, Calendar No. 843.
-Previous observed action: Unverified
-Official summary not available; consult text versions in JSON.
-- 2026-12-28 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-970. | event 765755cb2947
-- 2026-12-28T05:00:00Z | text_version | recent_date | Reported in House | event 85d9cc66e77d
-- 2026-12-28 | action | recent_date | Placed on the Union Calendar, Calendar No. 843. | event fa17e0b0b649
-
-### 119/hr/9834 — No Racketeers on our Shores Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/9834
-Policy area: Immigration
-Current action: Ordered to be Reported (Amended) by the Yeas and Nays: 15 - 8.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-07-22): No Racketeers on our Shores Act This bill makes certain non-U.S. nationals ( aliens under federal law) who were involved in certain foreign government investigations or enforcement actions against a U.S. person (1) inadmissible for entry into the United States, and (2) deportable. Specifically, the bill applies to an individual who, while serving as a foreign government official, initiates, carries out or engages in investigations, enforcement actions, or other legal, regulatory, or administrative burdens against a U.S. person that were more severe, more frequent, or less procedurally favorable than those taken against a similarly situated no…
-- 2026-12-29T17:14:26Z | summary_publication | administrative_summary_update | summary_publication | event cc3b94a5a41d
-
-### 119/s/282 — Katahdin Woods and Waters National Monument Access Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/282
-Policy area: Public Lands and Natural Resources
-Current action: Presented to President.
-Previous observed action: Senate agreed to the House amendment to S. 282, under the order of 12/19/26, by Unanimous Consent.
-CRS summary excerpt (action date 2025-06-18): Katahdin Woods and Waters National Monument Access Act This bill permits the Department of the Interior to acquire specified land to expand the boundaries of the Katahdin Woods and Waters National Monument in Maine. Interior may not use eminent domain to acquire such land. Interior must allow hunting, fishing, and any other outdoor recreation activity on the newly acquired land provided the activity was in existence before the acquisition. Interior must also generally allow the gathering of fiddlehead ferns (Matteuccia struthiopteris) on the land for noncommercial use and consumption, but may impose limits if such gathering could adversely af…
-- 2026-12-22 | action | historical_catchup | Senate agreed to the House amendment to S. 282, under the order of 12/20/26, by Unanimous Consent. | event 55e8c9efe940
-- 2026-12-22 | action | historical_catchup | Resolving differences -- Senate actions: Senate agreed to the House amendment to S. 282, under the order of 12/20/26, by Unanimous Consent. | event cd19aa722330
-
-### 119/s/3923 — Weather Research and Forecasting Innovation Reauthorization Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/3923
-Policy area: Public Lands and Natural Resources
-Current action: Presented to President.
-Previous observed action: Motion to reconsider laid on the table Agreed to without objection.
-CRS summary excerpt (action date 2026-11-11): Weather Research and Forecasting Innovation Reauthorization Act of 2026 This bill reauthorizes, revises, and establishes several programs related to weather forecasting, monitoring, and research. The bill reauthorizes through FY2031 programs that are administered by the National Oceanic and Atmospheric Administration (NOAA), including the U.S. Weather Research Program and the Integrated Ocean Observing System. It also provides statutory authority for NOAA's Verification of the Origins of Rotation in Tornadoes Experiment (known as VORTEX-USA). The bill also requires NOAA to establish programs that support weather forecasting technology, includ…
-- 2026-12-28 | action | recent_date | Presented to President. | event 137184f2a218
+CRS summary excerpt (action date 2025-09-15): Kleptocracy Asset Recovery Rewards Program Act This bill reestablishes a Department of the Treasury program that gave rewards to individuals for providing information about stolen assets located within the United States that are tied to foreign governmental corruption. This program ended on January 1, 2024. The reestablished program ends seven years after the date of enactment of this bill.
+- 2026-12-29T15:55:54Z | summary_publication | administrative_summary_update | summary_publication | event c79f3f325442
 
 
 ## Unresolved records
