@@ -1,42 +1,86 @@
 # Legislative data feed
 
-Generated: 2026-12-31T03:47:27Z
-Collection completed: 2026-12-31T03:48:04Z
-Lookback start: 2026-12-24T03:47:27Z
+Generated: 2026-12-31T23:29:09Z
+Collection completed: 2026-12-31T23:31:53Z
+Lookback start: 2026-12-24T23:29:09Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 948
+- unique updated bills identified: 1030
 - pending at start: 1442
-- bills attempted: 12
-- complete endpoint sets: 12
-- cached complete records: 936
-- identified with complete details: 948
-- titles available: 12
-- official summaries available: 1
-- latest actions available: 12
-- new discovery events: 0
+- bills attempted: 129
+- complete endpoint sets: 129
+- cached complete records: 901
+- identified with complete details: 1030
+- titles available: 129
+- official summaries available: 29
+- latest actions available: 129
+- new discovery events: 9
 - new introductions detected: 0
-- pending records: 1442
-- api requests: 65
+- pending records: 1440
+- api requests: 651
 
 ## Daily scope coverage
-- target records: 475
-- complete records: 475
+- target records: 579
+- complete records: 579
 - pending records: 0
-- cached records: 463
-- historical backfill pending: 1442
+- cached records: 450
+- historical backfill pending: 1440
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 931/931 identified records with complete details; 931 listing actions; 944 pending.
-- Congress 118: 17/17 identified records with complete details; 17 listing actions; 498 pending.
+- Congress 119: 1014/1014 identified records with complete details; 1014 listing actions; 942 pending.
+- Congress 118: 16/16 identified records with complete details; 16 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 931 records; complete=True
-- Congress 118: 17 records; complete=True
+- Congress 119: 1014 records; complete=True
+- Congress 118: 16 records; complete=True
 
 ## Newly detected events
+
+### 119/hr/3838 — Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3838
+Policy area: Armed Forces and National Security
+Current action: Received in the Senate.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-08-19): Streamlining Procurement for Effective Execution and Delivery and National Defense Authorization Act for Fiscal Year 2026 This bill sets forth policies and authorities for FY2026 for Department of Defense (DOD) programs and activities, military construction, and the national security programs of the Department of Energy and the Maritime Administration. It also authorizes appropriations for the Defense Nuclear Facilities Safety Board and the Naval Petroleum Reserves, and modifies the defense acquisition system to expedite delivery of capabilities to the Armed Forces. Among other elements, the bill authorizes the acquisition or modification of …
+- Unknown date | amendment_record | undated_baseline | SAMDT 3979 —  | event ec4dac613dce
+
+### 119/hr/5682 — To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5682
+Policy area: Native Americans
+Current action: Vetoed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-04-02): This bill takes approximately 860 acres of land in Riverside County, California, into trust for the benefit of the Pechanga Band of Indians. The land is currently administered by the Bureau of Land Management. The land taken into trust shall be (1) part of the tribe's reservation; (2) maintained as an open space; and (3) used only for purposes consistent with the maintenance of the land as open space and for the protection, preservation, and maintenance of the archaeological, cultural, and wildlife resources on the land. Further, the bill prohibits gaming on the land.
+- 2026-12-30 | action | recent_date | Vetoed by President. | event df69ceed9d8c
+
+### 119/s/1318 — Fallen Servicemembers Religious Heritage Restoration Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/1318
+Policy area: Armed Forces and National Security
+Current action: Motion to proceed to consideration of the House message to accompany S. 1318 rejected in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 164.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-29): Foreign Intelligence Accountability Act and the Anti-CBDC Surveillance State Act This bill reauthorizes Title VII of the Foreign Intelligence Surveillance Act (FISA) until April 30, 2029, and expands protections related to surveillance under Section 702 of FISA. It also prohibits a Federal Reserve bank from offering financial products or services directly to an individual, maintaining an account on behalf of an individual, or issuing a central bank digital currency (CBDC). Section 702 of FISA concerns acquiring communications of non-U.S. persons believed to be outside the United States to obtain foreign intelligence information. Information a…
+- Unknown date | amendment_record | undated_baseline | SAMDT 5815 —  | event 11590afe51ea
+- Unknown date | amendment_record | undated_baseline | SAMDT 5817 —  | event 27bad76eb839
+- Unknown date | amendment_record | undated_baseline | SAMDT 5814 —  | event 414de139e68b
+- Unknown date | amendment_record | undated_baseline | SAMDT 5818 —  | event 5740f23b11e3
+- Unknown date | amendment_record | undated_baseline | SAMDT 5816 —  | event b222df7d6664
+
+### 119/s/296 — Finish the Arkansas Valley Conduit Act
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/296
+Policy area: Water Resources Development
+Current action: Vetoed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2025-01-29): Finish the Arkansas Valley Conduit Act This bill reduces payments that communities within the Arkansas River Valley must pay to the Bureau of Reclamation for the construction of the Arkansas Valley Conduit, a pipeline in Colorado for delivering water from the Pueblo Reservoir to such communities. Specifically, it removes interest payments and extends the repayment period to 100 years.
+- 2026-12-30 | action | recent_date | Vetoed by President. | event eb7a14cc0362
+
+### 119/s/5848 — A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5848
+Policy area: Environmental Protection
+Current action: Vetoed by President.
+Previous observed action: Presented to President.
+CRS summary excerpt (action date 2026-12-04): This bill makes a variety of changes to permitting requirements under the Bipartisan American Affordability and Jobs Act of 2026 , including by exempting certain services from provisions designed to make large computational load sites (e.g., data centers) pay more for electricity infrastructure. The bill exempts facilities or equipment that are primarily used to provide certain internet access, cable access, or telecommunications services from ratepayer protections that require large computational load sites (rather than consumers) to pay for grid infrastructure. The bill also (1) allows the Federal Energy Regulatory Commission (FERC) to cond…
+- 2026-12-30 | action | recent_date | Vetoed by President. | event f7c18b7f10d2
 
 
 ## Unresolved records
@@ -1033,7 +1077,6 @@ Listing complete for requested queries: True
 - 119/hr/436: historical_backfill — awaiting enrichment
 - 119/hr/4364: historical_backfill — awaiting enrichment
 - 119/hr/4378: historical_backfill — awaiting enrichment
-- 119/hr/4398: historical_backfill — awaiting enrichment
 - 119/hr/4412: historical_backfill — awaiting enrichment
 - 119/hr/4413: historical_backfill — awaiting enrichment
 - 119/hr/4416: historical_backfill — awaiting enrichment
@@ -1266,7 +1309,6 @@ Listing complete for requested queries: True
 - 119/s/2735: historical_backfill — awaiting enrichment
 - 119/s/2767: historical_backfill — awaiting enrichment
 - 119/s/2808: historical_backfill — awaiting enrichment
-- 119/s/290: historical_backfill — awaiting enrichment
 - 119/s/292: historical_backfill — awaiting enrichment
 - 119/s/2980: historical_backfill — awaiting enrichment
 - 119/s/3138: historical_backfill — awaiting enrichment
