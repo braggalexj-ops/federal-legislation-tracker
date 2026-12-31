@@ -1,58 +1,42 @@
 # Legislative data feed
 
-Generated: 2026-12-31T01:54:31Z
-Collection completed: 2026-12-31T01:58:46Z
-Lookback start: 2026-12-24T01:54:31Z
+Generated: 2026-12-31T03:47:27Z
+Collection completed: 2026-12-31T03:48:04Z
+Lookback start: 2026-12-24T03:47:27Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 936
-- pending at start: 1443
-- bills attempted: 359
-- complete endpoint sets: 359
-- cached complete records: 577
-- identified with complete details: 936
-- titles available: 359
-- official summaries available: 265
-- latest actions available: 359
-- new discovery events: 2
+- unique updated bills identified: 948
+- pending at start: 1442
+- bills attempted: 12
+- complete endpoint sets: 12
+- cached complete records: 936
+- identified with complete details: 948
+- titles available: 12
+- official summaries available: 1
+- latest actions available: 12
+- new discovery events: 0
 - new introductions detected: 0
 - pending records: 1442
-- api requests: 1807
+- api requests: 65
 
 ## Daily scope coverage
-- target records: 668
-- complete records: 668
+- target records: 475
+- complete records: 475
 - pending records: 0
-- cached records: 309
+- cached records: 463
 - historical backfill pending: 1442
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 919/919 identified records with complete details; 919 listing actions; 944 pending.
+- Congress 119: 931/931 identified records with complete details; 931 listing actions; 944 pending.
 - Congress 118: 17/17 identified records with complete details; 17 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 919 records; complete=True
+- Congress 119: 931 records; complete=True
 - Congress 118: 17 records; complete=True
 
 ## Newly detected events
-
-### 119/s/2489 — Modular Housing Production Act
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/2489
-Policy area: Finance and Financial Sector
-Current action: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2025-07-28): Modular Housing Production Act This bill directs the Department of Housing and Urban Development (HUD) to report on the Federal Housing Administration’s construction financing programs to identify barriers to the use of modular home building methods. HUD must then initiate a rulemaking to examine alternative finance schedules for construction loans provided to modular and manufactured home developers. HUD may also award a grant for the study of a standardized uniform commercial code for modular homes.
-- 2026-12-30T23:30:54Z | summary_publication | administrative_summary_update | summary_publication | event 0a19ff87d1a5
-
-### 119/s/5308 — Afghanistan TPS Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/senate-bill/5308
-Policy area: Immigration
-Current action: Read twice and referred to the Committee on the Judiciary.
-Previous observed action: Unverified
-CRS summary excerpt (action date 2026-08-06): Afghanistan TPS Act of 2026 This bill grants Temporary Protected Status (TPS) to eligible nationals of Afghanistan. TPS makes protected individuals eligible for work authorization, prevents their detention on the basis of their immigration status, and precludes their removal from the United States. To be eligible for TPS, an Afghan national must remain continuously present in the United States after the date of enactment of this bill; be admissible as an immigrant; and register for TPS using established procedures, such as by submitting biometric and biographic data and completing criminal and national security background checks. In order to …
-- 2026-12-30T23:32:01Z | summary_publication | administrative_summary_update | summary_publication | event ce928caf13d1
 
 
 ## Unresolved records
