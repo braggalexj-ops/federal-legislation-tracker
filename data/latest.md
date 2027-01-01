@@ -1,42 +1,106 @@
 # Legislative data feed
 
-Generated: 2027-01-01T01:59:08Z
-Collection completed: 2027-01-01T02:05:28Z
-Lookback start: 2026-12-25T01:59:08Z
+Generated: 2027-01-01T03:50:30Z
+Collection completed: 2027-01-01T03:51:23Z
+Lookback start: 2026-12-25T03:50:30Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1030
+- unique updated bills identified: 907
 - pending at start: 1440
-- bills attempted: 331
-- complete endpoint sets: 331
-- cached complete records: 699
-- identified with complete details: 1030
-- titles available: 331
-- official summaries available: 257
-- latest actions available: 331
-- new discovery events: 0
+- bills attempted: 10
+- complete endpoint sets: 10
+- cached complete records: 897
+- identified with complete details: 907
+- titles available: 10
+- official summaries available: 0
+- latest actions available: 10
+- new discovery events: 8
 - new introductions detected: 0
 - pending records: 1440
-- api requests: 1668
+- api requests: 55
 
 ## Daily scope coverage
-- target records: 579
-- complete records: 579
+- target records: 326
+- complete records: 326
 - pending records: 0
-- cached records: 248
+- cached records: 316
 - historical backfill pending: 1440
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1014/1014 identified records with complete details; 1014 listing actions; 942 pending.
+- Congress 119: 891/891 identified records with complete details; 891 listing actions; 942 pending.
 - Congress 118: 16/16 identified records with complete details; 16 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 1014 records; complete=True
+- Congress 119: 891 records; complete=True
 - Congress 118: 16 records; complete=True
 
 ## Newly detected events
+
+### 119/hr/11612 — TRUST for Women Veterans Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11612
+Policy area: Unverified
+Current action: Referred to the House Committee on Veterans' Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4223861c9b89
+
+### 119/hr/11613 — Assault Weapons Excise Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11613
+Policy area: Unverified
+Current action: Referred to the House Committee on Ways and Means.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event d697d5c325e1
+
+### 119/hr/11614 — National Public Health Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11614
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4af608a19772
+
+### 119/hr/11615 — Mental Health Matters Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11615
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 03431c3c1958
+
+### 119/hr/11620 — FLOAT Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11620
+Policy area: Unverified
+Current action: Referred to the House Committee on Ways and Means.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event ec15054abf3e
+
+### 119/hr/11621 — No Shortcuts for ICE Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11621
+Policy area: Unverified
+Current action: Referred to the House Committee on Natural Resources.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event dae5e1fa3903
+
+### 119/hr/11623 — Keep Veterans Powered Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11623
+Policy area: Unverified
+Current action: Referred to the House Committee on Veterans' Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4aa56e82427b
+
+### 119/hr/11624 — DCA Air Safety Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11624
+Policy area: Unverified
+Current action: Referred to the House Committee on Transportation and Infrastructure.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-28T05:00:00Z | text_version | historical_catchup | Introduced in House | event 33b212731f60
 
 
 ## Unresolved records
