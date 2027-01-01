@@ -1,106 +1,807 @@
 # Legislative data feed
 
-Generated: 2027-01-01T03:50:30Z
-Collection completed: 2027-01-01T03:51:23Z
-Lookback start: 2026-12-25T03:50:30Z
+Generated: 2027-01-01T23:28:44Z
+Collection completed: 2027-01-01T23:29:10Z
+Lookback start: 2026-12-25T23:28:44Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 907
+- unique updated bills identified: 1105
 - pending at start: 1440
-- bills attempted: 10
-- complete endpoint sets: 10
-- cached complete records: 897
-- identified with complete details: 907
-- titles available: 10
-- official summaries available: 0
-- latest actions available: 10
-- new discovery events: 8
-- new introductions detected: 0
-- pending records: 1440
-- api requests: 55
+- bills attempted: 106
+- complete endpoint sets: 106
+- cached complete records: 999
+- identified with complete details: 1105
+- titles available: 106
+- official summaries available: 31
+- latest actions available: 106
+- new discovery events: 233
+- new introductions detected: 29
+- pending records: 1427
+- api requests: 536
 
 ## Daily scope coverage
-- target records: 326
-- complete records: 326
+- target records: 538
+- complete records: 538
 - pending records: 0
-- cached records: 316
-- historical backfill pending: 1440
+- cached records: 432
+- historical backfill pending: 1427
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 891/891 identified records with complete details; 891 listing actions; 942 pending.
+- Congress 119: 1089/1089 identified records with complete details; 1089 listing actions; 929 pending.
 - Congress 118: 16/16 identified records with complete details; 16 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 891 records; complete=True
+- Congress 119: 1089 records; complete=True
 - Congress 118: 16 records; complete=True
 
 ## Newly detected events
 
-### 119/hr/11612 — TRUST for Women Veterans Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11612
-Policy area: Unverified
-Current action: Referred to the House Committee on Veterans' Affairs.
+### 119/hr/10184 — Consumer Financial Protection Accountability and Reform Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10184
+Policy area: Finance and Financial Sector
+Current action: Placed on the Union Calendar, Calendar No. 866.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4223861c9b89
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Financial Services. H. Rept. 119-993, Part I. | event 3f4799266f88
+- 2026-12-31 | action | recent_date | Committee on Small Business discharged. | event 54ba64b5e815
+- 2026-12-31 | action | recent_date | Committee on Oversight and Gov Reform discharged. | event 5eaf2445b31f
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 866. | event e4f39f7160e0
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event f816aaf781c7
 
-### 119/hr/11613 — Assault Weapons Excise Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11613
-Policy area: Unverified
-Current action: Referred to the House Committee on Ways and Means.
+### 119/hr/10346 — Stop China’s Exploitation of Congolese Children and Adult Forced Labor through Cobalt Mining Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10346
+Policy area: Foreign Trade and International Finance
+Current action: Placed on the Union Calendar, Calendar No. 890.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-10): Stop China’s Exploitation of Congolese Children and Adult Forced Labor through Cobalt Mining Act This bill requires the Forced Labor Enforcement Task Force to complete and submit to Congress the results of an investigation into the alleged use of forced labor in the cobalt mining industry of the Democratic Republic of the Congo (DRC). Specifically, the task force must (1) submit to Congress strategies for preventing the importation of cobalt mined using forced labor, and (2) provide semiannual briefings to Congress. This requirement ceases to have effect on the earlier of (1) eight years after the date of enactment, or (2) the date on which t…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1021. | event 531051a51eb2
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 890. | event 59cb5222eefd
+
+### 119/hr/10356 — Empowering Moms Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10356
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 870.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-09-14): Empowering Moms Act This bill provides statutory authority for moms.gov , a Department of Health and Human Services (HHS) website providing pregnant and postpartum women and women parenting young children with information on health- and family-related services, opportunities for assistance, and other support. HHS must update the website with location-specific search functions and provide grants to states for coordinating the identification of relevant resources. The bill prohibits the website from including resources offered by certain nonprofits that provide abortions.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-997, Part I. | event 5a13e948a66f
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 8fbc67febf9c
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 870. | event c87ce9e3326e
+
+### 119/hr/10357 — Digital Asset Tax Certainty Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/10357
+Policy area: Taxation
+Current action: Placed on the Union Calendar, Calendar No. 887.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event d697d5c325e1
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 887. | event b134f0205884
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1018. | event fc03b1aa9314
 
-### 119/hr/11614 — National Public Health Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11614
+### 119/hr/11625 — To direct the Secretary of Agriculture to establish at least 1 research innovation hub for the purpose of carrying out research, extension, or education activities for certain areas of focus, and for other purposes,.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11625
 Policy area: Unverified
-Current action: Referred to the House Committee on Energy and Commerce.
+Current action: Referred to the House Committee on Agriculture.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4af608a19772
+- 2026-12-31 | introduction | recent_date | introduction | event 77cbe0cc1fd0
+- 2026-12-31 | action | recent_date | Introduced in House | event 97ab1b49c008
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Agriculture. | event b14c6626820f
 
-### 119/hr/11615 — Mental Health Matters Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11615
+### 119/hr/11626 — To require the Secretary of Agriculture to enter into a memoranda of understanding with CFIUS with respect to reports under AFIDA and to update the AFIDA handbook.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11626
+Policy area: Unverified
+Current action: Referred to the House Committee on Agriculture.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Agriculture. | event 1b02d1a15245
+- 2026-12-31 | action | recent_date | Introduced in House | event d38e8cfc1ca0
+- 2026-12-31 | introduction | recent_date | introduction | event fb7686d78919
+
+### 119/hr/11627 — To prohibit use of remote biometric surveillance technology on any data acquired by body-worn or mobile cameras of law enforcement officers, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11627
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 40766ed11501
+- 2026-12-31 | action | recent_date | Introduced in House | event 4999b361bf6a
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 85248c7a5f5c
+
+### 119/hr/11628 — To amend title 36, United States Code, to clarify the limitations on transfer or sale of buildings owned by the United States Government for use by the American National Red Cross, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11628
+Policy area: Unverified
+Current action: Referred to the House Committee on Foreign Affairs.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 40c55853a722
+- 2026-12-31 | introduction | recent_date | introduction | event b705f5e5c0c8
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Foreign Affairs. | event d6c19e32254e
+
+### 119/hr/11629 — To amend title XXVII of the Public Health Service Act and titles XVIII and XIX of the Social Security Act to require coverage of certain colorectal cancer screening tests, pelvic ultrasounds, and gynecological reproductive health assessments under private health insurance, the Medicare program, and the Medicaid program.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11629
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 019535639561
+- 2026-12-31 | introduction | recent_date | introduction | event b108345e05d4
+- 2026-12-31 | action | recent_date | Referred to the Committee on Energy and Commerce, and in addition to the Committee on Ways and Means, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event cf53781e9549
+
+### 119/hr/11630 — To improve access to federally assisted housing for individuals affected by arrest, detention, or incarceration, revise the exclusion period for drug-related evictions, establish housing stabilization grants, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11630
+Policy area: Unverified
+Current action: Referred to the House Committee on Financial Services.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 32a6c3c72227
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Financial Services. | event 35b6ec40ab52
+- 2026-12-31 | introduction | recent_date | introduction | event c7eb2ddffeb1
+
+### 119/hr/11631 — To establish fair-chance employment protections, provide employment support grants and a reentry transition benefit for individuals returning from detention or incarceration, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11631
 Policy area: Unverified
 Current action: Referred to the House Committee on Education and Workforce.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 03431c3c1958
+- 2026-12-31 | introduction | recent_date | introduction | event 6dd92ed4ea4d
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Education and Workforce. | event a731cf3fd0e2
+- 2026-12-31 | action | recent_date | Introduced in House | event b4e24ee7d90c
 
-### 119/hr/11620 — FLOAT Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11620
+### 119/hr/11632 — To promote equitable access to correctional education and postsecondary education for individuals affected by arrest, detention, or incarceration, establish education access grants, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11632
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 31102c05677b
+- 2026-12-31 | introduction | recent_date | introduction | event 49e76417e694
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Education and Workforce. | event b84b021f3794
+
+### 119/hr/11633 — To improve continuity of Medicaid coverage and access to medically necessary services before and after release from incarceration, support reentry health transitions, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11633
+Policy area: Unverified
+Current action: Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 0cb23bc29ac3
+- 2026-12-31 | introduction | recent_date | introduction | event 6bc64cae68cc
+- 2026-12-31 | action | recent_date | Referred to the Committee on Energy and Commerce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event cc0126137cbb
+
+### 119/hr/11634 — To protect the rights of parents affected by detention or incarceration under federally supported child welfare programs, support safe family reunification and legal representation, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11634
+Policy area: Unverified
+Current action: Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the Committee on Ways and Means, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event 6ede576a63f7
+- 2026-12-31 | introduction | recent_date | introduction | event 915c5ef4822c
+- 2026-12-31 | action | recent_date | Introduced in House | event f334a694c6a1
+
+### 119/hr/11635 — To establish grant programs for coordinated treatment of co-occurring mental health and substance use disorders for individuals affected by arrest, detention, or incarceration, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11635
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 2da5b24a0a75
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 50d890ce263a
+- 2026-12-31 | action | recent_date | Introduced in House | event d96839833153
+
+### 119/hr/11636 — To establish grants to improve safe release procedures, access to identification, and transportation for individuals affected by arrest, detention, or incarceration, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11636
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 714093c07700
+- 2026-12-31 | introduction | recent_date | introduction | event a85650148a81
+- 2026-12-31 | action | recent_date | Introduced in House | event c9937618f597
+
+### 119/hr/11637 — To establish grants for child care assistance and related services for individuals affected by arrest, detention, or incarceration, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11637
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Education and Workforce. | event 2918ccfb74e6
+- 2026-12-31 | action | recent_date | Introduced in House | event 56d810c1a63b
+- 2026-12-31 | introduction | recent_date | introduction | event af64ca9f3840
+
+### 119/hr/11638 — To establish grants for peer-led community reentry networks, establish a National Advisory Committee on Reentry, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11638
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 44c7ec42a66f
+- 2026-12-31 | action | recent_date | Introduced in House | event 7a13a6e5d5c5
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event f85825eb0cb4
+
+### 119/hr/11639 — To improve access to technology, artificial intelligence literacy, and workforce training for individuals affected by arrest, detention, or incarceration, ensure nondigital access to reentry assistance, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11639
+Policy area: Unverified
+Current action: Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event 12b2d986bff6
+- 2026-12-31 | action | recent_date | Introduced in House | event 230a716b5890
+- 2026-12-31 | introduction | recent_date | introduction | event cd7c382e9cdc
+
+### 119/hr/11640 — To establish procedures for sealing eligible Federal criminal records, limit the collateral use of sealed or expunged records, repeal certain restrictions on nutrition and cash assistance, establish legal assistance grants, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11640
+Policy area: Unverified
+Current action: Referred to the Committee on the Judiciary, and in addition to the Committees on Ways and Means, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 3494632c97fc
+- 2026-12-31 | introduction | recent_date | introduction | event c6a08f45ef47
+- 2026-12-31 | action | recent_date | Referred to the Committee on the Judiciary, and in addition to the Committees on Ways and Means, and Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event ca3256173956
+
+### 119/hr/11641 — To require consideration of caregiving responsibilities in Federal pretrial release decisions, establish grants to improve equitable pretrial practices and caregiver diversion, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11641
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Introduced in House | event 01c78055d32d
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 3f21a630264f
+- 2026-12-31 | introduction | recent_date | introduction | event c8c65c65479f
+
+### 119/hr/11642 — To promote fair consideration of qualified individuals with criminal histories in occupational licensing and employment across occupations, while preserving public safety and applicable legal qualifications, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11642
+Policy area: Unverified
+Current action: Referred to the House Committee on Education and Workforce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 89a18c9e4b03
+- 2026-12-31 | action | recent_date | Introduced in House | event a2d84ee67b45
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Education and Workforce. | event d1a19fdc62f2
+
+### 119/hr/11643 — To amend the Federal Food, Drug, and Cosmetic Act to require a recall of electronic nicotine delivery systems that have not been subject to premarket review, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11643
+Policy area: Unverified
+Current action: Referred to the House Committee on Energy and Commerce.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 61de6f909eef
+- 2026-12-31 | action | recent_date | Introduced in House | event 6767d8cd3fbf
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Energy and Commerce. | event d196f09bdbb1
+
+### 119/hr/11644 — To amend the Internal Revenue Code of 1986 to include publication of written news articles as a tax-exempt purpose for organizations, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11644
 Policy area: Unverified
 Current action: Referred to the House Committee on Ways and Means.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event ec15054abf3e
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Ways and Means. | event 3981618502e8
+- 2026-12-31 | action | recent_date | Introduced in House | event 64cdac299eb5
+- 2026-12-31 | introduction | recent_date | introduction | event a68a19bce3a4
 
-### 119/hr/11621 — No Shortcuts for ICE Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11621
+### 119/hr/11645 — To amend title 18, United States Code, to prohibit certain types of fraud in the provision of immigration services, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11645
 Policy area: Unverified
-Current action: Referred to the House Committee on Natural Resources.
+Current action: Referred to the House Committee on the Judiciary.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event dae5e1fa3903
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 0b1d1bbecfcf
+- 2026-12-31 | action | recent_date | Introduced in House | event 708721ebcd8c
+- 2026-12-31 | introduction | recent_date | introduction | event b4f83c6fed65
 
-### 119/hr/11623 — Keep Veterans Powered Act of 2026
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11623
+### 119/hr/11646 — To prohibit the President, Vice President, and each officer and employee of the executive branch of the Federal Government from using taxpayer funds to hire political consulting, advertising, and marketing firms, from expediting competitive open bidding processes to contract for official advertisements, and from using official advertisements for self-promotion, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11646
 Policy area: Unverified
-Current action: Referred to the House Committee on Veterans' Affairs.
+Current action: Referred to the House Committee on Oversight and Government Reform.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-24T05:00:00Z | text_version | historical_catchup | Introduced in House | event 4aa56e82427b
+- 2026-12-31 | action | recent_date | Introduced in House | event 031982dabbeb
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Oversight and Government Reform. | event bf1f5f39ba2e
+- 2026-12-31 | introduction | recent_date | introduction | event c1a84a4df82e
 
-### 119/hr/11624 — DCA Air Safety Act
-Official record: https://www.congress.gov/bill/119th-congress/house-bill/11624
+### 119/hr/11647 — To amend the Bipartisan American Affordability and Jobs Act of 2026 with respect to State-assumed program authority under section 404 of the Federal Water Pollution Control Act, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11647
 Policy area: Unverified
 Current action: Referred to the House Committee on Transportation and Infrastructure.
 Previous observed action: Unverified
 Official summary not available; consult text versions in JSON.
-- 2026-12-28T05:00:00Z | text_version | historical_catchup | Introduced in House | event 33b212731f60
+- 2026-12-31 | action | recent_date | Introduced in House | event 1af2625e7eaf
+- 2026-12-31 | introduction | recent_date | introduction | event 9817c9ebbade
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Transportation and Infrastructure. | event b0ec3138a589
+
+### 119/hr/11648 — To establish a special immigrant status program for certain allies of the United States, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11648
+Policy area: Unverified
+Current action: Referred to the Committee on the Judiciary, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 1c3870385880
+- 2026-12-31 | action | recent_date | Referred to the Committee on the Judiciary, and in addition to the Committee on Armed Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned. | event 92fbbaaa4999
+- 2026-12-31 | action | recent_date | Introduced in House | event d2a8afa2dafa
+
+### 119/hr/11649 — To require the Government Accountability Office to conduct performance assessments for major Federal programs proposed for reauthorization, to require congressional committee reports to include information on such assessments, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11649
+Policy area: Unverified
+Current action: Referred to the House Committee on Rules.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Rules. | event 86ae1237b6ba
+- 2026-12-31 | introduction | recent_date | introduction | event 8b5cafbabaab
+- 2026-12-31 | action | recent_date | Introduced in House | event abc2f58336fa
+
+### 119/hr/11650 — To amend the Help America Vote Act of 2002 to direct the Election Assistance Commission to make grants to States to conduct risk-limiting audits and compliance audits with respect to elections for Federal office, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11650
+Policy area: Unverified
+Current action: Referred to the House Committee on House Administration.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 262f615d0284
+- 2026-12-31 | action | recent_date | Introduced in House | event aae8e1b27765
+- 2026-12-31 | action | recent_date | Referred to the House Committee on House Administration. | event cf60ba52aeb7
+
+### 119/hr/11651 — To amend the Internal Revenue Code of 1986 to exclude from gross income gain from the sale or exchange of land by seniors, to allow starter home construction projects as an eligible project for private activity bonds, and to allow distributions from individual retirement accounts for first time homebuyer expenses and student loan repayments.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/11651
+Policy area: Unverified
+Current action: Referred to the House Committee on Ways and Means.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | introduction | recent_date | introduction | event 929490609fd2
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Ways and Means. | event a12fb7ebe0bc
+- 2026-12-31 | action | recent_date | Introduced in House | event de9b9004d54c
+
+### 119/hr/184 — Action Versus No Action Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/184
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 880.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-01-03): Action Versus No Action Act This bill limits the scope of an environmental assessment (EA) or environmental impact statement (EIS) conducted under the National Environmental Policy Act of 1969 for forest management activity on certain public lands to only the following two alternatives: (1) the effects of the forest management activity, and (2) no action. The bill applies to any EA or EIS prepared by the Forest Service or the Department of the Interior for a forest management activity on public land that is suitable for timber production and that occurs on land designated as an insect and disease treatment area under the Healthy Forests Resto…
+- 2026-12-31 | action | recent_date | Committee on Agriculture discharged. | event 27de4b5d170d
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 880. | event 8f7d5fee95e6
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1007, Part I. | event ab152bca89f4
+
+### 119/hr/2556 — CORE Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2556
+Policy area: Energy
+Current action: Placed on the Union Calendar, Calendar No. 878.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 878. | event 0c64399f87f4
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1005, Part I. | event 3829dc9346e9
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 9bcaaee6cfaf
+- 2026-12-31 | action | recent_date | Committee on Foreign Affairs discharged. | event c1e1fe5cd496
+
+### 119/hr/2968 — Business over Ballots Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/2968
+Policy area: Commerce
+Current action: Placed on the Union Calendar, Calendar No. 848.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on House Administration discharged. | event 72e129ba7953
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 848. | event af95d7ee13fb
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Small Business. H. Rept. 119-975, Part I. | event f1c9fcfdcd1a
+
+### 119/hr/3108 — RPM Access Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3108
+Policy area: Health
+Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1013, Part I.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-04-30): Rural Patient Monitoring Access Act or the RPM Access Act This bill conditions Medicare payment for remote patient monitoring services on certain requirements. Specifically, the bill conditions payment on (1) the ability of certain health care practitioners to be available in real time to respond to any detected anomalies; (2) the use of a system that can transmit relevant data in a format that is compatible with electronic health records, as needed; and (3) the reporting of such data, as required by the Centers for Medicare & Medicaid Services (CMS), to evaluate any cost savings as a result of such services. The bill also establishes a floor…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1013, Part I. | event 87967e9f238d
+
+### 119/hr/345 — Fire Department Repayment Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/345
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 879.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-01-13): Fire Department Repayment Act of 2025 This bill requires standard operating procedures for reciprocal fire suppression cost share agreements, which are agreements between federal, state, and local governments to share the costs of suppressing wildfires that occur across multiple jurisdictions. The Departments of Agriculture, the Interior, Homeland Security, and Defense must establish standard operating procedures relating to payment timelines for fire suppression cost share agreements established under the Reciprocal Fire Protection Act. The departments must also review each agreement that is in operation within a year of this bill's enactmen…
+- 2026-12-31 | action | recent_date | Committee on Science, Space, and Technology discharged. | event 4a8be85f3e2a
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1006, Part I. | event 5775183ee050
+- 2026-12-31 | action | recent_date | Committee on Armed Services discharged. | event 77826f9d8184
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 879. | event a07181ae0812
+- 2026-12-31 | action | recent_date | Committee on Agriculture discharged. | event b0f00963f9c1
+
+### 119/hr/3706 — SUSHI Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3706
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 871.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Science, Space, and Technology discharged. | event 24d594e24789
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 871. | event 8ce086f9fa94
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-998, Part I. | event a6e8021f7f68
+
+### 119/hr/3756 — FISH Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3756
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 872.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Ways and Means discharged. | event 103a58e85986
+- 2026-12-31 | action | recent_date | Committee on Transportation discharged. | event 11b51a1cd3e3
+- 2026-12-31 | action | recent_date | Committee on Foreign Affairs discharged. | event 2647988229a3
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-999, Part I. | event 2814c8994833
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 872. | event 7a6a35c2a6cd
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 81c07cb5b38b
+
+### 119/hr/3858 — Sport Fish Restoration, Recreational Boating Safety, and Wildlife Restoration Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3858
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 876.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Ways and Means discharged. | event 1bc4c830d334
+- 2026-12-31 | action | recent_date | Committee on Transportation discharged. | event 5f9925d817af
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 876. | event 69870d75b81e
+- 2026-12-31 | action | recent_date | Reported by the Committee on Natural Resources. H. Rept. 119-1003, Part I. | event aba45c956e2e
+
+### 119/hr/3924 — Wildfire Risk Evaluation Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/3924
+Policy area: Emergency Management
+Current action: Placed on the Union Calendar, Calendar No. 875.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Agriculture discharged. | event 6e3009dd4ce8
+- 2026-12-31 | action | recent_date | Committee on Science, Space, and Technology discharged. | event 8ba3e5c9ce53
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1002, Part I. | event a25976b69afc
+- 2026-12-31 | action | recent_date | Committee on Transportation discharged. | event c515a6437db9
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 875. | event d806befe2680
+
+### 119/hr/4093 — Apples to Apples Comparison Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4093
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 889.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-06-24): Apples to Apples Comparison Act of 2025 This bill requires additional reporting and disclosures regarding Medicare enrollment and expenditures. Specifically, the bill requires the Centers for Medicare & Medicaid Services to annually report on and publish information on its website regarding expenditures for Medicare hospital services and medical services, the Medicare prescription drug benefit, and Medicare Advantage (MA), including for those who are enrolled in one program but not others or have supplemental insurance. This information must be broken down by county and metropolitan statistical area for each month over the prior 10-year perio…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1020, Part I. | event 3bfcb2af9f37
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 889. | event 8739c164a350
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event bf6f1955ccf2
+
+### 119/hr/4427 — Syria Sanctions Accountability Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4427
+Policy area: International Affairs
+Current action: Placed on the Union Calendar, Calendar No. 850.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Foreign Affairs discharged. | event 06184d632f98
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 850. | event 399f37dd762a
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 3c8e5c2da75e
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Financial Services. H. Rept. 119-977, Part I. | event be94ee3df0ec
+
+### 119/hr/4669 — FEMA Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/4669
+Policy area: Emergency Management
+Current action: Placed on the Union Calendar, Calendar No. 863.
+Previous observed action: Ordered to be Reported (Amended) by the Yeas and Nays: 57 - 3.
+CRS summary excerpt (action date 2025-07-23): Fixing Emergency Management for Americans Act of 2025 or the FEMA Act of 2025 This bill reestablishes the Federal Emergency Management Agency (FEMA) (currently within the Department of Homeland Security) as an independent, cabinet-level agency. It also makes broad changes to FEMA’s disaster and hazard mitigation assistance programs. The bill generally transfers FEMA’s current functions and authorities to the independent FEMA, except for certain security-related programs. The bill makes various changes to the Public Assistance program, including by establishing new grants for expedited funding to repair or replace disaster-damaged facilities, …
+- 2026-12-31 | action | recent_date | Committee on Homeland Security discharged. | event 8ac620ee3944
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-990, Part I. | event e50500309ea9
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 863. | event f4efcf750a4c
+
+### 119/hr/5061 — Counter-UAS Authority Security, Safety, and Reauthorization Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5061
+Policy area: Transportation and Public Works
+Current action: Placed on the Union Calendar, Calendar No. 860.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-987, Part I. | event 3f9d96ce2b45
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 860. | event 5e865f0c58e1
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 80b72c4fcfe1
+- 2026-12-31 | action | recent_date | Committee on Homeland Security discharged. | event bf10d52f7638
+
+### 119/hr/5079 — Widespread Information Management for the Welfare of Infrastructure and Government Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5079
+Policy area: Science, Technology, Communications
+Current action: Placed on the Union Calendar, Calendar No. 869.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 15174717d732
+- 2026-12-31 | action | recent_date | Committee on Oversight and Gov Reform discharged. | event 25b26c8a8a2a
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 30fa219ccfd5
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 869. | event 642f91bffc7e
+- 2026-12-31 | action | recent_date | Committee on Armed Services discharged. | event 86e13d91d19f
+- 2026-12-31 | action | recent_date | Committee on Intelligence (Permanent) discharged. | event be66f8f51d4a
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-996, Part I. | event dbcf3de4ee60
+
+### 119/hr/5301 — PIPES Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5301
+Policy area: Transportation and Public Works
+Current action: Placed on the Union Calendar, Calendar No. 862.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Transportation and Infrastructure. H. Rept. 119-989, Part I. | event 0adba2ce7ca4
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 862. | event 32913ac22254
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event d21dd8e6df57
+
+### 119/hr/5343 — Ensuring Patient Access to Critical Breakthrough Products Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5343
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 849.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-15): Ensuring Patient Access to Critical Breakthrough Products Act This bill provides for Medicare coverage of medical devices that are approved under the Food and Drug Administration (FDA) Breakthrough Devices Program. (Under the program, manufacturers work with the FDA to expedite the review and approval of certain medical devices that provide for more effective treatment or diagnosis of life-threatening or irreversibly debilitating human diseases or conditions.) The bill allows designated medical breakthrough devices to be temporarily covered under Medicare during a four-year transitional period. Manufacturers must apply to the Centers for Medi…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-976, Part I. | event 181ac23b01a6
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 2033e0e9f596
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 849. | event 50ccd2fc26c0
+
+### 119/hr/5439 — Medically Tailored Home-Delivered Meals Program Pilot Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5439
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 888.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-09-17): Medically Tailored Home-Delivered Meals Program Pilot Act This bill requires the Centers for Medicare & Medicaid Services (CMS) to establish a temporary program through which certain Medicare beneficiaries with diet-impacted diseases may receive medically tailored meals at home to reduce their rate of hospital readmissions. Specifically, the CMS must select, upon application, at least 40 hospitals to participate in a six-year program to deliver medically tailored meals to qualifying individuals' homes. Participating hospitals must meet specified program integrity and quality of care metrics and certify that they are able to provide the requir…
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 888. | event ee3264fbbbb4
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1019. | event f49731e7e330
+
+### 119/hr/5682 — To take certain land in the State of California into trust for the benefit of the Pechanga Band of Indians, and for other purposes.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5682
+Policy area: Native Americans
+Current action: Without objection, the veto message of the President on the bill, H.R. 5682, together with the accompanying bill, is referred to the Committee on Natural Resources.
+Previous observed action: Vetoed by President.
+CRS summary excerpt (action date 2026-04-02): This bill takes approximately 860 acres of land in Riverside County, California, into trust for the benefit of the Pechanga Band of Indians. The land is currently administered by the Bureau of Land Management. The land taken into trust shall be (1) part of the tribe's reservation; (2) maintained as an open space; and (3) used only for purposes consistent with the maintenance of the land as open space and for the protection, preservation, and maintenance of the archaeological, cultural, and wildlife resources on the land. Further, the bill prohibits gaming on the land.
+- 2026-12-31 | action | recent_date | Without objection, the veto message of the President on the bill, H.R. 5682, together with the accompanying bill, is referred to the Committee on Natural Resources. | event 1180ac287ca8
+- 2026-12-31 | action | recent_date | The Chair announced that the objections of the President to H.R. 5682 would be spread at large upon the Journal and the veto message would be printed as a House Document (119-218). | event 6dc3e6deb753
+- 2026-12-31 | action | recent_date | The Chair laid before the House the veto message from the President. | event ba252fcdd1a8
+
+### 119/hr/5775 — FCRA Liability Harmonization Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/5775
+Policy area: Finance and Financial Sector
+Current action: Placed on the Union Calendar, Calendar No. 864.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-10-17): FCRA Liability Harmonization Act This bill limits the amount of damages and costs consumer credit reporting agencies must pay for violations of the Fair Credit Reporting Act (FCRA), which regulates the use of consumer information for credit reporting purposes. Under FCRA, consumer credit reporting agencies may be found civilly liable to consumers for willful or negligent noncompliance. The bill eliminates the ability of courts to award unlimited punitive damages to a consumer for a consumer credit reporting agency’s willful noncompliance with FCRA. Regarding a consumer credit reporting agency’s willful or negligent noncompliance with FCRA, th…
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 864. | event 8bfb9040dff1
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event ab6d75da17be
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Financial Services. H. Rept. 119-991, Part I. | event e5c7a1fe7e84
+
+### 119/hr/6046 — Broadband and Telecommunications RAIL Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6046
+Policy area: Science, Technology, Communications
+Current action: Placed on the Union Calendar, Calendar No. 851.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-11-17): Broadband and Telecommunications RAIL Act This bill establishes a framework for the placement or modification of broadband or telecommunications equipment in a railroad corridor. Specifically, if a broadband or telecommunications provider is seeking to place or modify equipment within a railroad carrier’s right-of-way, the provider must submit an application to the carrier. A carrier must approve or deny an application within 60 days of receipt, and may only deny an application for safety reasons or if the placement or modification would substantially interfere with or damage railroad infrastructure. Once an application is approved, work must…
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 851. | event 70c7d15953fa
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Energy and Commerce. H. Rept. 119-978. | event c10a1cd6e760
+
+### 119/hr/6084 — ERISA Litigation Reform Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6084
+Policy area: Labor and Employment
+Current action: Placed on the Union Calendar, Calendar No. 853.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-980, Part I. | event 4f951bb0368f
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 853. | event 80cc0c5ad12e
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 919f2d1d713f
+
+### 119/hr/6130 — ASAP Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6130
+Policy area: Health
+Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1022, Part I.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2025-11-19): Alzheimer's Screening and Prevention Act of 2025 or the ASAP Act This bill provides for Medicare coverage of blood tests to screen for the early stages of Alzheimer’s disease or related dementias. Specifically, the bill provides for coverage of genomic sequencing blood or blood product tests, or other equivalent tests, that are approved by the Food and Drug Administration.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1022, Part I. | event 8710f0989588
+
+### 119/hr/6300 — Grasslands Grazing Act of 2025
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6300
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 877.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1004, Part I. | event 8dc09e246e69
+- 2026-12-31 | action | recent_date | Committee on Agriculture discharged. | event e691f111ca14
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 877. | event f4ede87a3dc5
+
+### 119/hr/6444 — Blast Overpressure Research and Mitigation Task Force Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/6444
+Policy area: Armed Forces and National Security
+Current action: Placed on the Union Calendar, Calendar No. 855.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 855. | event 08691e1b399e
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-982, Part I. | event 30c21805a58b
+- 2026-12-31 | action | recent_date | Committee on Armed Services discharged. | event 598e8b058d32
+
+### 119/hr/7103 — Improving Emerging Tech Opportunities for Veterans Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7103
+Policy area: Armed Forces and National Security
+Current action: Placed on the Union Calendar, Calendar No. 854.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 854. | event 2bc025dbb87c
+- 2026-12-31 | action | recent_date | Committee on Armed Services discharged. | event 6eed457a11ad
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Veterans' Affairs. H. Rept. 119-981, Part I. | event 7c45f601cc90
+
+### 119/hr/7362 — Form 5500 Filing Simplification Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7362
+Policy area: Labor and Employment
+Current action: Placed on the Union Calendar, Calendar No. 857.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 857. | event 1dac5f339d85
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-984, Part I. | event 43ebc24c451b
+- 2026-12-31 | action | recent_date | Committee on Ways and Means discharged. | event 7d3c67dc5a0a
+
+### 119/hr/7427 — SAFE VISITS Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7427
+Policy area: Armed Forces and National Security
+Current action: Placed on the Union Calendar, Calendar No. 867.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Homeland Security. H. Rept. 119-994, Part I. | event 0585b42692ec
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 2276f8b21a28
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 867. | event 654ff9b06337
+
+### 119/hr/7970 — STOP Nitazenes Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/7970
+Policy area: Crime and Law Enforcement
+Current action: Placed on the Union Calendar, Calendar No. 865.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-03-18): Strengthening Tools to Outlaw Poisonous Nitazenes Act or the STOP Nitazenes Act This bill permanently places nitazenes as a class into schedule I of the Controlled Substances Act. Nitazenes are synthetic opioids similar to fentanyl that can be as potent or more potent than fentanyl. A schedule I controlled substance is a drug, substance, or chemical that has a high potential for abuse; has no currently accepted medical value; and is subject to regulatory controls and administrative, civil, and criminal penalties under the Controlled Substances Act.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 865. | event 5f0cc23e483f
+- 2026-12-31 | action | recent_date | Committee on the Judiciary discharged. | event 68c8dbbc5a0e
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Energy and Commerce. H. Rept. 119-992, Part I. | event 985e6006564c
+
+### 119/hr/8163 — Provider Reimbursement Stability Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8163
+Policy area: Health
+Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1011, Part I.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-03-30): Provider Reimbursement Stability Act of 2026 This bill allows for larger annual adjustments to the Medicare physician fee schedule. It also requires the Centers for Medicare & Medicaid Services (CMS) to make certain corrections to compensate for expenditures under the fee schedule that exceed a certain amount in a given year, and it limits how much certain adjustment factors may vary each year. Current law prohibits annual adjustments to the Medicare physician fee schedule that would result in a more than $20 million difference between the adjusted amount and the non-adjusted amount of total expenditures. The bill increases this threshold to …
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1011, Part I. | event 1de388e27936
+
+### 119/hr/8210 — A Stronger Workforce for America Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8210
+Policy area: Labor and Employment
+Current action: Placed on the Union Calendar, Calendar No. 858.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Ways and Means discharged. | event 1e8361cd05c6
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 858. | event 5ea8d2d68b5e
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-985, Part I. | event cbc06d8b09dc
+
+### 119/hr/8473 — Veterinary Services to Improve Public Health in Rural Communities Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8473
+Policy area: Native Americans
+Current action: Placed on the Union Calendar, Calendar No. 874.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-04-23): Veterinary Services to Improve Public Health in Rural Communities Act This bill expands support for public health veterinary services (e.g., disease surveillance or vaccination) in tribal communities to address zoonotic infectious diseases (i.e., diseases that spread between humans and animals). Specifically, the bill authorizes the Department of Health and Human Services (HHS), acting through the Indian Health Service (IHS), to expend funds for public health veterinary services to prevent and control zoonotic disease infection and transmission in IHS areas where the risk for disease occurrence in humans and wildlife is endemic. HHS may assig…
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 3951b2686ba0
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 874. | event 6aa2a25a84a8
+- 2026-12-31 | action | recent_date | Reported by the Committee on Natural Resources. H. Rept. 119-1001, Part I. | event 9f12fdb3934e
+- 2026-12-31 | action | recent_date | Committee on Agriculture discharged. | event fd6914a863f1
+
+### 119/hr/8686 — To amend the Military Land Withdrawals Act of 2013 to withdraw and reserve certain public land in the vicinity of Yuma Proving Ground, Arizona.
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8686
+Policy area: Public Lands and Natural Resources
+Current action: Placed on the Union Calendar, Calendar No. 873.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 873. | event 56253166f9d7
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-1000, Part I. | event 67b4e925a80f
+- 2026-12-31 | action | recent_date | Committee on Armed Services discharged. | event b6df9f63ac85
+
+### 119/hr/8822 — Federal Workers’ Compensation Integrity and Care Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8822
+Policy area: Government Operations and Politics
+Current action: Placed on the Union Calendar, Calendar No. 892.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on 119-1024, Part I. | event 5975434cf13c
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 892. | event b5dd7f7928bb
+- 2026-12-31 | action | recent_date | Referred jointly and sequentially to the House Committee on Ways and Means for a period ending not later than Dec. 31, 2026 for consideration of such provisions of the bill and amendment as fall within the jurisdiction of that committee pursuant to clause 1(t), rule X. | event dd9bfcab6ddc
+- 2026-12-31 | action | recent_date | Committee on Ways and Means discharged. | event f840f77e4565
+
+### 119/hr/8883 — Protecting Seniors and Stopping Fraudsters Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/8883
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 852.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-05-19): Protecting Seniors and Stopping Fraudsters Act This bill establishes additional requirements for hospice programs and home health agencies under Medicare, particularly in relation to oversight and transparency. Specifically, the bill subjects hospice programs to revalidation within one year if the program (1) is located in a state in which new hospice programs are subject to enhanced oversight, as determined by the Centers for Medicare & Medicaid Services (CMS); and (2) has not been subject to revalidation over the previous 18 months. Additionally, hospice programs and home health agencies that are newly enrolled, have undergone a change in o…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-979, Part I. | event 30d37df1ec0e
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 852. | event a4743f8ca326
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event f9c7a98bcc0c
+
+### 119/hr/9603 — Less Bureaucracy, Better International Education Oversight Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9603
+Policy area: Education
+Current action: Placed on the Union Calendar, Calendar No. 868.
+Previous observed action: Ordered to be Reported (Amended) by the Yeas and Nays: 20 - 16.
+CRS summary excerpt (action date 2026-07-09): Less Bureaucracy, Better International Education Oversight Act This bill transfers specified functions relating to international and foreign language studies programs from the Department of Education (ED) to the Department of State. Specifically, the bill transfers to the State Department all the functions and authorities exercised by ED before the bill's effective date related to international education programs in higher education (e.g., programs including National Resource Centers, Foreign Language and Area Studies Fellowships, and International Research and Studies) and the Fulbright-Hays Program. (On November 18, 2025, ED announced an in…
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 868. | event 7422a12b361e
+- 2026-12-31 | action | recent_date | Committee on Foreign Affairs discharged. | event 982213fcad4d
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-995, Part I. | event a5e3689ed18b
+
+### 119/hr/9609 — Less Bureaucracy, Better Student Aid Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9609
+Policy area: Education
+Current action: Placed on the Union Calendar, Calendar No. 861.
+Previous observed action: Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.
+CRS summary excerpt (action date 2026-07-09): Less Bureaucracy, Better Student Aid Act This bill transfers specified functions relating to federal student aid from the Department of Education (ED) to the Department of the Treasury. Specifically, the bill transfers to Treasury all the functions and authorities exercised by ED related to servicing and collections of defaulted federal student loan debt, servicing of non-defaulted federal student loan debt, and other specified programs (e.g., Federal Pell Grants and Federal Direct Loans). ED and Treasury must jointly determine effective dates for these transfers in accordance with the bill's requirements. (On March 19, 2026, ED announced an …
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 135fb5217c63
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-988, Part I. | event 3f8332e5fbb8
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 861. | event 74e5a1c7b44d
+
+### 119/hr/9610 — Less Bureaucracy, Better K–12 Education Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9610
+Policy area: Education
+Current action: Placed on the Union Calendar, Calendar No. 856.
+Previous observed action: Ordered to be Reported (Amended) by the Yeas and Nays: 19 - 16.
+CRS summary excerpt (action date 2026-07-09): Less Bureaucracy, Better K-12 Education Act This bill transfers specified functions relating to elementary and secondary education from the Department of Education (ED) to the Department of Labor. Specifically, the bill transfers to Labor all the functions and authorities exercised by ED before the bill's effective date related to elementary and secondary education programs. These programs include, among others, programs for disadvantaged students, migratory students, at-risk students, and English language learners, as well as programs for teacher development, literacy, and charter schools. (On November 18, 2025, ED announced an interagency a…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Education and Workforce. H. Rept. 119-983, Part I. | event 44e548cdafd2
+- 2026-12-31 | action | recent_date | Committee on Oversight and Gov Reform discharged. | event 67bb37e1eacd
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 856. | event a39d756d1145
+- 2026-12-31 | action | recent_date | Committee on Natural Resources discharged. | event b48af68c4e8b
+- 2026-12-31 | action | recent_date | Committee on Financial Services discharged. | event f5694dc419f2
+
+### 119/hr/9641 — Essential Caregivers Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9641
+Policy area: Health
+Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1012, Part I.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-13): Essential Caregivers Act of 2026 This bill requires certain nursing and long-term care facilities to ensure residents have access to their designated essential caregivers during periods of restricted visitation. Specifically, the bill requires Medicare skilled nursing facilities, long-term care hospitals, and inpatient rehabilitation facilities, as well as Medicaid nursing facilities and intermediate care facilities for individuals with intellectual disabilities, to allow residents to designate two essential caregivers and to allow these caregivers in-person access to residents even when visitation is otherwise restricted. Facilities may limi…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1012, Part I. | event 01b049f69cc1
+
+### 119/hr/9642 — Medicare Access to Rural Anesthesiology Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9642
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 884.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-13): Medicare Access to Rural Anesthesiology Act This bill modifies the Medicare payment methodology for anesthesiologists in rural hospitals. Specifically, the bill provides that payment must be made on a reasonable cost basis for anesthesiologists in rural hospitals and critical access hospitals that have no more than 800 surgical procedures requiring anesthesia services per year (or a higher number set by the Centers for Medicare & Medicaid Services).
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 884. | event 7182e4c890e3
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1014. | event da0e90b9af20
+
+### 119/hr/9644 — Medicare Advantage MLR Transparency Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9644
+Policy area: Health
+Current action: Placed on the Union Calendar, Calendar No. 885.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-13): Medicare Advantage MLR Transparency Act This bill requires Medicare Advantage (MA) organizations to publish certain information regarding revenue and expenses and to present information about benefits in a certain manner. Specifically, MA organizations must submit to the Centers for Medicare & Medicaid Services and publish on their websites information about the revenue received under each offered plan and a breakdown of related expenses, including for items other than claims. MA organizations must also, to the extent practicable, present electronic information about plan benefits to beneficiaries in a manner that is similar to how such infor…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1015, Part I. | event 0b1dbaea07c5
+- 2026-12-31 | action | recent_date | Committee on Energy and Commerce discharged. | event 79aca24caf7a
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 885. | event bc32c4a504aa
+
+### 119/hr/9645 — Health Care Price Certainty for All Americans Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9645
+Policy area: Health
+Current action: Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1016, Part I.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1016, Part I. | event 04de6b3951d7
+
+### 119/hr/9720 — D.C. Taxing Authority Review Act
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9720
+Policy area: Taxation
+Current action: Placed on the Union Calendar, Calendar No. 859.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Committee on Rules discharged. | event 2ed455cf38a4
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Oversight and Government Reform. H. Rept. 119-986, Part I. | event 3e755cd12fdd
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 859. | event b33b722d2cc4
+
+### 119/hr/9721 — Fiscal Sponsorship Transparency Act of 2026
+Official record: https://www.congress.gov/bill/119th-congress/house-bill/9721
+Policy area: Taxation
+Current action: Placed on the Union Calendar, Calendar No. 886.
+Previous observed action: Unverified
+CRS summary excerpt (action date 2026-07-16): Fiscal Sponsorship Transparency Act of 2026 This bill requires certain charitable organizations to report to the Internal Revenue Service (IRS) information related to fiscal sponsorship arrangements. The bill also imposes excise taxes on improper conduit arrangements and disallows a federal tax deduction for contributions under such arrangements. The bill defines a fiscal sponsorship arrangement as an arrangement between a charitable organization required to file an annual information return with the IRS (Form 990) and a person that is not tax-exempt under which the organization (1) agrees (for consideration) to receive and administer contrib…
+- 2026-12-31 | action | recent_date | Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-1017. | event d1615ce1bb20
+- 2026-12-31 | action | recent_date | Placed on the Union Calendar, Calendar No. 886. | event fb284024576c
+
+### 119/hres/1712 — Impeaching Donald J. Trump, President of the United States, for high crimes and misdemeanors.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1712
+Policy area: Unverified
+Current action: Referred to the House Committee on the Judiciary.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Submitted in House | event 413b0d8343a6
+- 2026-12-31 | introduction | recent_date | introduction | event 5395f7b5c4bf
+- 2026-12-31 | action | recent_date | Referred to the House Committee on the Judiciary. | event 59a9e1a6ea4e
+
+### 119/hres/1713 — Expressing the sense of the House of Representatives regarding the importance of local print and digital journalism to the continued welfare, transparency, and prosperity of government at every level and the continuation and freedom of the United States as it is known today.
+Official record: https://www.congress.gov/bill/119th-congress/house-resolution/1713
+Policy area: Unverified
+Current action: Referred to the House Committee on Oversight and Government Reform.
+Previous observed action: Unverified
+Official summary not available; consult text versions in JSON.
+- 2026-12-31 | action | recent_date | Referred to the House Committee on Oversight and Government Reform. | event 8c98a411a6b3
+- 2026-12-31 | introduction | recent_date | introduction | event 9924ea66073b
+- 2026-12-31 | action | recent_date | Submitted in House | event d0a8c026dbcb
 
 
 ## Unresolved records
@@ -613,7 +1314,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hconres/89: historical_backfill — awaiting enrichment
 - 119/hconres/93: historical_backfill — awaiting enrichment
 - 119/hjres/216: historical_backfill — awaiting enrichment
-- 119/hr/10020: historical_backfill — awaiting enrichment
 - 119/hr/10044: historical_backfill — awaiting enrichment
 - 119/hr/10097: historical_backfill — awaiting enrichment
 - 119/hr/10125: historical_backfill — awaiting enrichment
@@ -630,7 +1330,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/10455: historical_backfill — awaiting enrichment
 - 119/hr/10530: historical_backfill — awaiting enrichment
 - 119/hr/10566: historical_backfill — awaiting enrichment
-- 119/hr/10582: historical_backfill — awaiting enrichment
 - 119/hr/10600: historical_backfill — awaiting enrichment
 - 119/hr/10610: historical_backfill — awaiting enrichment
 - 119/hr/10612: historical_backfill — awaiting enrichment
@@ -719,7 +1418,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/11269: historical_backfill — awaiting enrichment
 - 119/hr/1127: historical_backfill — awaiting enrichment
 - 119/hr/11296: historical_backfill — amendments unavailable; text unavailable
-- 119/hr/11298: historical_backfill — awaiting enrichment
 - 119/hr/11299: historical_backfill — awaiting enrichment
 - 119/hr/11300: historical_backfill — awaiting enrichment
 - 119/hr/11301: historical_backfill — awaiting enrichment
@@ -875,7 +1573,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/3124: historical_backfill — awaiting enrichment
 - 119/hr/3129: historical_backfill — awaiting enrichment
 - 119/hr/313: historical_backfill — awaiting enrichment
-- 119/hr/3139: historical_backfill — awaiting enrichment
 - 119/hr/3147: historical_backfill — awaiting enrichment
 - 119/hr/3151: historical_backfill — awaiting enrichment
 - 119/hr/3158: historical_backfill — awaiting enrichment
@@ -931,7 +1628,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/3438: historical_backfill — awaiting enrichment
 - 119/hr/3447: historical_backfill — awaiting enrichment
 - 119/hr/3449: historical_backfill — awaiting enrichment
-- 119/hr/345: historical_backfill — awaiting enrichment
 - 119/hr/346: historical_backfill — awaiting enrichment
 - 119/hr/3461: historical_backfill — awaiting enrichment
 - 119/hr/3462: historical_backfill — awaiting enrichment
@@ -942,7 +1638,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/3513: historical_backfill — awaiting enrichment
 - 119/hr/3521: historical_backfill — awaiting enrichment
 - 119/hr/3525: historical_backfill — awaiting enrichment
-- 119/hr/3532: historical_backfill — awaiting enrichment
 - 119/hr/3537: historical_backfill — awaiting enrichment
 - 119/hr/3544: historical_backfill — awaiting enrichment
 - 119/hr/3545: historical_backfill — awaiting enrichment
@@ -1016,7 +1711,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/394: historical_backfill — awaiting enrichment
 - 119/hr/3940: historical_backfill — awaiting enrichment
 - 119/hr/3945: historical_backfill — awaiting enrichment
-- 119/hr/3946: historical_backfill — awaiting enrichment
 - 119/hr/3948: historical_backfill — awaiting enrichment
 - 119/hr/395: historical_backfill — awaiting enrichment
 - 119/hr/3960: historical_backfill — awaiting enrichment
@@ -1120,7 +1814,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/4821: historical_backfill — awaiting enrichment
 - 119/hr/484: historical_backfill — awaiting enrichment
 - 119/hr/491: historical_backfill — awaiting enrichment
-- 119/hr/492: historical_backfill — awaiting enrichment
 - 119/hr/4991: historical_backfill — awaiting enrichment
 - 119/hr/5010: historical_backfill — awaiting enrichment
 - 119/hr/5020: historical_backfill — awaiting enrichment
@@ -1131,7 +1824,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/5373: historical_backfill — awaiting enrichment
 - 119/hr/5434: historical_backfill — awaiting enrichment
 - 119/hr/5462: historical_backfill — awaiting enrichment
-- 119/hr/5470: historical_backfill — awaiting enrichment
 - 119/hr/5509: historical_backfill — awaiting enrichment
 - 119/hr/5578: historical_backfill — awaiting enrichment
 - 119/hr/5889: historical_backfill — awaiting enrichment
@@ -1141,7 +1833,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/6078: historical_backfill — awaiting enrichment
 - 119/hr/6089: historical_backfill — awaiting enrichment
 - 119/hr/6096: historical_backfill — awaiting enrichment
-- 119/hr/6130: historical_backfill — awaiting enrichment
 - 119/hr/6137: historical_backfill — awaiting enrichment
 - 119/hr/6143: historical_backfill — awaiting enrichment
 - 119/hr/6151: historical_backfill — awaiting enrichment
@@ -1191,7 +1882,6 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/8041: historical_backfill — awaiting enrichment
 - 119/hr/8092: historical_backfill — awaiting enrichment
 - 119/hr/8123: historical_backfill — awaiting enrichment
-- 119/hr/8163: historical_backfill — awaiting enrichment
 - 119/hr/8205: historical_backfill — awaiting enrichment
 - 119/hr/8246: historical_backfill — awaiting enrichment
 - 119/hr/8322: historical_backfill — awaiting enrichment
@@ -1205,14 +1895,12 @@ Official summary not available; consult text versions in JSON.
 - 119/hr/8457: historical_backfill — awaiting enrichment
 - 119/hr/8472: historical_backfill — awaiting enrichment
 - 119/hr/8540: historical_backfill — awaiting enrichment
-- 119/hr/8541: historical_backfill — awaiting enrichment
 - 119/hr/8552: historical_backfill — awaiting enrichment
 - 119/hr/8700: historical_backfill — awaiting enrichment
 - 119/hr/8723: historical_backfill — awaiting enrichment
 - 119/hr/8757: historical_backfill — awaiting enrichment
 - 119/hr/8781: historical_backfill — awaiting enrichment
 - 119/hr/8798: historical_backfill — awaiting enrichment
-- 119/hr/8883: historical_backfill — awaiting enrichment
 - 119/hr/8893: historical_backfill — awaiting enrichment
 - 119/hr/8939: historical_backfill — awaiting enrichment
 - 119/hr/8981: historical_backfill — awaiting enrichment
