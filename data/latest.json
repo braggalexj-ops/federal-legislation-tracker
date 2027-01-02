@@ -1,15 +1,15 @@
 {
   "schema_version": 3,
-  "generated_at": "2027-01-02T01:51:39Z",
-  "window_start": "2026-12-26T01:51:39Z",
+  "generated_at": "2027-01-02T03:41:30Z",
+  "window_start": "2026-12-26T03:41:30Z",
   "collection_mode": "daily",
   "daily_action_date_cutoff_eastern": "2026-12-30",
-  "previous_listing_checkpoint": "2027-01-01T23:28:44Z",
+  "previous_listing_checkpoint": "2027-01-02T01:51:39Z",
   "daily_scope_coverage": {
-    "target_records": 538,
-    "complete_records": 538,
+    "target_records": 495,
+    "complete_records": 495,
     "pending_records": 0,
-    "cached_records": 216,
+    "cached_records": 492,
     "historical_backfill_pending": 1427,
     "definition": "Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode."
   },
@@ -19,7 +19,7 @@
   "sources": [
     {
       "congress": 119,
-      "retrieved": 1089,
+      "retrieved": 1090,
       "warnings": [],
       "ok": true
     },
@@ -31,27 +31,27 @@
     }
   ],
   "coverage": {
-    "unique_updated_bills_identified": 1105,
+    "unique_updated_bills_identified": 1106,
     "pending_at_start": 1427,
-    "bills_attempted": 322,
-    "complete_endpoint_sets": 322,
-    "cached_complete_records": 783,
-    "identified_with_complete_details": 1105,
-    "titles_available": 322,
-    "official_summaries_available": 252,
-    "latest_actions_available": 322,
+    "bills_attempted": 3,
+    "complete_endpoint_sets": 3,
+    "cached_complete_records": 1103,
+    "identified_with_complete_details": 1106,
+    "titles_available": 3,
+    "official_summaries_available": 0,
+    "latest_actions_available": 3,
     "new_discovery_events": 0,
     "new_introductions_detected": 0,
     "pending_records": 1427,
-    "api_requests": 1623
+    "api_requests": 21
   },
   "coverage_by_congress": {
     "119": {
-      "identified_in_window": 1089,
-      "listed_titles": 1089,
-      "listed_latest_actions": 1089,
-      "identified_with_complete_details": 1089,
-      "cached_complete": 767,
+      "identified_in_window": 1090,
+      "listed_titles": 1090,
+      "listed_latest_actions": 1090,
+      "identified_with_complete_details": 1090,
+      "cached_complete": 1087,
       "pending": 929,
       "recent_action_date_identified": 76,
       "recent_action_date_complete": 76
@@ -87,812 +87,6 @@
   ],
   "new_events": [],
   "recent_events": [
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Placed on the Union Calendar, Calendar No. 828."
-      },
-      "bill_id": "119/hr/10334",
-      "date": "2026-12-24",
-      "id": "10f4f667bb4d017ad68b160a4a4bc64bbcce75edc52a2f0a5ae79aa753d2a1eb",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": {
-        "actionDate": "2026-09-16",
-        "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0."
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "H12200",
-        "actionDate": "2026-12-24",
-        "committees": [
-          {
-            "name": "Ways and Means Committee",
-            "systemCode": "hswm00",
-            "url": "https://api.congress.gov/v3/committee/house/hswm00?format=json"
-          }
-        ],
-        "sourceSystem": {
-          "code": 2,
-          "name": "House floor actions"
-        },
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-949.",
-        "type": "Committee"
-      },
-      "bill_id": "119/hr/10334",
-      "date": "2026-12-24",
-      "id": "4554e1838845cfc4282790ad9c1db9f33ab7061a8a0aa2dd90862677d1abbbbb",
-      "kind": "action",
-      "previous_observed_action": {
-        "actionDate": "2026-09-16",
-        "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0."
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11612",
-      "date": "2026-12-24",
-      "id": "26ea8bd9d977abe538c9896d8fa4eedf44f03c4db8cfc9984b189f100a6e6e96",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Veterans' Affairs."
-      },
-      "bill_id": "119/hr/11612",
-      "date": "2026-12-24",
-      "id": "9bf933a2696bea33de34547162d8cd5d7fb6e0bab12a7bb4e543000dbc7ea488",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11612",
-      "date": "2026-12-24",
-      "id": "fd6173591aff9d399087daabf55534ef552a994b4d634e5e1f8f2ca72e72d50a",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To direct the Secretary of Veterans Affairs to establish and maintain national, evidence-based clinical standards for testosterone therapy for veterans who are women, and for other purposes.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11613",
-      "date": "2026-12-24",
-      "id": "45b86ee0037c0cde98c758f74b97e64c053b55f09f470de47469e91513afebf2",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To amend the Internal Revenue Code of 1986 to impose an additional 1,000 percent excise tax on the sale of large capacity ammunition feeding devices and semiautomatic assault weapons, and for other purposes.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11613",
-      "date": "2026-12-24",
-      "id": "91ded9e0ab2a110ffb5cb5b9ff400e8673a4fcafa49cfc59ac3f3a1c248bbc61",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Ways and Means."
-      },
-      "bill_id": "119/hr/11613",
-      "date": "2026-12-24",
-      "id": "f78832f0656a425d4fa9cc3de1343c83bf0dae801d4dbc8be84022614ffcee3d",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "bill_id": "119/hr/11614",
-      "date": "2026-12-24",
-      "id": "0f4fe1a572be088d3619603994c0e44a2079255e52c04c0e1aca0e27e044aa7a",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11614",
-      "date": "2026-12-24",
-      "id": "59926f9850d17695c2983d8391ef9c03d7bfbd07091ced24eb18310ee5b6d74a",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To direct the Secretary of Health and Human Services, for the purpose of addressing public health crises, to require the manufacturers of covered products to develop, maintain, and update a plan to mitigate the effects of such products on public health, and for other purposes.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11614",
-      "date": "2026-12-24",
-      "id": "9f69318129ab406a05c60f8ba13a64347ef5d39ae6488fef64426c9fd7c5480d",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11615",
-      "date": "2026-12-24",
-      "id": "0200515764ab77971b817db505ed418ef06931d440fa38b67f546a8a371bd41d",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11615",
-      "date": "2026-12-24",
-      "id": "3e0beced71f5008e9f19e25ec1ccb41c30512bb349b4d6da6f610e627947f315",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To support the behavioral needs of students and youth, invest in the school-based behavioral health workforce, and ensure access to mental health and substance use disorder benefits.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Education and Workforce."
-      },
-      "bill_id": "119/hr/11615",
-      "date": "2026-12-24",
-      "id": "be50b49b9395239d20fdad75ce0447949a6c687293bf71e24298d941e8e4bc4f",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11616",
-      "date": "2026-12-24",
-      "id": "85b089d3f71c55bbedce007d9b511ecf4822149a759f58d516a1ff884f2faa7e",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "Drive Down Your Bill Act",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11616",
-      "date": "2026-12-24",
-      "id": "cde7237215bb27501747c2f805bc31cc6fba2549ea30bfa8781deb53aa2f0c5d",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Energy and Commerce."
-      },
-      "bill_id": "119/hr/11616",
-      "date": "2026-12-24",
-      "id": "d8a74d04dcc81fe8e3426c5426cfe39f4160d9e9826adad392d96bd23acf782d",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11616",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "f437dce57f6d43ff9c88bc7bccd3c9946b778e2426da74767429f10d5107531c",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hr11616/BILLS-119hr11616ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hr11616/BILLS-119hr11616ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hr11616/BILLS-119hr11616ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Transportation and Infrastructure."
-      },
-      "bill_id": "119/hr/11617",
-      "date": "2026-12-24",
-      "id": "2a2285cc764b6234d030ecc8df6e00e81f240b5c13e19417b283c2327268540e",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11617",
-      "date": "2026-12-24",
-      "id": "4e9d607340cc9bd53e719b81c243385a1deb80d1d529dee450111669a8ab43fc",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "Mandatory Groundstop Transparency Act",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11617",
-      "date": "2026-12-24",
-      "id": "74cde0342047d3907ad98ad85fe793b87dc6a0a723f71669026d41ae9b730a6d",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11617",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "b15fa7e7c7dab99b669bd9218c477968deb97990464879ff422047be37853d46",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11618",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "04fd96441fcc1a58857ca928405e361c45fcaa34b6513b47715e7cb6604336bd",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hr11618/BILLS-119hr11618ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hr11618/BILLS-119hr11618ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hr11618/BILLS-119hr11618ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11618",
-      "date": "2026-12-24",
-      "id": "90dbcdb38f155626ec8dbb721a41a3cabed4d889a1e45bd9d19a866d041feac7",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "PLATE Act",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11618",
-      "date": "2026-12-24",
-      "id": "a9e518e6581c0bf166677d1436d0ef0ccd485ce471fbabe5f62d1b92c24ead4c",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on the Judiciary."
-      },
-      "bill_id": "119/hr/11618",
-      "date": "2026-12-24",
-      "id": "e55b3237d4e438b573008234036c358facbb90fcff536a5ea8ae22ef4dfa845d",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Financial Services."
-      },
-      "bill_id": "119/hr/11619",
-      "date": "2026-12-24",
-      "id": "0477f19f035b25c8fa85a2f9fb7a300f7dee17a422d051beda41f4fdbab201c3",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11619",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "8ac27a33a517678c0c77f4d0e280f7cac5ff1e762448599b640cff6eaac61839",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11619",
-      "date": "2026-12-24",
-      "id": "d18795fca9a3669bed97df7a824674744e1053f83fae3340642c239b87f495cb",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11619",
-      "date": "2026-12-24",
-      "id": "f41be40ebee8a53bac4b67d91846fc50acc77fae1cd514e1f64d9d5018f91b11",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "PAID Act",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11620",
-      "date": "2026-12-24",
-      "id": "173f343da8cfdc129f6416aee8bc5c6a6755145e0a9300d19e597696c6b037bf",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To amend the Internal Revenue Code of 1986 to provide an above-the-line deduction for flood insurance premiums.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11620",
-      "date": "2026-12-24",
-      "id": "1801b2c360b93e983258927302c55ebd1a64ec1118e70d44c40bfd6673cef72c",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Ways and Means."
-      },
-      "bill_id": "119/hr/11620",
-      "date": "2026-12-24",
-      "id": "ebac0d48a5a014830d9e31240682916f04e6e178b7572ad816c163688d51ce48",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11621",
-      "date": "2026-12-24",
-      "id": "82ed785cd3d041762a2dba43fd731a2f9e472915f4b32bc013e4ead34c7ba45a",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Natural Resources."
-      },
-      "bill_id": "119/hr/11621",
-      "date": "2026-12-24",
-      "id": "d4e03feae5b604760c647fbb15513d5a4cfa66827bd93cb74e96ab6af12484d1",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11621",
-      "date": "2026-12-24",
-      "id": "e8b78b7b7f92ead2839ac9d9223009435f2a76231ee1c0f665714508c0b98f77",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To amend the National Environmental Policy Act of 1969 and the Bipartisan American Affordability and Jobs Act of 2026 to ensure that immigration detention, processing, and housing facilities are subject to environmental review, to prohibit the use of categorical exclusions for such facilities, to preserve judicial review of Federal authorizations relating to such facilities, and for other purposes.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Permanent Select Committee on Intelligence."
-      },
-      "bill_id": "119/hr/11622",
-      "date": "2026-12-24",
-      "id": "0fd0237bb5c8d5a84c08d6e72c248f428edce0f2bded67ad02305bbc0aaca65f",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11622",
-      "date": "2026-12-24",
-      "id": "5d4690b852be9bef3085995b3ad9526afbb43cde89759c1928634b242d24354e",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "Identifying Vulnerabilities in Surveillance Technologies Act",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11622",
-      "date": "2026-12-24",
-      "id": "b5d0142e8f5c94cc09467cdbc86fb6409c9dcfefa8a6c6fe01161d383b94bc37",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11622",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "da2fff5928b698f1d4049a3a9fe0d76e24bd9141fbc2ff2e6979c824b472bb7b",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hr11622/BILLS-119hr11622ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hr11622/BILLS-119hr11622ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hr11622/BILLS-119hr11622ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "Intro-H",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Introduced in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hr/11623",
-      "date": "2026-12-24",
-      "id": "12886ef1978a6cf5e72662b7ac10a0dedb3a3ba588a5ea5af022ac4f3b64e2d3",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Veterans' Affairs."
-      },
-      "bill_id": "119/hr/11623",
-      "date": "2026-12-24",
-      "id": "1a6ec35dc8664b5f053b9cd3d17464c9cbfea081f667e2510fb9dce2aebfa242",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hr/11623",
-      "date": "2026-12-24",
-      "id": "4e0de2c3f8dad4454e6f840f8339a9ccf121b652cd267f00d05c97166f117778",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "To direct the Secretary of Veterans Affairs to establish a pilot program to provide appropriate emergency backup power equipment to certain veterans, and for other purposes.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I."
-      },
-      "bill_id": "119/hr/3164",
-      "date": "2026-12-24",
-      "id": "c20b3d8f012dbd64ab8ab9be7042cf5f7a1b648e756ee4d57a2b25dd86afdef9",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": {
-        "actionDate": "2026-05-21",
-        "text": "Ordered to be Reported in the Nature of a Substitute by Voice Vote."
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I."
-      },
-      "bill_id": "119/hr/4993",
-      "date": "2026-12-24",
-      "id": "3d83f66dad7f13f3949ddb85b34a3d883b20d068cd50517c67524d342a000d22",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I."
-      },
-      "bill_id": "119/hr/8875",
-      "date": "2026-12-24",
-      "id": "724a59eea20acd43b26d61f900a478dfce56a4e02566445ab55d350b429f01ab",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Foreign Affairs."
-      },
-      "bill_id": "119/hres/1711",
-      "date": "2026-12-24",
-      "id": "19dcecfa6f25733761b32f364f645c0abcbdeb83f144a11d335750330ecbe244",
-      "kind": "action",
-      "observed_from": "listing",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hres/1711",
-      "date": "2026-12-24T05:00:00Z",
-      "id": "4bd3ddb4dd691f6a4fdb896db7b2924ef22039b6928de1836d309110dc139e74",
-      "kind": "text_version",
-      "version": {
-        "date": "2026-12-24T05:00:00Z",
-        "formats": [
-          {
-            "type": "Formatted Text",
-            "url": "https://www.congress.gov/119/bills/hres1711/BILLS-119hres1711ih.htm"
-          },
-          {
-            "type": "PDF",
-            "url": "https://www.congress.gov/119/bills/hres1711/BILLS-119hres1711ih.pdf"
-          },
-          {
-            "type": "Formatted XML",
-            "url": "https://www.congress.gov/119/bills/hres1711/BILLS-119hres1711ih.xml"
-          }
-        ],
-        "type": "Introduced in House"
-      },
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "bill_id": "119/hres/1711",
-      "date": "2026-12-24",
-      "id": "b3dcd56e579eb1ba9cd9d437302f6a7e61409834018e3233e80d064d4623810c",
-      "kind": "introduction",
-      "observed_from": "listing",
-      "title": "Original Resolution urging the President of the United States and the United Nations to give peace a chance by recognizing the Palestinian nation's right to exist as a sovereign nation-state, with borders to be negotiated, and to support Palestine's admission to the United Nations as a full member state with voting rights.",
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
-    {
-      "action": {
-        "actionCode": "1025",
-        "actionDate": "2026-12-24",
-        "sourceSystem": {
-          "code": 9,
-          "name": "Library of Congress"
-        },
-        "text": "Submitted in House",
-        "type": "IntroReferral"
-      },
-      "bill_id": "119/hres/1711",
-      "date": "2026-12-24",
-      "id": "b61b5ad1255c1c9a522bdf84337c0616e0c5e51449bdbe71c619f746093f7c55",
-      "kind": "action",
-      "previous_observed_action": null,
-      "discovered_at": "2026-12-26T01:51:52Z",
-      "reporting_class": "historical_catchup"
-    },
     {
       "action": {
         "actionDate": "2026-12-23",
@@ -39261,88 +38455,6 @@
       "detail_status": "pending",
       "listing_only": true
     },
-    "119/hr/10334": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr10334.xml",
-      "id": "119/hr/10334",
-      "introduced_date": "2026-09-10",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Placed on the Union Calendar, Calendar No. 828."
-      },
-      "policy_area": "Taxation",
-      "previous_observed_action": {
-        "actionDate": "2026-09-16",
-        "text": "Ordered to be Reported in the Nature of a Substitute by the Yeas and Nays: 40 - 0."
-      },
-      "seed_fingerprint": "2e322d06a4e400ea491cdab1a5f3cd4e5cc43837e11b73476436c98dbe9736aa",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "E000298",
-          "district": 4,
-          "firstName": "Ron",
-          "fullName": "Rep. Estes, Ron [R-KS-4]",
-          "isByRequest": "N",
-          "lastName": "Estes",
-          "party": "R",
-          "state": "KS",
-          "url": "https://api.congress.gov/v3/member/E000298?format=json"
-        }
-      ],
-      "summary": {
-        "actionDate": "2026-09-10",
-        "actionDesc": "Introduced in House",
-        "text": "EFIN Verification Act of 2026 This bill requires the Internal Revenue Service (IRS) or a specified validator (e.g., software provider or state agency) to validate that an electronic filing identification number (EFIN) is authorized and active before a federal tax return or other document may be electronically filed with the IRS. (As background, an EFIN is assigned by the IRS to an individual or entity who is authorized to file federal tax returns and other documents on behalf of other taxpayers.) Specifically, the bill requires (1) the IRS to develop a program to validate the status of an EFIN in real time, and (2) EFINs to be validated prior to the initial use and at intervals determined by the IRS.",
-        "updateDate": "2026-09-22T11:52:12Z",
-        "versionCode": "00"
-      },
-      "summary_available": true,
-      "text_versions": [
-        {
-          "date": "2026-12-24T05:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334rh.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334rh.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334rh.xml"
-            }
-          ],
-          "type": "Reported in House"
-        },
-        {
-          "date": "2026-09-10T04:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr10334/BILLS-119hr10334ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "EFIN Verification Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10334",
-      "warnings": []
-    },
     "119/hr/10346": {
       "amendments": [],
       "detail_checked_at": "2027-01-01T23:28:44Z",
@@ -44140,6 +43252,61 @@
       ],
       "title": "No Trojan Robots Act of 2026",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11455",
+      "warnings": []
+    },
+    "119/hr/11456": {
+      "amendments": [],
+      "detail_checked_at": "2027-01-02T03:41:30Z",
+      "detail_status": "complete",
+      "errors": [],
+      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11456.xml",
+      "id": "119/hr/11456",
+      "introduced_date": "2026-12-15",
+      "latest_action": {
+        "actionDate": "2026-12-15",
+        "text": "Referred to the House Committee on the Judiciary."
+      },
+      "policy_area": "Crime and Law Enforcement",
+      "previous_observed_action": null,
+      "seed_fingerprint": "73154a052e7ff1314c948ed453d244ea4570389653eba0bb45508472aa11c3ca",
+      "source": "Congress.gov API",
+      "sponsors": [
+        {
+          "bioguideId": "M001234",
+          "district": 3,
+          "firstName": "Kelly",
+          "fullName": "Rep. Morrison, Kelly [D-MN-3]",
+          "isByRequest": "N",
+          "lastName": "Morrison",
+          "party": "D",
+          "state": "MN",
+          "url": "https://api.congress.gov/v3/member/M001234?format=json"
+        }
+      ],
+      "summary": null,
+      "summary_available": false,
+      "text_versions": [
+        {
+          "date": "2026-12-15T05:00:00Z",
+          "formats": [
+            {
+              "type": "Formatted Text",
+              "url": "https://www.congress.gov/119/bills/hr11456/BILLS-119hr11456ih.htm"
+            },
+            {
+              "type": "PDF",
+              "url": "https://www.congress.gov/119/bills/hr11456/BILLS-119hr11456ih.pdf"
+            },
+            {
+              "type": "Formatted XML",
+              "url": "https://www.congress.gov/119/bills/hr11456/BILLS-119hr11456ih.xml"
+            }
+          ],
+          "type": "Introduced in House"
+        }
+      ],
+      "title": "Protecting Home Deliveries Act of 2026",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11456",
       "warnings": []
     },
     "119/hr/11457": {
@@ -49447,61 +48614,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11616",
       "warnings": []
     },
-    "119/hr/11617": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11617.xml",
-      "id": "119/hr/11617",
-      "introduced_date": "2026-12-24",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Transportation and Infrastructure."
-      },
-      "policy_area": null,
-      "previous_observed_action": null,
-      "seed_fingerprint": "a6026f2dd4fc670e878c17910630cf653646dcec88c6ae53b0f5166b5061ed5e",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "F000483",
-          "district": 30,
-          "firstName": "Laura",
-          "fullName": "Rep. Friedman, Laura [D-CA-30]",
-          "isByRequest": "N",
-          "lastName": "Friedman",
-          "party": "D",
-          "state": "CA",
-          "url": "https://api.congress.gov/v3/member/F000483?format=json"
-        }
-      ],
-      "summary": null,
-      "summary_available": false,
-      "text_versions": [
-        {
-          "date": "2026-12-24T05:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr11617/BILLS-119hr11617ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "Mandatory Groundstop Transparency Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11617",
-      "warnings": []
-    },
     "119/hr/11618": {
       "amendments": [],
       "detail_checked_at": "2026-12-29T23:29:29Z",
@@ -49555,61 +48667,6 @@
       ],
       "title": "PLATE Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/11618",
-      "warnings": []
-    },
-    "119/hr/11619": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11619.xml",
-      "id": "119/hr/11619",
-      "introduced_date": "2026-12-24",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Referred to the House Committee on Financial Services."
-      },
-      "policy_area": null,
-      "previous_observed_action": null,
-      "seed_fingerprint": "2517a0bd92aaf95a55257524882fbc6165145ee1191a3005eb8ee1ea89019011",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "F000483",
-          "district": 30,
-          "firstName": "Laura",
-          "fullName": "Rep. Friedman, Laura [D-CA-30]",
-          "isByRequest": "N",
-          "lastName": "Friedman",
-          "party": "D",
-          "state": "CA",
-          "url": "https://api.congress.gov/v3/member/F000483?format=json"
-        }
-      ],
-      "summary": null,
-      "summary_available": false,
-      "text_versions": [
-        {
-          "date": "2026-12-24T05:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr11619/BILLS-119hr11619ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "PAID Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11619",
       "warnings": []
     },
     "119/hr/11620": {
@@ -66119,70 +65176,6 @@
       "detail_status": "pending",
       "listing_only": true
     },
-    "119/hr/3164": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr3164.xml",
-      "id": "119/hr/3164",
-      "introduced_date": "2025-05-01",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-952, Part I."
-      },
-      "policy_area": "Health",
-      "previous_observed_action": {
-        "actionDate": "2026-05-21",
-        "text": "Ordered to be Reported in the Nature of a Substitute by Voice Vote."
-      },
-      "seed_fingerprint": "bd17e0c9e49220e49394e25ca98a38655840348991a71bde374e52dc6e18cd58",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "S001172",
-          "district": 3,
-          "firstName": "Adrian",
-          "fullName": "Rep. Smith, Adrian [R-NE-3]",
-          "isByRequest": "N",
-          "lastName": "Smith",
-          "party": "R",
-          "state": "NE",
-          "url": "https://api.congress.gov/v3/member/S001172?format=json"
-        }
-      ],
-      "summary": {
-        "actionDate": "2025-05-01",
-        "actionDesc": "Introduced in House",
-        "text": "Ensuring Community Access to Pharmacist Services Act This bill provides for permanent coverage under Medicare of certain pharmacist services. Specifically, the bill provides for permanent coverage of testing and treatment services provided by pharmacists relating to (1) COVID-19, influenza, respiratory syncytial virus (RSV), and streptococcal pharyngitis (strep throat); and (2) other public health needs in relation to a declared public health emergency. (Similar authorities were temporarily granted during the COVID-19 public health emergency.) Such services must be provided in accordance with the applicable state laws governing pharmacists' scope of practice.",
-        "updateDate": "2026-07-29T15:48:34Z",
-        "versionCode": "00"
-      },
-      "summary_available": true,
-      "text_versions": [
-        {
-          "date": "2025-05-01T04:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr3164/BILLS-119hr3164ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr3164/BILLS-119hr3164ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr3164/BILLS-119hr3164ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "Ensuring Community Access to Pharmacist Services Act",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/3164",
-      "warnings": []
-    },
     "119/hr/3171": {
       "latest_action": {
         "actionDate": "2025-05-01",
@@ -79249,68 +78242,6 @@
       "introduced_date": "2025-08-15",
       "detail_status": "pending",
       "listing_only": true
-    },
-    "119/hr/4993": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr4993.xml",
-      "id": "119/hr/4993",
-      "introduced_date": "2025-08-19",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-950, Part I."
-      },
-      "policy_area": "Health",
-      "previous_observed_action": null,
-      "seed_fingerprint": "4d960651205b1473d00e21aa9b52d1d848c73d1b3cb23e71551047809ef326e2",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "F000466",
-          "district": 1,
-          "firstName": "Brian",
-          "fullName": "Rep. Fitzpatrick, Brian K. [R-PA-1]",
-          "isByRequest": "N",
-          "lastName": "Fitzpatrick",
-          "middleName": "K.",
-          "party": "R",
-          "state": "PA",
-          "url": "https://api.congress.gov/v3/member/F000466?format=json"
-        }
-      ],
-      "summary": {
-        "actionDate": "2025-08-19",
-        "actionDesc": "Introduced in House",
-        "text": "Joe Fiandra Access to Home Infusion Act of 2025 This bill provides for Medicare coverage of certain home infusion drugs that are administered by health care professionals at a beneficiary’s home. Specifically, the bill provides for coverage of external infusion pumps and associated home infusion drugs for which (1) the prescription requires that the drug be administered by or under the supervision of a health care professional, (2) a qualified home infusion therapy supplier administers or supervises the administration of the drug at the beneficiary's home, and (3) the prescription requires that the drug be infused at least 12 times per year in a manner that requires the use of an external infusion pump.",
-        "updateDate": "2026-07-29T15:52:21Z",
-        "versionCode": "00"
-      },
-      "summary_available": true,
-      "text_versions": [
-        {
-          "date": "2025-08-19T04:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr4993/BILLS-119hr4993ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr4993/BILLS-119hr4993ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr4993/BILLS-119hr4993ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "Joe Fiandra Access to Home Infusion Act of 2025",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4993",
-      "warnings": []
     },
     "119/hr/5010": {
       "latest_action": {
@@ -97770,68 +96701,6 @@
       ],
       "title": "Recover COVID Unemployment Fraud in Banks Act",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/8873",
-      "warnings": []
-    },
-    "119/hr/8875": {
-      "amendments": [],
-      "detail_checked_at": "2026-12-26T01:51:52Z",
-      "detail_status": "complete",
-      "errors": [],
-      "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8875.xml",
-      "id": "119/hr/8875",
-      "introduced_date": "2026-05-19",
-      "latest_action": {
-        "actionDate": "2026-12-24",
-        "text": "Reported (Amended) by the Committee on Ways and Means. H. Rept. 119-951, Part I."
-      },
-      "policy_area": "Health",
-      "previous_observed_action": null,
-      "seed_fingerprint": "b06e37f87dd5a06090b54a671e650af88ce82430c9d250ee9af8c2f0c7a8f0d3",
-      "source": "Congress.gov API",
-      "sponsors": [
-        {
-          "bioguideId": "M001205",
-          "district": 1,
-          "firstName": "Carol",
-          "fullName": "Rep. Miller, Carol D. [R-WV-1]",
-          "isByRequest": "N",
-          "lastName": "Miller",
-          "middleName": "D.",
-          "party": "R",
-          "state": "WV",
-          "url": "https://api.congress.gov/v3/member/M001205?format=json"
-        }
-      ],
-      "summary": {
-        "actionDate": "2026-05-19",
-        "actionDesc": "Introduced in House",
-        "text": "Improving Home Dialysis Act of 2026 This bill provides for Medicare coverage of staff-assisted home dialysis respite care and renal mental health services that are furnished at the home of a beneficiary with end-stage renal disease.",
-        "updateDate": "2026-09-02T22:33:18Z",
-        "versionCode": "00"
-      },
-      "summary_available": true,
-      "text_versions": [
-        {
-          "date": "2026-05-19T04:00:00Z",
-          "formats": [
-            {
-              "type": "Formatted Text",
-              "url": "https://www.congress.gov/119/bills/hr8875/BILLS-119hr8875ih.htm"
-            },
-            {
-              "type": "PDF",
-              "url": "https://www.congress.gov/119/bills/hr8875/BILLS-119hr8875ih.pdf"
-            },
-            {
-              "type": "Formatted XML",
-              "url": "https://www.congress.gov/119/bills/hr8875/BILLS-119hr8875ih.xml"
-            }
-          ],
-          "type": "Introduced in House"
-        }
-      ],
-      "title": "Improving Home Dialysis Act of 2026",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8875",
       "warnings": []
     },
     "119/hr/8879": {
@@ -145002,7 +143871,7 @@
     },
     "119/s/5939": {
       "amendments": [],
-      "detail_checked_at": "2026-12-29T04:57:42Z",
+      "detail_checked_at": "2027-01-02T03:41:30Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s5939.xml",
@@ -145012,9 +143881,9 @@
         "actionDate": "2026-12-11",
         "text": "Read twice and referred to the Committee on the Judiciary. (text: CR S6414-6419)"
       },
-      "policy_area": null,
+      "policy_area": "Crime and Law Enforcement",
       "previous_observed_action": null,
-      "seed_fingerprint": "8b1304435d976c3fc28dd5e6ba4ac27ae291a05ab07a0bddba283efef7885c3e",
+      "seed_fingerprint": "63b3a509a2416b74af75b7c874464bea4e6cfd5058c75d8464e3150afe1655bb",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -146553,7 +145422,7 @@
     },
     "119/s/6007": {
       "amendments": [],
-      "detail_checked_at": "2026-12-30T23:30:22Z",
+      "detail_checked_at": "2027-01-02T03:41:30Z",
       "detail_status": "complete",
       "errors": [],
       "govinfo_url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s6007.xml",
@@ -146565,7 +145434,7 @@
       },
       "policy_area": null,
       "previous_observed_action": null,
-      "seed_fingerprint": "515f9049a0cf15abae94d60bacb5426f2887f742d23a57d4a7cb80c5c412a631",
+      "seed_fingerprint": "fb4aa15f00416081ca3c348869c4a1570efc38b19fb326f6cb1addebe257752d",
       "source": "Congress.gov API",
       "sponsors": [
         {
@@ -177637,7 +176506,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/184": {
       "id": "119/s/184",
@@ -177909,7 +176778,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/300": {
       "id": "119/s/300",
@@ -178149,7 +177018,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/1646": {
       "id": "119/hr/1646",
@@ -178277,7 +177146,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/2692": {
       "id": "119/hr/2692",
@@ -178293,7 +177162,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/299": {
       "id": "119/hres/299",
@@ -179095,7 +177964,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3062": {
       "id": "119/hr/3062",
@@ -180292,7 +179161,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/227": {
       "id": "119/hr/227",
@@ -181724,7 +180593,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3173": {
       "id": "119/hr/3173",
@@ -181804,7 +180673,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/3361": {
       "id": "119/hr/3361",
@@ -181916,7 +180785,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1906": {
       "id": "119/s/1906",
@@ -182076,7 +180945,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1579": {
       "id": "119/s/1579",
@@ -184048,7 +182917,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/1981": {
       "id": "119/s/1981",
@@ -184337,7 +183206,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/5235": {
       "id": "119/hr/5235",
@@ -184633,7 +183502,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/4288": {
       "id": "119/hr/4288",
@@ -184793,7 +183662,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6006": {
       "id": "119/hr/6006",
@@ -185705,7 +184574,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/6532": {
       "id": "119/hr/6532",
@@ -185961,7 +184830,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3249": {
       "id": "119/s/3249",
@@ -186153,7 +185022,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3931": {
       "id": "119/s/3931",
@@ -186233,7 +185102,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3747": {
       "id": "119/s/3747",
@@ -186441,7 +185310,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4246": {
       "id": "119/s/4246",
@@ -186729,7 +185598,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8541": {
       "id": "119/hr/8541",
@@ -186745,7 +185614,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/3647": {
       "id": "119/s/3647",
@@ -186825,7 +185694,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/8849": {
       "id": "119/hr/8849",
@@ -186905,7 +185774,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9005": {
       "id": "119/hr/9005",
@@ -187178,7 +186047,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4863": {
       "id": "119/s/4863",
@@ -187706,7 +186575,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/4399": {
       "id": "119/s/4399",
@@ -189667,7 +188536,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/9968": {
       "id": "119/hr/9968",
@@ -189715,7 +188584,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10020": {
       "id": "119/hr/10020",
@@ -189731,7 +188600,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5218": {
       "id": "119/s/5218",
@@ -189827,7 +188696,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/10384": {
       "id": "119/hr/10384",
@@ -189987,7 +188856,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/sres/922": {
       "id": "119/sres/922",
@@ -190067,7 +188936,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hjres/220": {
       "id": "119/hjres/220",
@@ -190307,7 +189176,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/s/5828": {
       "id": "119/s/5828",
@@ -190499,7 +189368,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11364": {
       "id": "119/hr/11364",
@@ -190787,7 +189656,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11383": {
       "id": "119/hr/11383",
@@ -190813,13 +189682,13 @@
         "text": "Read twice and referred to the Committee on the Judiciary. (text: CR S6414-6419)"
       },
       "introduced_date": "2026-12-11",
-      "update_date": "2026-12-29",
-      "update_date_including_text": "2026-12-29",
+      "update_date": "2027-01-02",
+      "update_date_including_text": "2027-01-02",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5939",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "historical_backfill"
+      "collection_scope": "daily"
     },
     "119/s/5947": {
       "id": "119/s/5947",
@@ -191252,6 +190121,22 @@
       "seen_in_current_listing": true,
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
+    },
+    "119/hr/11456": {
+      "id": "119/hr/11456",
+      "title": "Protecting Home Deliveries Act of 2026",
+      "latest_action": {
+        "actionDate": "2026-12-15",
+        "text": "Referred to the House Committee on the Judiciary."
+      },
+      "introduced_date": "2026-12-15",
+      "update_date": "2027-01-02",
+      "update_date_including_text": "2027-01-02",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11456",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "daily"
     },
     "119/hr/11429": {
       "id": "119/hr/11429",
@@ -191791,13 +190676,13 @@
         "text": "Read twice and referred to the Committee on the Judiciary."
       },
       "introduced_date": "2026-12-16",
-      "update_date": "2026-12-30",
-      "update_date_including_text": "2026-12-30",
+      "update_date": "2027-01-02",
+      "update_date_including_text": "2027-01-02",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6007",
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "historical_backfill"
+      "collection_scope": "daily"
     },
     "119/s/6005": {
       "id": "119/s/6005",
@@ -192358,7 +191243,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11523": {
       "id": "119/hr/11523",
@@ -193224,22 +192109,6 @@
       "detail_status": "complete",
       "collection_scope": "historical_backfill"
     },
-    "119/s/6073": {
-      "id": "119/s/6073",
-      "title": "21st Century Workforce Partnerships Act",
-      "latest_action": {
-        "actionDate": "2026-12-18",
-        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
-      },
-      "introduced_date": "2026-12-18",
-      "update_date": "2026-12-31",
-      "update_date_including_text": "2026-12-31",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6073",
-      "source": "Congress.gov API listing",
-      "seen_in_current_listing": true,
-      "detail_status": "complete",
-      "collection_scope": "historical_backfill"
-    },
     "119/sres/977": {
       "id": "119/sres/977",
       "title": "A resolution recognizing the 85th anniversary of the Civil Air Patrol.",
@@ -193662,6 +192531,22 @@
       "detail_status": "complete",
       "collection_scope": "daily"
     },
+    "119/s/6073": {
+      "id": "119/s/6073",
+      "title": "21st Century Workforce Partnerships Act",
+      "latest_action": {
+        "actionDate": "2026-12-18",
+        "text": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions."
+      },
+      "introduced_date": "2026-12-18",
+      "update_date": "2026-12-31",
+      "update_date_including_text": "2026-12-31",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6073",
+      "source": "Congress.gov API listing",
+      "seen_in_current_listing": true,
+      "detail_status": "complete",
+      "collection_scope": "historical_backfill"
+    },
     "119/s/6086": {
       "id": "119/s/6086",
       "title": "A bill to amend the Internal Revenue Code of 1986 to create a refundable tax credit for infertility care expenses.",
@@ -193997,7 +192882,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11594": {
       "id": "119/hr/11594",
@@ -194333,7 +193218,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11592": {
       "id": "119/hr/11592",
@@ -194445,7 +193330,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11616": {
       "id": "119/hr/11616",
@@ -194477,7 +193362,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11612": {
       "id": "119/hr/11612",
@@ -194493,7 +193378,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11615": {
       "id": "119/hr/11615",
@@ -194509,7 +193394,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11620": {
       "id": "119/hr/11620",
@@ -194525,7 +193410,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hres/1711": {
       "id": "119/hres/1711",
@@ -194573,7 +193458,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11613": {
       "id": "119/hr/11613",
@@ -194589,7 +193474,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11622": {
       "id": "119/hr/11622",
@@ -194621,7 +193506,7 @@
       "source": "Congress.gov API listing",
       "seen_in_current_listing": true,
       "detail_status": "complete",
-      "collection_scope": "daily"
+      "collection_scope": "historical_backfill"
     },
     "119/hr/11644": {
       "id": "119/hr/11644",
@@ -203908,5 +202793,5 @@
       "collection_scope": "historical_backfill"
     }
   ],
-  "completed_at": "2027-01-02T01:56:07Z"
+  "completed_at": "2027-01-02T03:42:24Z"
 }

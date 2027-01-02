@@ -1,39 +1,39 @@
 # Legislative data feed
 
-Generated: 2027-01-02T01:51:39Z
-Collection completed: 2027-01-02T01:56:07Z
-Lookback start: 2026-12-26T01:51:39Z
+Generated: 2027-01-02T03:41:30Z
+Collection completed: 2027-01-02T03:42:24Z
+Lookback start: 2026-12-26T03:41:30Z
 Listing complete for requested queries: True
 
 ## Coverage
-- unique updated bills identified: 1105
+- unique updated bills identified: 1106
 - pending at start: 1427
-- bills attempted: 322
-- complete endpoint sets: 322
-- cached complete records: 783
-- identified with complete details: 1105
-- titles available: 322
-- official summaries available: 252
-- latest actions available: 322
+- bills attempted: 3
+- complete endpoint sets: 3
+- cached complete records: 1103
+- identified with complete details: 1106
+- titles available: 3
+- official summaries available: 0
+- latest actions available: 3
 - new discovery events: 0
 - new introductions detected: 0
 - pending records: 1427
-- api requests: 1623
+- api requests: 21
 
 ## Daily scope coverage
-- target records: 538
-- complete records: 538
+- target records: 495
+- complete records: 495
 - pending records: 0
-- cached records: 216
+- cached records: 492
 - historical backfill pending: 1427
 - definition: Recent action/introduction (48-hour Eastern date buffer), later API updates, newly listed records, changed listing fingerprints, uncertain active dates, and retained daily retries, across both chambers; historical detail is deferred in daily mode.
 
 ## Coverage by Congress
-- Congress 119: 1089/1089 identified records with complete details; 1089 listing actions; 929 pending.
+- Congress 119: 1090/1090 identified records with complete details; 1090 listing actions; 929 pending.
 - Congress 118: 16/16 identified records with complete details; 16 listing actions; 498 pending.
 
 ## Source queries
-- Congress 119: 1089 records; complete=True
+- Congress 119: 1090 records; complete=True
 - Congress 118: 16 records; complete=True
 
 ## Newly detected events
